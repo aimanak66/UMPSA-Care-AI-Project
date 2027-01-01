@@ -3,14 +3,12 @@ import pickle
 import pandas as pd
 import streamlit as st
 
-# Works whether run directly or imported by a parent app
 BASE_DIR = Path(__file__).resolve().parent.parent
 MODELS_DIR = BASE_DIR / "models"
 MODEL_A_PATH = MODELS_DIR / "model_a_best.pkl"
 MODEL_B_PATH = MODELS_DIR / "model_b_best.pkl"
 META_PATH = MODELS_DIR / "model_metadata.pkl"
 
-# Identical encodings to src/data_pipeline.py
 ENCODINGS = {
     "Adab_Point_Status": {"Green": 0, "Yellow": 1, "Red": 2},
     "Mental_Health_Status": {"Good": 0, "Moderate": 1, "Poor": 2},
@@ -20,7 +18,6 @@ ENCODINGS = {
 }
 PARENTS_CATEGORIES = ["Divorced", "Married", "Separated", "Widowed"]
 
-# Default cut-offs (automatically loaded from model_metadata.pkl if present)
 DEFAULT_LOW_UPPER = 0.30
 DEFAULT_HIGH_LOWER = 0.70
 
@@ -90,7 +87,6 @@ def build_advisor_advice(
 ) -> list[str]:
     advice = []
 
-    # 1. Urgency & follow-up cadence driven by risk band
     if band == "High":
         advice.append(
             "**Immediate intervention (within 1 week):** Arrange a mandatory 1-on-1 advising session, "
@@ -107,7 +103,6 @@ def build_advisor_advice(
             "and confirm upcoming core and graduation requirements."
         )
 
-    # 2. Academic trajectory (matches EDA gpa_trend.png & cgpa_by_target.png)
     if model_choice == "Model A":
         cgpa = (
             5 * gpas["Y1S1_GPA"]
@@ -142,7 +137,6 @@ def build_advisor_advice(
                 f"**Early S1-to-S2 drop ({y1_change:+.2f}):** Address study habits and course load early."
             )
 
-    # 3. Non-academic & welfare triggers (also catches high-CGPA outliers like SD24399)
     if mental == "Poor":
         advice.append(
             "**Mental health priority (73.0% historical dropout rate):** Offer a warm referral to "
@@ -192,138 +186,133 @@ def build_advisor_advice(
     return advice
 
 
-def render_prediction_tab():
-    """Drop this function inside any `with tab:` block in your team Streamlit app."""
+def render_prediction_tab(section: str = "All"):
     if not (MODEL_A_PATH.exists() and MODEL_B_PATH.exists()):
-        st.error(
-            "Model files not found in `models/`. Run `python src/train_models.py` first."
-        )
+        st.error("Model files not found in `models/`. Run `python src/train_models.py` first.")
         return
 
     model_a, model_b, metadata = load_artifacts()
-    low_upper = (
-        metadata["risk_cutoffs"]["low_upper"] if metadata else DEFAULT_LOW_UPPER
-    )
-    high_lower = (
-        metadata["risk_cutoffs"]["high_lower"] if metadata else DEFAULT_HIGH_LOWER
-    )
+    low_upper = metadata["risk_cutoffs"]["low_upper"] if metadata else DEFAULT_LOW_UPPER
+    high_lower = metadata["risk_cutoffs"]["high_lower"] if metadata else DEFAULT_HIGH_LOWER
 
-    st.header("Student Dropout Risk Predictor")
-    st.markdown(
-        f"**Risk band cut-offs:** **Low** `< {low_upper:.2f}` &nbsp;|&nbsp; "
-        f"**Moderate** `{low_upper:.2f} to < {high_lower:.2f}` &nbsp;|&nbsp; "
-        f"**High** `≥ {high_lower:.2f}` (predicted probability of `Dropout`)."
-    )
-
-    model_choice = st.radio(
-        "Select Model",
-        options=["Model A", "Model B"],
-        format_func=lambda x: (
-            "Model A — Full (Year 1 + Year 2 GPAs)"
-            if x == "Model A"
-            else "Model B — Early Warning (Year 1 GPAs only)"
-        ),
-        horizontal=True,
-    )
-
-    with st.form("dropout_risk_form"):
-        st.subheader("Semester GPAs")
-        if model_choice == "Model A":
-            c1, c2, c3, c4 = st.columns(4)
-            y1s1 = c1.number_input("Y1S1 GPA", 0.0, 4.0, 2.50, 0.01)
-            y1s2 = c2.number_input("Y1S2 GPA", 0.0, 4.0, 2.50, 0.01)
-            y2s3 = c3.number_input("Y2S3 GPA", 0.0, 4.0, 2.40, 0.01)
-            y2s4 = c4.number_input("Y2S4 GPA", 0.0, 4.0, 2.30, 0.01)
-        else:
-            c1, c2 = st.columns(2)
-            y1s1 = c1.number_input("Y1S1 GPA", 0.0, 4.0, 2.50, 0.01)
-            y1s2 = c2.number_input("Y1S2 GPA", 0.0, 4.0, 2.50, 0.01)
-            y2s3 = y2s4 = None
-            st.caption("Model B evaluates Year 1 semester GPAs only.")
-
-        st.subheader("Student Status & Background")
-        s1, s2, s3 = st.columns(3)
-        adab = s1.selectbox("Adab Point Status", ["Green", "Yellow", "Red"])
-        cocurr = s2.selectbox("Co-curriculum Module", ["Completed", "Not Completed"])
-        fees = s3.selectbox("College Fee Status", ["Paid", "Overdue"])
-
-        s4, s5, s6 = st.columns(3)
-        mental = s4.selectbox("Mental Health Status", ["Good", "Moderate", "Poor"])
-        family_income = s5.selectbox("Family Income Tier", ["T20", "M40", "B40"])
-        parents_status = s6.selectbox(
-            "Parents' Marital Status", ["Married", "Divorced", "Widowed", "Separated"]
+    if section in ("All", "Risk Prediction Form"):
+        st.header("Student Dropout Risk Predictor")
+        st.markdown(
+            f"**Risk band cut-offs:** **Low** `< {low_upper:.2f}` &nbsp;|&nbsp; "
+            f"**Moderate** `{low_upper:.2f} to < {high_lower:.2f}` &nbsp;|&nbsp; "
+            f"**High** `≥ {high_lower:.2f}` (predicted probability of `Dropout`)."
         )
 
-        submitted = st.form_submit_button("Predict Dropout Risk", type="primary")
-
-    if submitted:
-        if model_choice == "Model A":
-            gpas = {"Y1S1_GPA": y1s1, "Y1S2_GPA": y1s2, "Y2S3_GPA": y2s3, "Y2S4_GPA": y2s4}
-            active_model = model_a
-            meta_key = "model_a"
-            fallback_cols = [
-                "Y1S1_GPA", "Y1S2_GPA", "Y2S3_GPA", "Y2S4_GPA",
-                "Adab_Point_Status", "Cocurriculum_Module", "College_Fee_Status",
-                "Family_Financial_Status", "Mental_Health_Status",
-                "Parents_Marital_Status_Divorced", "Parents_Marital_Status_Married",
-                "Parents_Marital_Status_Separated", "Parents_Marital_Status_Widowed",
-            ]
-        else:
-            gpas = {"Y1S1_GPA": y1s1, "Y1S2_GPA": y1s2}
-            active_model = model_b
-            meta_key = "model_b"
-            fallback_cols = [
-                "Y1S1_GPA", "Y1S2_GPA",
-                "Adab_Point_Status", "Cocurriculum_Module", "College_Fee_Status",
-                "Family_Financial_Status", "Mental_Health_Status",
-                "Parents_Marital_Status_Divorced", "Parents_Marital_Status_Married",
-                "Parents_Marital_Status_Separated", "Parents_Marital_Status_Widowed",
-            ]
-
-        feature_names = (
-            metadata["models"][meta_key]["feature_names"]
-            if metadata and meta_key in metadata.get("models", {})
-            else fallback_cols
-        )
-        input_df = encode_form_row(
-            gpas, adab, cocurr, fees, mental, family_income, parents_status, feature_names
+        model_choice = st.radio(
+            "Select Model",
+            options=["Model A", "Model B"],
+            format_func=lambda x: (
+                "Model A — Full (Year 1 + Year 2 GPAs)"
+                if x == "Model A"
+                else "Model B — Early Warning (Year 1 GPAs only)"
+            ),
+            horizontal=True,
         )
 
-        dropout_prob = float(active_model.predict_proba(input_df)[0, 1])
-        band, color = classify_risk_band(dropout_prob, low_upper, high_lower)
+        with st.form("dropout_risk_form"):
+            st.subheader("Semester GPAs")
+            if model_choice == "Model A":
+                c1, c2, c3, c4 = st.columns(4)
+                y1s1 = c1.number_input("Y1S1 GPA", 0.0, 4.0, 2.50, 0.01)
+                y1s2 = c2.number_input("Y1S2 GPA", 0.0, 4.0, 2.50, 0.01)
+                y2s3 = c3.number_input("Y2S3 GPA", 0.0, 4.0, 2.40, 0.01)
+                y2s4 = c4.number_input("Y2S4 GPA", 0.0, 4.0, 2.30, 0.01)
+            else:
+                c1, c2 = st.columns(2)
+                y1s1 = c1.number_input("Y1S1 GPA", 0.0, 4.0, 2.50, 0.01)
+                y1s2 = c2.number_input("Y1S2 GPA", 0.0, 4.0, 2.50, 0.01)
+                y2s3 = y2s4 = None
+                st.caption("Model B evaluates Year 1 semester GPAs only.")
 
-        m1, m2, m3, m4 = st.columns(4)
-        m1.metric("Dropout Probability", f"{dropout_prob * 100:.1f}%")
-        m2.metric("Graduate Probability", f"{(1 - dropout_prob) * 100:.1f}%")
-        m3.markdown(
-            f"<div style='padding:10px;border-radius:8px;background:{color};color:white;text-align:center;'>"
-            f"<div style='font-size:0.85rem;'>Risk Band</div>"
-            f"<div style='font-size:1.5rem;font-weight:700;'>{band}</div></div>",
-            unsafe_allow_html=True,
-        )
-        if model_choice == "Model A":
-            est_cgpa = (5 * y1s1 + 6 * y1s2 + 5 * y2s3 + 5 * y2s4) / 21
-            m4.metric("Est. CGPA (Standing)", f"{est_cgpa:.2f} ({derive_standing(est_cgpa)})")
-        else:
-            est_y1 = (5 * y1s1 + 6 * y1s2) / 11
-            m4.metric("Est. Year 1 GPA (Standing)", f"{est_y1:.2f} ({derive_standing(est_y1)})")
+            st.subheader("Student Status & Background")
+            s1, s2, s3 = st.columns(3)
+            adab = s1.selectbox("Adab Point Status", ["Green", "Yellow", "Red"])
+            cocurr = s2.selectbox("Co-curriculum Module", ["Completed", "Not Completed"])
+            fees = s3.selectbox("College Fee Status", ["Paid", "Overdue"])
 
-        st.progress(min(max(dropout_prob, 0.0), 1.0))
-
-        st.subheader("Advice for the Academic Advisor")
-        for tip in build_advisor_advice(
-            band, model_choice, gpas, adab, cocurr, fees, mental, family_income, parents_status
-        ):
-            st.markdown(f"- {tip}")
-
-        if metadata and meta_key in metadata.get("models", {}):
-            st.caption(
-                f"Active model: **{metadata['models'][meta_key]['winner']}** "
-                "(5-fold GridSearchCV scoring F1 for Dropout, SMOTE inside imblearn Pipeline)."
+            s4, s5, s6 = st.columns(3)
+            mental = s4.selectbox("Mental Health Status", ["Good", "Moderate", "Poor"])
+            family_income = s5.selectbox("Family Income Tier", ["T20", "M40", "B40"])
+            parents_status = s6.selectbox(
+                "Parents' Marital Status", ["Married", "Divorced", "Widowed", "Separated"]
             )
 
-    if metadata and metadata.get("models"):
-        with st.expander("Model Comparison (RF vs XGBoost — 5-Fold CV & Holdout Test)"):
+            submitted = st.form_submit_button("Predict Dropout Risk", type="primary")
+
+        if submitted:
+            if model_choice == "Model A":
+                gpas = {"Y1S1_GPA": y1s1, "Y1S2_GPA": y1s2, "Y2S3_GPA": y2s3, "Y2S4_GPA": y2s4}
+                active_model = model_a
+                meta_key = "model_a"
+                fallback_cols = [
+                    "Y1S1_GPA", "Y1S2_GPA", "Y2S3_GPA", "Y2S4_GPA",
+                    "Adab_Point_Status", "Cocurriculum_Module", "College_Fee_Status",
+                    "Family_Financial_Status", "Mental_Health_Status",
+                    "Parents_Marital_Status_Divorced", "Parents_Marital_Status_Married",
+                    "Parents_Marital_Status_Separated", "Parents_Marital_Status_Widowed",
+                ]
+            else:
+                gpas = {"Y1S1_GPA": y1s1, "Y1S2_GPA": y1s2}
+                active_model = model_b
+                meta_key = "model_b"
+                fallback_cols = [
+                    "Y1S1_GPA", "Y1S2_GPA",
+                    "Adab_Point_Status", "Cocurriculum_Module", "College_Fee_Status",
+                    "Family_Financial_Status", "Mental_Health_Status",
+                    "Parents_Marital_Status_Divorced", "Parents_Marital_Status_Married",
+                    "Parents_Marital_Status_Separated", "Parents_Marital_Status_Widowed",
+                ]
+
+            feature_names = (
+                metadata["models"][meta_key]["feature_names"]
+                if metadata and meta_key in metadata.get("models", {})
+                else fallback_cols
+            )
+            input_df = encode_form_row(
+                gpas, adab, cocurr, fees, mental, family_income, parents_status, feature_names
+            )
+
+            dropout_prob = float(active_model.predict_proba(input_df)[0, 1])
+            band, color = classify_risk_band(dropout_prob, low_upper, high_lower)
+
+            m1, m2, m3, m4 = st.columns(4)
+            m1.metric("Dropout Probability", f"{dropout_prob * 100:.1f}%")
+            m2.metric("Graduate Probability", f"{(1 - dropout_prob) * 100:.1f}%")
+            m3.markdown(
+                f"<div style='padding:10px;border-radius:8px;background:{color};color:white;text-align:center;'>"
+                f"<div style='font-size:0.85rem;'>Risk Band</div>"
+                f"<div style='font-size:1.5rem;font-weight:700;'>{band}</div></div>",
+                unsafe_allow_html=True,
+            )
+            if model_choice == "Model A":
+                est_cgpa = (5 * y1s1 + 6 * y1s2 + 5 * y2s3 + 5 * y2s4) / 21
+                m4.metric("Est. CGPA (Standing)", f"{est_cgpa:.2f} ({derive_standing(est_cgpa)})")
+            else:
+                est_y1 = (5 * y1s1 + 6 * y1s2) / 11
+                m4.metric("Est. Year 1 GPA (Standing)", f"{est_y1:.2f} ({derive_standing(est_y1)})")
+
+            st.progress(min(max(dropout_prob, 0.0), 1.0))
+
+            st.subheader("Advice for the Academic Advisor")
+            for tip in build_advisor_advice(
+                band, model_choice, gpas, adab, cocurr, fees, mental, family_income, parents_status
+            ):
+                st.markdown(f"- {tip}")
+
+            if metadata and meta_key in metadata.get("models", {}):
+                st.caption(
+                    f"Active model: **{metadata['models'][meta_key]['winner']}** "
+                    "(5-fold GridSearchCV scoring F1 for Dropout, SMOTE inside imblearn Pipeline)."
+                )
+
+    if section in ("All", "Model CV & Holdout Summary"):
+        st.header("Model CV & Holdout Summary (RF vs XGBoost)")
+        if metadata and metadata.get("models"):
             rows = []
             for mdata in metadata["models"].values():
                 for algo, info in mdata["comparison"].items():
@@ -340,11 +329,11 @@ def render_prediction_tab():
                             "PR-AUC": hm["pr_auc"],
                         }
                     )
-            st.dataframe(pd.DataFrame(rows), hide_index=True)
+            st.dataframe(pd.DataFrame(rows), hide_index=True, use_container_width=True)
+        else:
+            st.info("Model metadata not found.")
 
 
 if __name__ == "__main__":
     st.set_page_config(page_title="UMPSA Care AI — Dropout Risk Predictor", layout="wide")
-    tab1, = st.tabs(["Dropout Risk Predictor"])
-    with tab1:
-        render_prediction_tab()
+    render_prediction_tab()

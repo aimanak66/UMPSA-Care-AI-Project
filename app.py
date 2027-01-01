@@ -12,23 +12,38 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-PAGES = [
-    "📊 Data & Cohort Explorer",
-    "🎯 Single-Student Predictor",
-    "🏆 AI Model Benchmark",
-    "🔍 SHAP XAI & Batch Screener",
-]
+MENU = {
+    "📊 Data & Cohort Explorer": [
+        "Student Data Explorer",
+        "EDA Charts (All Students)",
+        "Data Dictionary",
+    ],
+    "🎯 Single-Student Predictor": [
+        "Risk Prediction Form",
+        "Model CV & Holdout Summary",
+    ],
+    "🏆 AI Model Benchmark": [
+        "Performance Metrics Table",
+        "Confusion Matrix",
+        "ROC Curves",
+    ],
+    "🔍 SHAP XAI & Batch Screener": [
+        "Global SHAP Importance",
+        "Batch Cohort CSV Screener",
+        "Individual SHAP Drill-Down",
+    ],
+}
 
 if "active_page" not in st.session_state:
-    st.session_state.active_page = PAGES[0]
+    st.session_state.active_page = "📊 Data & Cohort Explorer"
+if "active_section" not in st.session_state:
+    st.session_state.active_section = MENU[st.session_state.active_page][0]
 
-# 1. Load Plus Jakarta Sans font in its own call
 st.markdown(
     '<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">',
     unsafe_allow_html=True,
 )
 
-# 2. Apply CSS in its own clean <style> block
 st.markdown(
     """<style>
 :root {
@@ -41,21 +56,13 @@ html, body, .stApp, h1, h2, h3, h4, h5, h6, p, label, button, input, select, tex
 [data-testid="stSidebar"] *:not([data-testid="stIconMaterial"]) {
     font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
 }
-.stApp {
-    background-color: #F3F6FA;
-}
-.block-container {
-    padding-top: 2.2rem;
-    padding-bottom: 2rem;
-}
+.stApp { background-color: #F3F6FA; }
+.block-container { padding-top: 2rem; padding-bottom: 2rem; }
 [data-testid="stToolbarActions"],
 [data-testid="stMainMenu"],
-[data-testid="stAppDeployButton"] {
-    display: none !important;
-}
-header[data-testid="stHeader"] {
-    background: transparent !important;
-}
+[data-testid="stAppDeployButton"] { display: none !important; }
+header[data-testid="stHeader"] { background: transparent !important; }
+
 .portal-topbar {
     background: #103D85;
     border-bottom: 4px solid #FACC15;
@@ -68,11 +75,7 @@ header[data-testid="stHeader"] {
     color: #FFFFFF;
     box-shadow: 0 4px 12px rgba(16, 61, 133, 0.15);
 }
-.topbar-brand {
-    font-size: 1.12rem;
-    font-weight: 800;
-    letter-spacing: -0.01em;
-}
+.topbar-brand { font-size: 1.12rem; font-weight: 800; letter-spacing: -0.01em; }
 .topbar-tag {
     font-size: 0.8rem;
     background: rgba(255, 255, 255, 0.16);
@@ -80,31 +83,12 @@ header[data-testid="stHeader"] {
     border-radius: 999px;
     font-weight: 600;
 }
-div[data-testid="stHorizontalBlock"] .stButton > button {
-    border-radius: 999px !important;
-    border: 1px solid #CBD5E1 !important;
-    background: #FFFFFF !important;
-    color: #0F3D82 !important;
-    font-weight: 700 !important;
-    font-size: 0.86rem !important;
-    padding: 0.45rem 0.9rem !important;
-    box-shadow: 0 2px 6px rgba(15, 61, 130, 0.05) !important;
-}
-div[data-testid="stHorizontalBlock"] .stButton > button:hover {
-    border-color: #0D9488 !important;
-    background: #F0FDFA !important;
-}
-div[data-testid="stHorizontalBlock"] .stButton > button[kind="primary"] {
-    background: #E6F7F5 !important;
-    border: 2px solid #0D9488 !important;
-    color: #0F3D82 !important;
-}
+
 .portal-hero {
     background: linear-gradient(120deg, #0B357A 0%, #1657A8 60%, #0D9488 100%);
     border-radius: 16px;
-    padding: 1.35rem 1.8rem;
-    margin-top: 0.5rem;
-    margin-bottom: 1.2rem;
+    padding: 1.25rem 1.7rem;
+    margin-bottom: 1.1rem;
     color: #FFFFFF;
     box-shadow: 0 8px 20px rgba(16, 61, 133, 0.16);
 }
@@ -114,37 +98,35 @@ div[data-testid="stHorizontalBlock"] .stButton > button[kind="primary"] {
     font-weight: 800;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    margin-bottom: 0.25rem;
+    margin-bottom: 0.2rem;
 }
 .hero-title {
-    font-size: 1.55rem;
+    font-size: 1.5rem;
     font-weight: 800;
     color: #FFFFFF;
-    margin: 0 0 0.65rem 0;
+    margin: 0 0 0.55rem 0;
     letter-spacing: -0.02em;
 }
-.hero-pills {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-}
+.hero-pills { display: flex; flex-wrap: wrap; gap: 0.45rem; }
 .hero-pill {
     background: rgba(255, 255, 255, 0.16);
     border: 1px solid rgba(255, 255, 255, 0.28);
     color: #FFFFFF;
-    padding: 0.24rem 0.78rem;
+    padding: 0.22rem 0.75rem;
     border-radius: 999px;
-    font-size: 0.76rem;
+    font-size: 0.75rem;
     font-weight: 600;
 }
 .hero-pill-active {
     background: #FFFFFF;
     color: #0F3D82;
-    padding: 0.24rem 0.78rem;
+    padding: 0.22rem 0.75rem;
     border-radius: 999px;
-    font-size: 0.76rem;
+    font-size: 0.75rem;
     font-weight: 800;
 }
+
+/* Sidebar: Mint-Teal Tint + Nested Sub-Menu Styling */
 section[data-testid="stSidebar"] {
     background-color: #E8F5F5;
     border-right: 3px solid #0D9488;
@@ -159,7 +141,7 @@ section[data-testid="stSidebar"] .stButton > button {
     border-radius: 10px !important;
     color: #0F3D82 !important;
     font-weight: 600 !important;
-    padding: 0.6rem 0.85rem !important;
+    padding: 0.5rem 0.8rem !important;
     box-shadow: none !important;
 }
 section[data-testid="stSidebar"] .stButton > button:hover {
@@ -176,13 +158,15 @@ section[data-testid="stSidebar"] .stButton > button[kind="primary"] {
     background: #FFFFFF;
     border-left: 4px solid #0D9488;
     border-radius: 12px;
-    padding: 0.75rem 0.9rem;
+    padding: 0.7rem 0.85rem;
     margin-top: 0.75rem;
     box-shadow: 0 2px 8px rgba(15, 61, 130, 0.06);
     color: #0F3D82;
-    font-size: 0.82rem;
-    line-height: 1.55;
+    font-size: 0.8rem;
+    line-height: 1.5;
 }
+
+/* Main Content White Portal Card */
 div[data-testid="stVerticalBlockBorderWrapper"] {
     background: #FFFFFF;
     border: 1px solid #E2E8F0 !important;
@@ -191,28 +175,18 @@ div[data-testid="stVerticalBlockBorderWrapper"] {
     padding: 1.25rem 1.5rem !important;
     box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
 }
-h1, h2, h3 {
-    color: #0F3D82 !important;
-    font-weight: 800 !important;
-    letter-spacing: -0.015em;
-}
+h1, h2, h3 { color: #0F3D82 !important; font-weight: 800 !important; }
 div[data-testid="stMetric"] {
     background: #FFFFFF;
     border: 1px solid #E2E8F0;
     border-left: 4px solid #0D9488;
     border-radius: 14px;
-    padding: 0.95rem 1.15rem;
+    padding: 0.9rem 1.1rem;
     box-shadow: 0 3px 10px rgba(15, 23, 42, 0.05);
 }
-div[data-testid="stMetricLabel"] {
-    color: #475569;
-    font-weight: 600;
-    font-size: 0.84rem;
-}
-div[data-testid="stMetricValue"] {
-    color: #0F3D82;
-    font-weight: 800;
-}
+div[data-testid="stMetricLabel"] { color: #475569; font-weight: 600; font-size: 0.84rem; }
+div[data-testid="stMetricValue"] { color: #0F3D82; font-weight: 800; }
+
 div[data-testid="stDataFrame"],
 div[data-testid="stTable"] {
     border: 1px solid #CBD5E1;
@@ -226,26 +200,14 @@ div[data-testid="stTable"] thead tr th {
     font-weight: 700 !important;
     text-transform: uppercase;
     font-size: 0.78rem !important;
-    border-bottom: 1px solid #CBD5E1 !important;
-}
-div[data-testid="stTable"] tbody tr td {
-    border-bottom: 1px solid #F1F5F9 !important;
-    color: #1E293B !important;
 }
 div[data-testid="stImage"],
 div[data-testid="stFullScreenFrame"] > div {
     background: #FFFFFF;
     border: 1px solid #E2E8F0;
     border-radius: 14px;
-    padding: 0.65rem;
+    padding: 0.6rem;
     box-shadow: 0 3px 10px rgba(15, 23, 42, 0.04);
-}
-div[data-testid="stForm"],
-details[data-testid="stExpander"] {
-    background: #F8FAFC;
-    border: 1px solid #E2E8F0 !important;
-    border-radius: 14px !important;
-    padding: 0.5rem 0.9rem;
 }
 .stDownloadButton > button[kind="primary"],
 .stFormSubmitButton > button[kind="primary"] {
@@ -254,12 +216,6 @@ details[data-testid="stExpander"] {
     border: none !important;
     font-weight: 700 !important;
     border-radius: 10px !important;
-    padding: 0.5rem 1.2rem !important;
-    box-shadow: 0 4px 10px rgba(13, 148, 136, 0.25) !important;
-}
-.stDownloadButton > button[kind="primary"]:hover,
-.stFormSubmitButton > button[kind="primary"]:hover {
-    background-color: #0F766E !important;
 }
 .portal-footer {
     margin-top: 1.5rem;
@@ -275,21 +231,37 @@ details[data-testid="stExpander"] {
     unsafe_allow_html=True,
 )
 
-# Left Sidebar Navigation
+# Left Sidebar with Expandable Sub-Menus
 with st.sidebar:
     st.markdown("### 🎓 UMPSA-Care AI")
     st.caption("BSD3513 Introduction to AI • Group H")
 
-    for label in PAGES:
-        is_active = st.session_state.active_page == label
+    for page_name, sections in MENU.items():
+        is_page_active = st.session_state.active_page == page_name
+        arrow = " ⌄" if is_page_active else " ›"
         if st.button(
-            label,
-            key=f"side_{label}",
+            f"{page_name}{arrow}",
+            key=f"nav_{page_name}",
             use_container_width=True,
-            type="primary" if is_active else "secondary",
+            type="primary" if is_page_active else "secondary",
         ):
-            st.session_state.active_page = label
+            st.session_state.active_page = page_name
+            st.session_state.active_section = sections[0]
             st.rerun()
+
+        # Show sub-menu items underneath the active parent tab
+        if is_page_active:
+            for sec in sections:
+                is_sec_active = st.session_state.active_section == sec
+                prefix = "   ● " if is_sec_active else "   ○ "
+                if st.button(
+                    f"{prefix}{sec}",
+                    key=f"sub_{page_name}_{sec}",
+                    use_container_width=True,
+                    type="secondary",
+                ):
+                    st.session_state.active_section = sec
+                    st.rerun()
 
     st.markdown(
         """<div class="sidebar-card">
@@ -299,7 +271,6 @@ with st.sidebar:
         </div>""",
         unsafe_allow_html=True,
     )
-
     st.markdown(
         """<div class="sidebar-card">
             <b>👥 Group H — UMPSA</b><br>
@@ -310,7 +281,6 @@ with st.sidebar:
         </div>""",
         unsafe_allow_html=True,
     )
-    st.caption("Dataset: 500-student synthetic UMPSA benchmark.")
 
 # Top Header Bar
 st.markdown(
@@ -336,16 +306,18 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-# Unified White Portal Card for Every Tab
+# Render ONLY the Selected Sub-Section inside the White Portal Card
 with st.container(border=True):
-    if st.session_state.active_page == PAGES[0]:
-        render_tab1()
-    elif st.session_state.active_page == PAGES[1]:
-        render_prediction_tab()
-    elif st.session_state.active_page == PAGES[2]:
-        render_tab3()
+    page = st.session_state.active_page
+    sec = st.session_state.active_section
+    if page == "📊 Data & Cohort Explorer":
+        render_tab1(section=sec)
+    elif page == "🎯 Single-Student Predictor":
+        render_prediction_tab(section=sec)
+    elif page == "🏆 AI Model Benchmark":
+        render_tab3(section=sec)
     else:
-        render_tab4()
+        render_tab4(section=sec)
 
 # Footer
 st.markdown(
