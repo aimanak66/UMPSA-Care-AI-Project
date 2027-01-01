@@ -1,4 +1,14 @@
 import streamlit as st
+import base64
+from pathlib import Path
+
+def get_logo_b64(path="assets/umpsa_logo.png"):
+    p = Path(path)
+    if p.exists():
+        return base64.b64encode(p.read_bytes()).decode()
+    return ""
+
+logo_b64 = get_logo_b64()
 
 from src.tab1 import render_tab1
 from src.tab2 import render_prediction_tab
@@ -75,26 +85,14 @@ html, body, .stApp, h1, h2, h3, h4, h5, h6, p, label, button, input, select, tex
 header[data-testid="stHeader"] {{
     background: #103D85 !important;
     border-bottom: 4px solid #FACC15 !important;
-    height: 3.6rem !important;
+    height: 4.5rem !important;
     z-index: 999 !important;
     position: fixed !important;
     top: 0 !important;
     left: 0 !important;
     right: 0 !important;
 }}
-header[data-testid="stHeader"]::before {{
-    content: "🎓  UMPSA-Care AI";
-    position: absolute;
-    left: 4.2rem;
-    top: 50%;
-    transform: translateY(-50%);
-    color: #FFFFFF;
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: 1.2rem;
-    font-weight: 800;
-    letter-spacing: -0.01em;
-    pointer-events: none;
-}}
+
 header[data-testid="stHeader"]::after {{
     content: "BSD3513 • Group H";
     position: absolute;
@@ -124,8 +122,8 @@ button[data-testid="stExpandSidebarButton"],
 section[data-testid="stSidebar"] {{
     background-color: #E8F5F5 !important;
     border-right: 3px solid #0D9488 !important;
-    top: 3.6rem !important;
-    height: calc(100vh - 3.6rem) !important;
+    top: 4.5rem !important;
+    height: calc(100vh - 4.5rem) !important;
     width: {sidebar_width} !important;
     min-width: {sidebar_width} !important;
     max-width: {sidebar_width} !important;
@@ -174,7 +172,7 @@ section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar button p {{
 
 /* Main content padding */
 .block-container {{
-    padding-top: 4.4rem !important;
+    padding-top: 5.3rem !important;
     padding-left: 1.5rem !important;
     padding-right: 1.5rem !important;
     padding-bottom: 2rem !important;
@@ -254,7 +252,7 @@ section[data-testid="stSidebar"] [data-testid="stVerticalBlock"] {{
 /* Pin ✕ / ☰ Toggle Button at Top-Left of Navy Bar */
 section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar button {{
     position: fixed !important;
-    top: 0.6rem !important;
+    top: 1.05rem !important;
     left: 0.85rem !important;
     width: 2.3rem !important;
     min-width: 2.3rem !important;
@@ -507,6 +505,20 @@ section[data-testid="stSidebar"] [data-testid="stElementContainer"]:not(.st-key-
 '''}
 
 </style>""",
+    unsafe_allow_html=True,
+)
+
+logo_html = (
+    f'<img src="data:image/png;base64,{logo_b64}" style="height:52px; width:auto; margin-right:12px;" />'
+    if logo_b64 else "🎓 "
+)
+st.markdown(
+    f"""<div style="position:fixed; top:0; left:4.2rem; height:4.5rem; display:flex; align-items:center; z-index:10001; pointer-events:none;">
+        {logo_html}
+        <span style="color:#FFFFFF; font-family:'Plus Jakarta Sans',sans-serif; font-size:1.3rem; font-weight:800; letter-spacing:-0.01em;">
+            UMPSA-Care AI
+        </span>
+    </div>""",
     unsafe_allow_html=True,
 )
 
