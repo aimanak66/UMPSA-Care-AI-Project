@@ -601,7 +601,9 @@ with st.sidebar:
                     ):
                         st.session_state.active_page = page_name
                         st.session_state.active_section = sec
-                        st.session_state.mini_sidebar = True
+                        ua = st.context.headers.get("User-Agent", "").lower()
+                        if any(k in ua for k in ("iphone", "android", "mobile")):
+                            st.session_state.mini_sidebar = True
                         st.rerun()
 
         st.markdown(
