@@ -321,19 +321,6 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-# Quick-Access Pill Tabs
-pill_cols = st.columns(4)
-for col, label in zip(pill_cols, PAGES):
-    is_active = st.session_state.active_page == label
-    if col.button(
-        label,
-        key=f"top_{label}",
-        use_container_width=True,
-        type="primary" if is_active else "secondary",
-    ):
-        st.session_state.active_page = label
-        st.rerun()
-
 # Hero Banner
 st.markdown(
     """<div class="portal-hero">
