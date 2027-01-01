@@ -509,12 +509,17 @@ section[data-testid="stSidebar"] [data-testid="stElementContainer"]:not(.st-key-
     }}
     section[data-testid="stSidebar"] {{
         max-width: 80vw !important;
+        {"visibility: hidden !important; width: 0 !important; min-width: 0 !important; border: none !important;" if is_mini else ""}
+    }}
+    section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar button {{
+        visibility: visible !important;
     }}
     .block-container {{
         padding-left: 0.75rem !important;
         padding-right: 0.75rem !important;
     }}
 }}
+
 
 </style>""",
     unsafe_allow_html=True,
