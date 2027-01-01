@@ -64,7 +64,7 @@ header[data-testid="stHeader"] {
     background: #103D85 !important;
     border-bottom: 4px solid #FACC15 !important;
     height: 3.6rem !important;
-    z-index: 999999 !important;
+    z-index: 999 !important;
     position: fixed !important;
     top: 0 !important;
     left: 0 !important;
@@ -106,28 +106,42 @@ header[data-testid="stHeader"] [data-testid="stIconMaterial"] {
     color: #FFFFFF !important;
     fill: #FFFFFF !important;
 }
-/* Pin both Open & Close Sidebar buttons to the exact same top-left spot on the Navy Bar */
+/* Pin Open (☰) & Close (✕) Sidebar buttons to the exact top-left of the Navy Bar */
 [data-testid="stSidebarCollapseButton"],
 [data-testid="stExpandSidebarButton"] {
     position: fixed !important;
     top: 0.55rem !important;
     left: 0.85rem !important;
-    z-index: 1000000 !important;
+    z-index: 10000 !important;
 }
 [data-testid="stSidebarCollapseButton"] button,
 [data-testid="stExpandSidebarButton"] button {
-    border: 1.5px solid rgba(255, 255, 255, 0.75) !important;
+    width: 2.3rem !important;
+    height: 2.3rem !important;
+    border: 1.5px solid rgba(255, 255, 255, 0.8) !important;
     border-radius: 10px !important;
-    background: rgba(255, 255, 255, 0.1) !important;
-    color: #FFFFFF !important;
+    background: rgba(255, 255, 255, 0.12) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
 }
-[data-testid="stSidebarCollapseButton"] svg,
-[data-testid="stExpandSidebarButton"] svg,
-[data-testid="stSidebarCollapseButton"] [data-testid="stIconMaterial"],
-[data-testid="stExpandSidebarButton"] [data-testid="stIconMaterial"] {
-    color: #FFFFFF !important;
-    fill: #FFFFFF !important;
+[data-testid="stSidebarCollapseButton"] button *,
+[data-testid="stExpandSidebarButton"] button * {
+    display: none !important;
 }
+[data-testid="stSidebarCollapseButton"] button::after {
+    content: "✕";
+    color: #FFFFFF;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+[data-testid="stExpandSidebarButton"] button::after {
+    content: "☰";
+    color: #FFFFFF;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
 
 [data-testid="stToolbarActions"],
 [data-testid="stMainMenu"],
@@ -139,7 +153,7 @@ section[data-testid="stSidebar"] {
     border-right: 3px solid #0D9488;
     top: 3.6rem !important;
     height: calc(100vh - 3.6rem) !important;
-    z-index: 999 !important;
+    z-index: 1000 !important;
 }
 section[data-testid="stSidebar"] > div:first-child {
     padding-top: 1rem !important;
