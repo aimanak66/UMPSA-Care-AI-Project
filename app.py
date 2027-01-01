@@ -13,21 +13,21 @@ st.set_page_config(
 )
 
 MENU = {
-    "📊 Data & Cohort Explorer": [
+    "Data & Cohort Explorer": [
         "Student Data Explorer",
         "EDA Charts (All Students)",
         "Data Dictionary",
     ],
-    "🎯 Single-Student Predictor": [
+    "Single-Student Predictor": [
         "Risk Prediction Form",
         "Model CV & Holdout Summary",
     ],
-    "🏆 AI Model Benchmark": [
+    "AI Model Benchmark": [
         "Performance Metrics Table",
         "Confusion Matrix",
         "ROC Curves",
     ],
-    "🔍 SHAP XAI & Batch Screener": [
+    "SHAP XAI & Batch Screener": [
         "Global SHAP Importance",
         "Batch Cohort CSV Screener",
         "Individual SHAP Drill-Down",
@@ -35,9 +35,11 @@ MENU = {
 }
 
 if "active_page" not in st.session_state:
-    st.session_state.active_page = "📊 Data & Cohort Explorer"
+    st.session_state.active_page = "Data & Cohort Explorer"
 if "active_section" not in st.session_state:
     st.session_state.active_section = MENU[st.session_state.active_page][0]
+if "expanded_page" not in st.session_state:
+    st.session_state.expanded_page = "Data & Cohort Explorer"
 
 st.markdown(
     '<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">',
@@ -52,8 +54,7 @@ st.markdown(
 html, body, .stApp, h1, h2, h3, h4, h5, h6, p, label, button, input, select, textarea, li, td, th,
 [data-testid="stMarkdownContainer"],
 [data-testid="stMetricValue"],
-[data-testid="stMetricLabel"],
-[data-testid="stSidebar"] *:not([data-testid="stIconMaterial"]) {
+[data-testid="stMetricLabel"] {
     font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
 }
 .stApp { background-color: #F3F6FA; }
@@ -126,31 +127,34 @@ header[data-testid="stHeader"] { background: transparent !important; }
     font-weight: 800;
 }
 
-/* Sidebar: Mint-Teal Tint + Nested Sub-Menu Styling */
+/* Sidebar: Mint-Teal Tint + True Left-Aligned Navigation */
 section[data-testid="stSidebar"] {
     background-color: #E8F5F5;
     border-right: 3px solid #0D9488;
 }
 section[data-testid="stSidebar"] .stButton > button {
     width: 100%;
-    text-align: left !important;
+    display: flex !important;
     justify-content: flex-start !important;
+    align-items: center !important;
+    text-align: left !important;
     background: transparent !important;
     border: none !important;
     border-left: 4px solid transparent !important;
     border-radius: 10px !important;
     color: #0F3D82 !important;
     font-weight: 600 !important;
-    padding: 0.5rem 0.8rem !important;
+    padding: 0.48rem 0.85rem !important;
     box-shadow: none !important;
 }
 section[data-testid="stSidebar"] .stButton > button > div {
+    display: flex !important;
+    justify-content: flex-start !important;
     width: 100% !important;
-    text-align: left !important;
 }
 section[data-testid="stSidebar"] .stButton > button p {
     text-align: left !important;
-    width: 100% !important;
+    margin: 0 !important;
 }
 section[data-testid="stSidebar"] .stButton > button:hover {
     background: rgba(255, 255, 255, 0.65) !important;
@@ -239,37 +243,46 @@ div[data-testid="stFullScreenFrame"] > div {
     unsafe_allow_html=True,
 )
 
-# Left Sidebar with Expandable Sub-Menus
+# Left Sidebar with Toggleable Expand/Collapse + Outline Material Icons
 with st.sidebar:
     st.markdown("### 🎓 UMPSA-Care AI")
     st.caption("BSD3513 Introduction to AI • Group H")
 
     for page_name, sections in MENU.items():
         is_page_active = st.session_state.active_page == page_name
-        arrow = " ⌄" if is_page_active else " ›"
+        is_expanded = st.session_state.expanded_page == page_name
+        arrow = "  ⌄" if is_expanded else "  ›"
+
         if st.button(
             f"{page_name}{arrow}",
             key=f"nav_{page_name}",
+            icon=":material/folder:",
             use_container_width=True,
             type="primary" if is_page_active else "secondary",
         ):
-            st.session_state.active_page = page_name
-            st.session_state.active_section = sections[0]
+            if is_expanded:
+                st.session_state.expanded_page = None
+            else:
+                st.session_state.expanded_page = page_name
+                st.session_state.active_page = page_name
+                st.session_state.active_section = sections[0]
             st.rerun()
 
-        # Show sub-menu items underneath the active parent tab
-        if is_page_active:
+        if is_expanded:
             for sec in sections:
-                is_sec_active = st.session_state.active_section == sec
-                prefix = "   ● " if is_sec_active else "   ○ "
-                if st.button(
-                    f"{prefix}{sec}",
-                    key=f"sub_{page_name}_{sec}",
-                    use_container_width=True,
-                    type="secondary",
-                ):
-                    st.session_state.active_section = sec
-                    st.rerun()
+                is_sec_active = is_page_active and st.session_state.active_section == sec
+                sub_col1, sub_col2 = st.columns([0.1, 0.9])
+                with sub_col2:
+                    if st.button(
+                        f"**{sec}**" if is_sec_active else sec,
+                        key=f"sub_{page_name}_{sec}",
+                        icon=":material/deployed_code:",
+                        use_container_width=True,
+                        type="secondary",
+                    ):
+                        st.session_state.active_page = page_name
+                        st.session_state.active_section = sec
+                        st.rerun()
 
     st.markdown(
         """<div class="sidebar-card">
@@ -314,15 +327,15 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-# Render ONLY the Selected Sub-Section inside the White Portal Card
+# Render Selected Sub-Section inside the White Portal Card
 with st.container(border=True):
     page = st.session_state.active_page
     sec = st.session_state.active_section
-    if page == "📊 Data & Cohort Explorer":
+    if page == "Data & Cohort Explorer":
         render_tab1(section=sec)
-    elif page == "🎯 Single-Student Predictor":
+    elif page == "Single-Student Predictor":
         render_prediction_tab(section=sec)
-    elif page == "🏆 AI Model Benchmark":
+    elif page == "AI Model Benchmark":
         render_tab3(section=sec)
     else:
         render_tab4(section=sec)
