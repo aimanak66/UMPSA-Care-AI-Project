@@ -158,13 +158,24 @@ section[data-testid="stSidebar"] {
     height: calc(100vh - 3.6rem) !important;
     z-index: 1000 !important;
 }
-section[data-testid="stSidebar"] > div:first-child {
-    padding-top: 1rem !important;
+/* Remove empty top gap inside the sidebar */
+[data-testid="stSidebarHeader"] {
+    height: 0.75rem !important;
+    padding: 0 !important;
+    margin: 0 !important;
 }
+[data-testid="stSidebarUserContent"] {
+    padding-top: 0.25rem !important;
+}
+
+/* Tighten empty space between sidebar and main content */
 .block-container {
-    padding-top: 4.8rem !important;
-    padding-bottom: 2rem;
+    padding-top: 4.4rem !important;
+    padding-left: 1.5rem !important;
+    padding-right: 1.5rem !important;
+    padding-bottom: 2rem !important;
 }
+
 
 /* Inline pill badges for markdown code tags */
 code {
