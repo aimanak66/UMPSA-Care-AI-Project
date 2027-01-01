@@ -496,6 +496,12 @@ section[data-testid="stSidebar"] [class*="st-key-mini_"] {{
     transform: translateX(3px) !important;
 }}
 {"" if is_mini else '''
+section[data-testid="stSidebar"] [data-testid="stVerticalBlock"],
+section[data-testid="stSidebar"] [data-testid="stElementContainer"],
+section[data-testid="stSidebar"] .stButton {
+    width: 100% !important;
+    align-items: stretch !important;
+}
 section[data-testid="stSidebar"] .stButton > button {
     width: 100% !important;
     display: flex !important;
@@ -505,7 +511,6 @@ section[data-testid="stSidebar"] .stButton > button {
 }
 section[data-testid="stSidebar"] .stButton > button div,
 section[data-testid="stSidebar"] .stButton > button p {
-    width: 100% !important;
     text-align: left !important;
     justify-content: flex-start !important;
 }
@@ -519,7 +524,9 @@ section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar .stButton > button 
     justify-content: center !important;
     padding: 0 !important;
 }
+section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar .stButton > button div,
 section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar .stButton > button p {
+    justify-content: center !important;
     text-align: center !important;
 }
 '''}
