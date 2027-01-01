@@ -297,6 +297,32 @@ section[data-testid="stSidebar"] .stButton > button[kind="primary"] {{
     font-weight: 800 !important;
     box-shadow: 0 3px 10px rgba(15, 61, 130, 0.08) !important;
 }}
+/* Remove top empty gap from the pinned toggle button wrapper */
+section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar {{
+    height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}}
+section[data-testid="stSidebar"] [data-testid="stVerticalBlock"] {{
+    gap: {"0.25rem" if is_mini else "0.5rem"} !important;
+}}
+
+/* MyGading Mini Rail: clean borderless icons + crisp white active square with teal left bar */
+section[data-testid="stSidebar"] .stButton > button {{
+    border: none !important;
+    background: transparent !important;
+    aspect-ratio: {"1 / 1" if is_mini else "auto"} !important;
+    width: {"52px" if is_mini else "100%"} !important;
+    height: {"52px" if is_mini else "auto"} !important;
+}}
+section[data-testid="stSidebar"] .stButton > button[kind="primary"] {{
+    background: #FFFFFF !important;
+    color: #0D9488 !important;
+    border-left: 4px solid #0D9488 !important;
+    border-radius: 12px !important;
+    box-shadow: 0 3px 10px rgba(15, 61, 130, 0.08) !important;
+}}
+
 .sidebar-card {{
     background: #FFFFFF;
     border-left: 4px solid #0D9488;
