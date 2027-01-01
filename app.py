@@ -51,7 +51,7 @@ if "mini_sidebar" not in st.session_state:
     st.session_state.mini_sidebar = False
 
 is_mini = st.session_state.mini_sidebar
-sidebar_width = "68px" if is_mini else "285px"
+sidebar_width = "68px" if is_mini else "300px"
 
 st.markdown(
     '<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">',
@@ -417,31 +417,45 @@ div[data-testid="stImage"] {{
 [data-testid="stSidebarHeader"] {{ display: none !important; }}
 [data-testid="stSidebarUserContent"] {{
     padding-top: 0.5rem !important;
-    padding-left: {"0px" if is_mini else "0.75rem"} !important;
-    padding-right: {"0px" if is_mini else "0.75rem"} !important;
+    padding-left: {"8px" if is_mini else "0.75rem"} !important;
+    padding-right: {"8px" if is_mini else "0.75rem"} !important;
 }}
 
-/* Semua butang menu sidebar sama tinggi (44px, 1 baris penuh) & segi empat sama (44x44) bila mini */
-section[data-testid="stSidebar"] div:not(.st-key-toggle_mini_sidebar) > .stButton > button {{
-    width: {"44px" if is_mini else "100%"} !important;
-    min-width: {"44px" if is_mini else "100%"} !important;
-    max-width: {"44px" if is_mini else "100%"} !important;
-    height: 44px !important;
-    min-height: 44px !important;
-    max-height: 44px !important;
+/* Full sidebar mode: semua item 1 baris, rata kiri, tinggi seragam 42px */
+section[data-testid="stSidebar"] .stButton {{
+    display: block !important;
+    width: 100% !important;
+}}
+section[data-testid="stSidebar"] [class*="st-key-nav_"] button,
+section[data-testid="stSidebar"] [class*="st-key-sub_"] button {{
+    width: 100% !important;
+    height: 42px !important;
+    min-height: 42px !important;
+    justify-content: flex-start !important;
     white-space: nowrap !important;
+    font-size: 0.85rem !important;
+    padding: 0 2.1rem 0 0.75rem !important;
+}}
+
+/* Mini sidebar mode: 100% SEGI EMPAT SAMA (46x46), tiada border kelabu, aktif putih + bar teal */
+section[data-testid="stSidebar"] [class*="st-key-mini_"] button {{
+    width: 46px !important;
+    min-width: 46px !important;
+    max-width: 46px !important;
+    height: 46px !important;
+    min-height: 46px !important;
+    max-height: 46px !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
     border: none !important;
     background: transparent !important;
     color: #0F3D82 !important;
-    font-size: 0.84rem !important;
-    padding: {"0" if is_mini else "0 1.8rem 0 0.75rem"} !important;
+    border-radius: 12px !important;
 }}
-
-section[data-testid="stSidebar"] div:not(.st-key-toggle_mini_sidebar) > .stButton > button[kind="primary"] {{
+section[data-testid="stSidebar"] [class*="st-key-mini_"] button[kind="primary"] {{
     background: #FFFFFF !important;
     color: #0D9488 !important;
     border-left: 4px solid #0D9488 !important;
-    border-radius: 12px !important;
     box-shadow: 0 3px 10px rgba(15, 61, 130, 0.08) !important;
 }}
 
@@ -462,6 +476,7 @@ section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar button {{
     color: #FFFFFF !important;
     z-index: 10000 !important;
 }}
+
 </style>""",
     unsafe_allow_html=True,
 )
