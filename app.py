@@ -503,20 +503,26 @@ section[data-testid="stSidebar"] .stButton > button {
     position: relative !important;
     padding: 0 2.4rem 0 0.85rem !important;
 }
+section[data-testid="stSidebar"] .stButton > button div,
+section[data-testid="stSidebar"] .stButton > button p {
+    width: 100% !important;
+    text-align: left !important;
+    justify-content: flex-start !important;
+}
 section[data-testid="stSidebar"] .stButton > button p [data-testid="stIconMaterial"] {
     position: absolute !important;
     right: 0.75rem !important;
 }
 section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar .stButton > button {
+    position: fixed !important;
+    width: 2.3rem !important;
     justify-content: center !important;
     padding: 0 !important;
 }
+section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar .stButton > button p {
+    text-align: center !important;
+}
 '''}
-
-
-
-
-
 
 </style>""",
     unsafe_allow_html=True,
