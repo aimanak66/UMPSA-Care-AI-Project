@@ -51,7 +51,7 @@ if "mini_sidebar" not in st.session_state:
     st.session_state.mini_sidebar = False
 
 is_mini = st.session_state.mini_sidebar
-sidebar_width = "72px" if is_mini else "290px"
+sidebar_width = "76px" if is_mini else "290px"
 
 st.markdown(
     '<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">',
@@ -237,6 +237,8 @@ code {{
 /* Sidebar Navigation Buttons */
 section[data-testid="stSidebar"] .stButton > button {{
     width: {"44px" if is_mini else "100%"} !important;
+    min-width: {"46px" if is_mini else "100%"} !important;
+    max-width: {"46px" if is_mini else "100%"} !important;
     height: {"44px" if is_mini else "auto"} !important;
     min-height: {"44px" if is_mini else "auto"} !important;
     margin: {"0 auto" if is_mini else "0"} !important;
@@ -396,7 +398,7 @@ with st.sidebar:
         st.rerun()
 
     if is_mini:
-        # MyGading-style Mini Icon-Only Rail
+        # MyGading-style Mini Icon-Only Rail (auto-expands sidebar on click)
         for page_name, sections in MENU.items():
             is_page_active = st.session_state.active_page == page_name
             if st.button(
@@ -404,13 +406,15 @@ with st.sidebar:
                 key=f"mini_{page_name}",
                 icon=PAGE_ICONS[page_name],
                 help=page_name,
-                use_container_width=True,
+                use_container_width=False,
                 type="primary" if is_page_active else "secondary",
             ):
                 st.session_state.active_page = page_name
                 st.session_state.active_section = sections[0]
                 st.session_state.expanded_page = page_name
+                st.session_state.mini_sidebar = False
                 st.rerun()
+
     else:
         # Full Expandable Sidebar Navigation
         for page_name, sections in MENU.items():
