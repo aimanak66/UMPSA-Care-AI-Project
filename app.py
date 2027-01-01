@@ -151,10 +151,14 @@ section[data-testid="stSidebar"][aria-expanded="false"] {
     width: 66px !important;
     min-width: 66px !important;
     max-width: 66px !important;
+    margin-left: 0 !important;
+    left: 0 !important;
+    position: fixed !important;
     transform: none !important;
     visibility: visible !important;
     overflow: hidden !important;
 }
+
 section[data-testid="stSidebar"][aria-expanded="false"] [data-testid="stSidebarUserContent"] {
     padding: 0.5rem 0.45rem !important;
 }
