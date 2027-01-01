@@ -487,6 +487,23 @@ section[data-testid="stSidebar"] [class*="st-key-nav_"] button p {
     width: 100% !important;
 }
 '''}
+{"" if is_mini else '''
+section[data-testid="stSidebar"] [class*="st-key-nav_"] button [data-testid="stMarkdownContainer"],
+section[data-testid="stSidebar"] [class*="st-key-sub_"] button [data-testid="stMarkdownContainer"] {
+    flex: 1 1 0% !important;
+    width: 100% !important;
+    text-align: left !important;
+}
+section[data-testid="stSidebar"] [class*="st-key-nav_"] button p {
+    display: flex !important;
+    width: 100% !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+}
+section[data-testid="stSidebar"] [class*="st-key-nav_"] button p span {
+    margin-left: auto !important;
+}
+'''}
 
 </style>""",
     unsafe_allow_html=True,
