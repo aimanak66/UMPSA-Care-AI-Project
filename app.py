@@ -51,7 +51,7 @@ if "mini_sidebar" not in st.session_state:
     st.session_state.mini_sidebar = False
 
 is_mini = st.session_state.mini_sidebar
-sidebar_width = "68px" if is_mini else "260px"
+sidebar_width = "68px" if is_mini else "285px"
 
 st.markdown(
     '<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">',
@@ -421,19 +421,22 @@ div[data-testid="stImage"] {{
     padding-right: {"0px" if is_mini else "0.75rem"} !important;
 }}
 
-/* Sidebar menu buttons ONLY (excludes the top-left ✕ / ☰ toggle button) */
+/* Semua butang menu sidebar sama tinggi (44px, 1 baris penuh) & segi empat sama (44x44) bila mini */
 section[data-testid="stSidebar"] div:not(.st-key-toggle_mini_sidebar) > .stButton > button {{
-    width: {"48px" if is_mini else "100%"} !important;
-    min-width: {"48px" if is_mini else "100%"} !important;
-    max-width: {"48px" if is_mini else "100%"} !important;
-    height: {"48px" if is_mini else "auto"} !important;
-    min-height: {"48px" if is_mini else "auto"} !important;
-    max-height: {"48px" if is_mini else "none"} !important;
+    width: {"44px" if is_mini else "100%"} !important;
+    min-width: {"44px" if is_mini else "100%"} !important;
+    max-width: {"44px" if is_mini else "100%"} !important;
+    height: 44px !important;
+    min-height: 44px !important;
+    max-height: 44px !important;
+    white-space: nowrap !important;
     border: none !important;
     background: transparent !important;
     color: #0F3D82 !important;
-    padding: {"0" if is_mini else "0.45rem 1.8rem 0.45rem 0.7rem"} !important;
+    font-size: 0.84rem !important;
+    padding: {"0" if is_mini else "0 1.8rem 0 0.75rem"} !important;
 }}
+
 section[data-testid="stSidebar"] div:not(.st-key-toggle_mini_sidebar) > .stButton > button[kind="primary"] {{
     background: #FFFFFF !important;
     color: #0D9488 !important;
