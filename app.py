@@ -144,6 +144,14 @@ section[data-testid="stSidebar"] .stButton > button {
     padding: 0.5rem 0.8rem !important;
     box-shadow: none !important;
 }
+section[data-testid="stSidebar"] .stButton > button > div {
+    width: 100% !important;
+    text-align: left !important;
+}
+section[data-testid="stSidebar"] .stButton > button p {
+    text-align: left !important;
+    width: 100% !important;
+}
 section[data-testid="stSidebar"] .stButton > button:hover {
     background: rgba(255, 255, 255, 0.65) !important;
 }
