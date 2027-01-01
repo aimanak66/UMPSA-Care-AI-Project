@@ -150,7 +150,7 @@ section[data-testid="stSidebar"] .stButton {{
 section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar button {{
     position: fixed !important;
     top: 0.55rem !important;
-    left: 0.85rem !important;
+    left: 15px !important;
     z-index: 10000 !important;
     width: 2.3rem !important;
     height: 2.3rem !important;
@@ -417,8 +417,8 @@ div[data-testid="stImage"] {{
 [data-testid="stSidebarHeader"] {{ display: none !important; }}
 [data-testid="stSidebarUserContent"] {{
     padding-top: 0.5rem !important;
-    padding-left: {"8px" if is_mini else "0.75rem"} !important;
-    padding-right: {"8px" if is_mini else "0.75rem"} !important;
+    padding-left: {"11px" if is_mini else "0.75rem"} !important;
+    padding-right: {"11px" if is_mini else "0.75rem"} !important;
 }}
 
 /* Full sidebar mode: semua item 1 baris, rata kiri, tinggi seragam 42px */
@@ -436,6 +436,12 @@ section[data-testid="stSidebar"] [class*="st-key-sub_"] button {{
     font-size: 0.85rem !important;
     padding: 0 2.1rem 0 0.75rem !important;
 }}
+section[data-testid="stSidebar"] [class*="st-key-nav_"] button > div,
+section[data-testid="stSidebar"] [class*="st-key-sub_"] button > div {{
+    justify-content: flex-start !important;
+    text-align: left !important;
+}}
+
 
 /* Mini sidebar mode: 100% SEGI EMPAT SAMA (46x46), tiada border kelabu, aktif putih + bar teal */
 section[data-testid="stSidebar"] [class*="st-key-mini_"] button {{
@@ -487,7 +493,6 @@ with st.sidebar:
     if st.button(
         "☰" if is_mini else "✕",
         key="toggle_mini_sidebar",
-        help="Expand Sidebar" if is_mini else "Collapse to Mini Icons",
     ):
         st.session_state.mini_sidebar = not is_mini
         st.rerun()
