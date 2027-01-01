@@ -51,7 +51,7 @@ if "mini_sidebar" not in st.session_state:
     st.session_state.mini_sidebar = False
 
 is_mini = st.session_state.mini_sidebar
-sidebar_width = "76px" if is_mini else "290px"
+sidebar_width = "68px" if is_mini else "260px"
 
 st.markdown(
     '<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">',
@@ -413,17 +413,16 @@ div[data-testid="stImage"] {{
     color: #0F3D82;
     font-size: 0.85rem;
 }}
-/* Remove top empty space in sidebar completely */
+/* Remove top empty space in sidebar */
 [data-testid="stSidebarHeader"] {{ display: none !important; }}
 [data-testid="stSidebarUserContent"] {{
-    padding-top: 0.35rem !important;
-    padding-left: {"0px" if is_mini else "0.85rem"} !important;
-    padding-right: {"0px" if is_mini else "0.85rem"} !important;
+    padding-top: 0.5rem !important;
+    padding-left: {"0px" if is_mini else "0.75rem"} !important;
+    padding-right: {"0px" if is_mini else "0.75rem"} !important;
 }}
 
-/* Override Streamlit's exact base button selectors for true 48x48 MyGading squares */
-section[data-testid="stSidebar"] button[data-testid="stBaseButton-secondary"],
-section[data-testid="stSidebar"] button[data-testid="stBaseButton-primary"] {{
+/* Sidebar menu buttons ONLY (excludes the top-left ✕ / ☰ toggle button) */
+section[data-testid="stSidebar"] div:not(.st-key-toggle_mini_sidebar) > .stButton > button {{
     width: {"48px" if is_mini else "100%"} !important;
     min-width: {"48px" if is_mini else "100%"} !important;
     max-width: {"48px" if is_mini else "100%"} !important;
@@ -433,14 +432,32 @@ section[data-testid="stSidebar"] button[data-testid="stBaseButton-primary"] {{
     border: none !important;
     background: transparent !important;
     color: #0F3D82 !important;
-    padding: {"0" if is_mini else "0.46rem 2rem 0.46rem 0.75rem"} !important;
+    padding: {"0" if is_mini else "0.45rem 1.8rem 0.45rem 0.7rem"} !important;
 }}
-section[data-testid="stSidebar"] button[data-testid="stBaseButton-primary"] {{
+section[data-testid="stSidebar"] div:not(.st-key-toggle_mini_sidebar) > .stButton > button[kind="primary"] {{
     background: #FFFFFF !important;
     color: #0D9488 !important;
     border-left: 4px solid #0D9488 !important;
     border-radius: 12px !important;
     box-shadow: 0 3px 10px rgba(15, 61, 130, 0.08) !important;
+}}
+
+/* Keep ✕ / ☰ toggle button locked at top-left of the Navy Bar */
+section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar button {{
+    position: fixed !important;
+    top: 0.6rem !important;
+    left: 0.85rem !important;
+    width: 2.3rem !important;
+    min-width: 2.3rem !important;
+    max-width: 2.3rem !important;
+    height: 2.3rem !important;
+    min-height: 2.3rem !important;
+    padding: 0 !important;
+    border: 1.5px solid rgba(255, 255, 255, 0.85) !important;
+    border-radius: 10px !important;
+    background: rgba(255, 255, 255, 0.12) !important;
+    color: #FFFFFF !important;
+    z-index: 10000 !important;
 }}
 </style>""",
     unsafe_allow_html=True,
