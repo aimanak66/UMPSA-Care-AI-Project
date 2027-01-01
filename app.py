@@ -58,13 +58,33 @@ html, body, .stApp, h1, h2, h3, h4, h5, h6, p, label, button, input, select, tex
     font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
 }
 .stApp { background-color: #F3F6FA; }
-.block-container { padding-top: 2rem; padding-bottom: 2rem; }
+
+/* Full-width Navy Top Header Bar with Gold Bottom Border */
+header[data-testid="stHeader"] {
+    background: #103D85 !important;
+    border-bottom: 4px solid #FACC15 !important;
+    height: 3.4rem !important;
+}
+header[data-testid="stHeader"] button,
+header[data-testid="stHeader"] svg {
+    color: #FFFFFF !important;
+    fill: #FFFFFF !important;
+}
 [data-testid="stToolbarActions"],
 [data-testid="stMainMenu"],
 [data-testid="stAppDeployButton"] { display: none !important; }
-header[data-testid="stHeader"] { background: transparent !important; }
 
-/* Upgrade ugly green monospace `code` tags into sleek portal pill badges */
+section[data-testid="stSidebar"] {
+    background-color: #E8F5F5;
+    border-right: 3px solid #0D9488;
+    margin-top: 3.4rem !important;
+}
+.block-container {
+    padding-top: 4.5rem !important;
+    padding-bottom: 2rem;
+}
+
+/* Inline pill badges for markdown code tags */
 code {
     font-family: 'Plus Jakarta Sans', sans-serif !important;
     background-color: #E6F4F8 !important;
@@ -76,27 +96,7 @@ code {
     border: 1px solid #CBE6F0 !important;
 }
 
-.portal-topbar {
-    background: #103D85;
-    border-bottom: 4px solid #FACC15;
-    border-radius: 10px;
-    padding: 0.72rem 1.4rem;
-    margin-bottom: 0.9rem;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    color: #FFFFFF;
-    box-shadow: 0 4px 12px rgba(16, 61, 133, 0.15);
-}
-.topbar-brand { font-size: 1.12rem; font-weight: 800; letter-spacing: -0.01em; }
-.topbar-tag {
-    font-size: 0.8rem;
-    background: rgba(255, 255, 255, 0.16);
-    padding: 0.25rem 0.85rem;
-    border-radius: 999px;
-    font-weight: 600;
-}
-
+/* Hero Banner */
 .portal-hero {
     background: linear-gradient(120deg, #0B357A 0%, #1657A8 60%, #0D9488 100%);
     border-radius: 16px;
@@ -139,13 +139,10 @@ code {
     font-weight: 800;
 }
 
-/* Sidebar: Mint-Teal Tint + Left-Aligned Full-Text Navigation */
-section[data-testid="stSidebar"] {
-    background-color: #E8F5F5;
-    border-right: 3px solid #0D9488;
-}
+/* Sidebar Navigation Buttons + Right-Aligned Chevrons */
 section[data-testid="stSidebar"] .stButton > button {
     width: 100%;
+    position: relative !important;
     display: flex !important;
     justify-content: flex-start !important;
     align-items: center !important;
@@ -157,7 +154,7 @@ section[data-testid="stSidebar"] .stButton > button {
     color: #0F3D82 !important;
     font-weight: 600 !important;
     font-size: 0.88rem !important;
-    padding: 0.46rem 0.75rem !important;
+    padding: 0.46rem 2rem 0.46rem 0.75rem !important;
     box-shadow: none !important;
     white-space: normal !important;
     height: auto !important;
@@ -179,19 +176,12 @@ section[data-testid="stSidebar"] .stButton > button p {
     text-align: left !important;
     margin: 0 !important;
 }
-
-section[data-testid="stSidebar"] .stButton > button {
-    position: relative !important;
-    padding-right: 2rem !important;
-}
 section[data-testid="stSidebar"] .stButton > button p span {
     position: absolute !important;
     right: 0.75rem !important;
     top: 50% !important;
     transform: translateY(-50%) !important;
 }
-
-
 section[data-testid="stSidebar"] .stButton > button:hover {
     background: rgba(255, 255, 255, 0.65) !important;
 }
@@ -224,6 +214,8 @@ div[data-testid="stVerticalBlockBorderWrapper"] {
     box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
 }
 h1, h2, h3 { color: #0F3D82 !important; font-weight: 800 !important; }
+
+/* Equal-Height KPI Metric Cards */
 div[data-testid="stMetric"] {
     background: #FFFFFF;
     border: 1px solid #E2E8F0;
@@ -231,10 +223,15 @@ div[data-testid="stMetric"] {
     border-radius: 14px;
     padding: 0.9rem 1.1rem;
     box-shadow: 0 3px 10px rgba(15, 23, 42, 0.05);
+    min-height: 125px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
 }
 div[data-testid="stMetricLabel"] { color: #475569; font-weight: 600; font-size: 0.84rem; }
 div[data-testid="stMetricValue"] { color: #0F3D82; font-weight: 800; }
 
+/* Styled Tables */
 div[data-testid="stDataFrame"],
 div[data-testid="stTable"] {
     border: 1px solid #CBD5E1;
@@ -249,6 +246,8 @@ div[data-testid="stTable"] thead tr th {
     text-transform: uppercase;
     font-size: 0.78rem !important;
 }
+
+/* Equal-Height Graph & Image Cards */
 div[data-testid="stImage"],
 div[data-testid="stFullScreenFrame"] > div {
     background: #FFFFFF;
@@ -257,6 +256,14 @@ div[data-testid="stFullScreenFrame"] > div {
     padding: 0.6rem;
     box-shadow: 0 3px 10px rgba(15, 23, 42, 0.04);
 }
+div[data-testid="stImage"] {
+    height: 100% !important;
+    min-height: 410px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+}
+
 .stDownloadButton > button[kind="primary"],
 .stFormSubmitButton > button[kind="primary"] {
     background-color: #0D9488 !important;
@@ -336,15 +343,6 @@ with st.sidebar:
         </div>""",
         unsafe_allow_html=True,
     )
-
-# Top Header Bar
-st.markdown(
-    """<div class="portal-topbar">
-        <div class="topbar-brand">🎓 UMPSA-Care &nbsp;|&nbsp; AI Student Dropout Risk Prediction System</div>
-        <div class="topbar-tag">BSD3513 • Group H</div>
-    </div>""",
-    unsafe_allow_html=True,
-)
 
 # Hero Banner
 st.markdown(
