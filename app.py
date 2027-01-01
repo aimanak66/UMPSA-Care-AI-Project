@@ -275,7 +275,7 @@ with st.sidebar:
     for page_name, sections in MENU.items():
         is_page_active = st.session_state.active_page == page_name
         is_expanded = st.session_state.expanded_page == page_name
-        arrow = "  ∨" if is_expanded else "  ›"
+        arrow = " :material/keyboard_arrow_down:" if is_expanded else " :material/chevron_right:"
 
         if st.button(
             f"{page_name}{arrow}",
