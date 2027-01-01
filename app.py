@@ -59,14 +59,50 @@ html, body, .stApp, h1, h2, h3, h4, h5, h6, p, label, button, input, select, tex
 }
 .stApp { background-color: #F3F6FA; }
 
-/* Full-width Navy Top Header Bar with Gold Bottom Border */
+/* Full-width Navy Top Header Bar with Gold Bottom Border (Always Visible Above Sidebar) */
 header[data-testid="stHeader"] {
     background: #103D85 !important;
     border-bottom: 4px solid #FACC15 !important;
-    height: 3.4rem !important;
+    height: 3.6rem !important;
+    z-index: 999999 !important;
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
 }
+/* UMPSA-Care Title Inside Top Navy Header Bar */
+header[data-testid="stHeader"]::before {
+    content: "🎓  UMPSA-Care AI";
+    position: absolute;
+    left: 4rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #FFFFFF;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    pointer-events: none;
+}
+header[data-testid="stHeader"]::after {
+    content: "BSD3513 • Group H";
+    position: absolute;
+    right: 1.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #FFFFFF;
+    background: rgba(255, 255, 255, 0.16);
+    padding: 0.25rem 0.85rem;
+    border-radius: 999px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 600;
+    pointer-events: none;
+}
+/* Make Sidebar Toggle Icon Crisp White on Navy Bar */
 header[data-testid="stHeader"] button,
-header[data-testid="stHeader"] svg {
+header[data-testid="stHeader"] svg,
+header[data-testid="stHeader"] [data-testid="stIconMaterial"] {
     color: #FFFFFF !important;
     fill: #FFFFFF !important;
 }
@@ -74,13 +110,19 @@ header[data-testid="stHeader"] svg {
 [data-testid="stMainMenu"],
 [data-testid="stAppDeployButton"] { display: none !important; }
 
+/* Sidebar sits cleanly BELOW the Navy Header Bar */
 section[data-testid="stSidebar"] {
     background-color: #E8F5F5;
     border-right: 3px solid #0D9488;
-    margin-top: 3.4rem !important;
+    top: 3.6rem !important;
+    height: calc(100vh - 3.6rem) !important;
+    z-index: 999 !important;
+}
+section[data-testid="stSidebar"] > div:first-child {
+    padding-top: 1rem !important;
 }
 .block-container {
-    padding-top: 4.5rem !important;
+    padding-top: 4.8rem !important;
     padding-bottom: 2rem;
 }
 
@@ -286,11 +328,8 @@ div[data-testid="stImage"] {
     unsafe_allow_html=True,
 )
 
-# Left Sidebar with Toggleable Expand/Collapse + Outline Material Icons
+# Left Sidebar Navigation (Starts cleanly below the Navy Top Bar)
 with st.sidebar:
-    st.markdown("### 🎓 UMPSA-Care AI")
-    st.caption("BSD3513 Introduction to AI • Group H")
-
     for page_name, sections in MENU.items():
         is_page_active = st.session_state.active_page == page_name
         is_expanded = st.session_state.expanded_page == page_name
