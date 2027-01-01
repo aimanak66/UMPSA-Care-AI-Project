@@ -34,12 +34,24 @@ MENU = {
     ],
 }
 
+PAGE_ICONS = {
+    "Data & Cohort Explorer": ":material/bar_chart:",
+    "Single-Student Predictor": ":material/person_search:",
+    "AI Model Benchmark": ":material/model_training:",
+    "SHAP XAI & Batch Screener": ":material/insights:",
+}
+
 if "active_page" not in st.session_state:
     st.session_state.active_page = "Data & Cohort Explorer"
 if "active_section" not in st.session_state:
     st.session_state.active_section = MENU[st.session_state.active_page][0]
 if "expanded_page" not in st.session_state:
     st.session_state.expanded_page = "Data & Cohort Explorer"
+if "mini_sidebar" not in st.session_state:
+    st.session_state.mini_sidebar = False
+
+is_mini = st.session_state.mini_sidebar
+sidebar_width = "72px" if is_mini else "290px"
 
 st.markdown(
     '<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">',
@@ -47,20 +59,20 @@ st.markdown(
 )
 
 st.markdown(
-    """<style>
-:root {
+    f"""<style>
+:root {{
     --font: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
-}
+}}
 html, body, .stApp, h1, h2, h3, h4, h5, h6, p, label, button, input, select, textarea, li, td, th,
 [data-testid="stMarkdownContainer"],
 [data-testid="stMetricValue"],
-[data-testid="stMetricLabel"] {
+[data-testid="stMetricLabel"] {{
     font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
-}
-.stApp { background-color: #F3F6FA; }
+}}
+.stApp {{ background-color: #F3F6FA; }}
 
-/* Full-width Navy Top Header Bar with Gold Bottom Border (Always Visible Above Sidebar) */
-header[data-testid="stHeader"] {
+/* Full-width Navy Top Header Bar with Gold Bottom Border */
+header[data-testid="stHeader"] {{
     background: #103D85 !important;
     border-bottom: 4px solid #FACC15 !important;
     height: 3.6rem !important;
@@ -69,12 +81,11 @@ header[data-testid="stHeader"] {
     top: 0 !important;
     left: 0 !important;
     right: 0 !important;
-}
-/* UMPSA-Care Title Inside Top Navy Header Bar */
-header[data-testid="stHeader"]::before {
+}}
+header[data-testid="stHeader"]::before {{
     content: "🎓  UMPSA-Care AI";
     position: absolute;
-    left: 4rem;
+    left: 4.2rem;
     top: 50%;
     transform: translateY(-50%);
     color: #FFFFFF;
@@ -83,8 +94,8 @@ header[data-testid="stHeader"]::before {
     font-weight: 800;
     letter-spacing: -0.01em;
     pointer-events: none;
-}
-header[data-testid="stHeader"]::after {
+}}
+header[data-testid="stHeader"]::after {{
     content: "BSD3513 • Group H";
     position: absolute;
     right: 1.5rem;
@@ -98,119 +109,78 @@ header[data-testid="stHeader"]::after {
     font-size: 0.8rem;
     font-weight: 600;
     pointer-events: none;
-}
-/* Make Sidebar Toggle Icon Crisp White on Navy Bar */
-header[data-testid="stHeader"] button,
-header[data-testid="stHeader"] svg,
-header[data-testid="stHeader"] [data-testid="stIconMaterial"] {
-    color: #FFFFFF !important;
-    fill: #FFFFFF !important;
-}
-/* 1. Match Open (☰) & Close (✕) Sidebar buttons — exact same box, size & position */
-[data-testid="stSidebarCollapseButton"] button,
-button[data-testid="stExpandSidebarButton"] {
+}}
+
+/* Hide Streamlit's native sidebar toggle & top-right toolbar */
+[data-testid="stSidebarCollapseButton"],
+button[data-testid="stExpandSidebarButton"],
+[data-testid="stToolbarActions"],
+[data-testid="stMainMenu"],
+[data-testid="stAppDeployButton"] {{
+    display: none !important;
+}}
+
+/* Sidebar width dynamically switches between Full (290px) and Mini Icon Rail (72px) */
+section[data-testid="stSidebar"] {{
+    background-color: #E8F5F5 !important;
+    border-right: 3px solid #0D9488 !important;
+    top: 3.6rem !important;
+    height: calc(100vh - 3.6rem) !important;
+    width: {sidebar_width} !important;
+    min-width: {sidebar_width} !important;
+    max-width: {sidebar_width} !important;
+    z-index: 1000 !important;
+    transition: width 0.2s ease !important;
+}}
+[data-testid="stSidebarHeader"] {{
+    height: 0.5rem !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}}
+[data-testid="stSidebarUserContent"] {{
+    padding: {"0.5rem 0.4rem" if is_mini else "0.5rem 0.85rem"} !important;
+}}
+
+/* Pin Custom Toggle Button (☰ / ✕) to the exact top-left of the Navy Bar */
+section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar button {{
     position: fixed !important;
     top: 0.55rem !important;
     left: 0.85rem !important;
-    margin: 0 !important;
     z-index: 10000 !important;
-    opacity: 1 !important;
-    visibility: visible !important;
-}
-
-[data-testid="stSidebarCollapseButton"] button,
-button[data-testid="stExpandSidebarButton"] {
     width: 2.3rem !important;
     height: 2.3rem !important;
     min-height: 2.3rem !important;
     padding: 0 !important;
+    margin: 0 !important;
     border: 1.5px solid rgba(255, 255, 255, 0.85) !important;
     border-radius: 10px !important;
     background: rgba(255, 255, 255, 0.12) !important;
+    color: #FFFFFF !important;
     display: flex !important;
     align-items: center !important;
     justify-content: center !important;
-}
-[data-testid="stSidebarCollapseButton"] button *,
-button[data-testid="stExpandSidebarButton"] * {
-    display: none !important;
-}
-[data-testid="stSidebarCollapseButton"] button::after {
-    content: "✕";
-    color: #FFFFFF;
-    font-size: 1.1rem;
-    font-weight: 700;
-}
-button[data-testid="stExpandSidebarButton"]::after {
-    content: "☰";
-    color: #FFFFFF;
-    font-size: 1.15rem;
-    font-weight: 700;
-}
-
-/* 2. Mini Icon-Only Rail when Sidebar is Closed (MyGading style) */
-section[data-testid="stSidebar"][aria-expanded="false"] {
-    width: 66px !important;
-    min-width: 66px !important;
-    max-width: 66px !important;
-    margin-left: 0 !important;
-    left: 0 !important;
-    position: fixed !important;
-    transform: none !important;
-    visibility: visible !important;
-    overflow: hidden !important;
-}
-
-section[data-testid="stSidebar"][aria-expanded="false"] [data-testid="stSidebarUserContent"] {
-    padding: 0.5rem 0.45rem !important;
-}
-section[data-testid="stSidebar"][aria-expanded="false"] .stButton > button {
-    padding: 0.55rem 0 !important;
+    box-shadow: none !important;
+}}
+section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar button:hover {{
+    background: rgba(255, 255, 255, 0.24) !important;
+}}
+section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar button p {{
     justify-content: center !important;
-}
-section[data-testid="stSidebar"][aria-expanded="false"] .stButton > button > div {
-    justify-content: center !important;
-}
-section[data-testid="stSidebar"][aria-expanded="false"] .stButton > button [data-testid="stMarkdownContainer"],
-section[data-testid="stSidebar"][aria-expanded="false"] .sidebar-card {
-    display: none !important;
-}
+    color: #FFFFFF !important;
+    font-size: 1.15rem !important;
+    font-weight: 700 !important;
+}}
 
-
-
-[data-testid="stToolbarActions"],
-[data-testid="stMainMenu"],
-[data-testid="stAppDeployButton"] { display: none !important; }
-
-/* Sidebar sits cleanly BELOW the Navy Header Bar */
-section[data-testid="stSidebar"] {
-    background-color: #E8F5F5;
-    border-right: 3px solid #0D9488;
-    top: 3.6rem !important;
-    height: calc(100vh - 3.6rem) !important;
-    z-index: 1000 !important;
-}
-/* Remove empty top gap inside the sidebar */
-[data-testid="stSidebarHeader"] {
-    height: 0.75rem !important;
-    padding: 0 !important;
-    margin: 0 !important;
-}
-[data-testid="stSidebarUserContent"] {
-    padding-top: 0.25rem !important;
-}
-
-/* Tighten empty space between sidebar and main content */
-.block-container {
+/* Main content padding */
+.block-container {{
     padding-top: 4.4rem !important;
     padding-left: 1.5rem !important;
     padding-right: 1.5rem !important;
     padding-bottom: 2rem !important;
-}
-
+}}
 
 /* Inline pill badges for markdown code tags */
-code {
+code {{
     font-family: 'Plus Jakarta Sans', sans-serif !important;
     background-color: #E6F4F8 !important;
     color: #0F3D82 !important;
@@ -219,34 +189,34 @@ code {
     padding: 0.14rem 0.48rem !important;
     border-radius: 6px !important;
     border: 1px solid #CBE6F0 !important;
-}
+}}
 
 /* Hero Banner */
-.portal-hero {
+.portal-hero {{
     background: linear-gradient(120deg, #0B357A 0%, #1657A8 60%, #0D9488 100%);
     border-radius: 16px;
     padding: 1.25rem 1.7rem;
     margin-bottom: 1.1rem;
     color: #FFFFFF;
     box-shadow: 0 8px 20px rgba(16, 61, 133, 0.16);
-}
-.hero-eyebrow {
+}}
+.hero-eyebrow {{
     color: #FACC15;
     font-size: 0.74rem;
     font-weight: 800;
     letter-spacing: 0.08em;
     text-transform: uppercase;
     margin-bottom: 0.2rem;
-}
-.hero-title {
+}}
+.hero-title {{
     font-size: 1.5rem;
     font-weight: 800;
     color: #FFFFFF;
     margin: 0 0 0.55rem 0;
     letter-spacing: -0.02em;
-}
-.hero-pills { display: flex; flex-wrap: wrap; gap: 0.45rem; }
-.hero-pill {
+}}
+.hero-pills {{ display: flex; flex-wrap: wrap; gap: 0.45rem; }}
+.hero-pill {{
     background: rgba(255, 255, 255, 0.16);
     border: 1px solid rgba(255, 255, 255, 0.28);
     color: #FFFFFF;
@@ -254,24 +224,24 @@ code {
     border-radius: 999px;
     font-size: 0.75rem;
     font-weight: 600;
-}
-.hero-pill-active {
+}}
+.hero-pill-active {{
     background: #FFFFFF;
     color: #0F3D82;
     padding: 0.22rem 0.75rem;
     border-radius: 999px;
     font-size: 0.75rem;
     font-weight: 800;
-}
+}}
 
-/* Sidebar Navigation Buttons + Right-Aligned Chevrons */
-section[data-testid="stSidebar"] .stButton > button {
+/* Sidebar Navigation Buttons */
+section[data-testid="stSidebar"] .stButton > button {{
     width: 100%;
     position: relative !important;
     display: flex !important;
-    justify-content: flex-start !important;
+    justify-content: {"center" if is_mini else "flex-start"} !important;
     align-items: center !important;
-    text-align: left !important;
+    text-align: {"center" if is_mini else "left"} !important;
     background: transparent !important;
     border: none !important;
     border-left: 4px solid transparent !important;
@@ -279,45 +249,45 @@ section[data-testid="stSidebar"] .stButton > button {
     color: #0F3D82 !important;
     font-weight: 600 !important;
     font-size: 0.88rem !important;
-    padding: 0.46rem 2rem 0.46rem 0.75rem !important;
+    padding: {"0.55rem 0" if is_mini else "0.46rem 2rem 0.46rem 0.75rem"} !important;
     box-shadow: none !important;
     white-space: normal !important;
     height: auto !important;
-}
-section[data-testid="stSidebar"] .stButton > button > div {
+}}
+section[data-testid="stSidebar"] .stButton > button > div {{
     display: flex !important;
-    justify-content: flex-start !important;
+    justify-content: {"center" if is_mini else "flex-start"} !important;
     width: 100% !important;
-}
-section[data-testid="stSidebar"] .stButton > button [data-testid="stMarkdownContainer"] {
+}}
+section[data-testid="stSidebar"] .stButton > button [data-testid="stMarkdownContainer"] {{
     flex: 1 !important;
     width: 100% !important;
-}
-section[data-testid="stSidebar"] .stButton > button p {
+}}
+section[data-testid="stSidebar"] .stButton > button p {{
     display: flex !important;
     justify-content: space-between !important;
     align-items: center !important;
     width: 100% !important;
     text-align: left !important;
     margin: 0 !important;
-}
-section[data-testid="stSidebar"] .stButton > button p span {
+}}
+section[data-testid="stSidebar"] .stButton > button p span {{
     position: absolute !important;
     right: 0.75rem !important;
     top: 50% !important;
     transform: translateY(-50%) !important;
-}
-section[data-testid="stSidebar"] .stButton > button:hover {
+}}
+section[data-testid="stSidebar"] .stButton > button:hover {{
     background: rgba(255, 255, 255, 0.65) !important;
-}
-section[data-testid="stSidebar"] .stButton > button[kind="primary"] {
+}}
+section[data-testid="stSidebar"] .stButton > button[kind="primary"] {{
     background: #FFFFFF !important;
     border-left: 4px solid #0D9488 !important;
     color: #0F3D82 !important;
     font-weight: 800 !important;
     box-shadow: 0 3px 10px rgba(15, 61, 130, 0.08) !important;
-}
-.sidebar-card {
+}}
+.sidebar-card {{
     background: #FFFFFF;
     border-left: 4px solid #0D9488;
     border-radius: 12px;
@@ -327,21 +297,21 @@ section[data-testid="stSidebar"] .stButton > button[kind="primary"] {
     color: #0F3D82;
     font-size: 0.8rem;
     line-height: 1.5;
-}
+}}
 
 /* Main Content White Portal Card */
-div[data-testid="stVerticalBlockBorderWrapper"] {
+div[data-testid="stVerticalBlockBorderWrapper"] {{
     background: #FFFFFF;
     border: 1px solid #E2E8F0 !important;
     border-top: 3px solid #0D9488 !important;
     border-radius: 16px !important;
     padding: 1.25rem 1.5rem !important;
     box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
-}
-h1, h2, h3 { color: #0F3D82 !important; font-weight: 800 !important; }
+}}
+h1, h2, h3 {{ color: #0F3D82 !important; font-weight: 800 !important; }}
 
 /* Equal-Height KPI Metric Cards */
-div[data-testid="stMetric"] {
+div[data-testid="stMetric"] {{
     background: #FFFFFF;
     border: 1px solid #E2E8F0;
     border-left: 4px solid #0D9488;
@@ -352,52 +322,52 @@ div[data-testid="stMetric"] {
     display: flex !important;
     flex-direction: column !important;
     justify-content: center !important;
-}
-div[data-testid="stMetricLabel"] { color: #475569; font-weight: 600; font-size: 0.84rem; }
-div[data-testid="stMetricValue"] { color: #0F3D82; font-weight: 800; }
+}}
+div[data-testid="stMetricLabel"] {{ color: #475569; font-weight: 600; font-size: 0.84rem; }}
+div[data-testid="stMetricValue"] {{ color: #0F3D82; font-weight: 800; }}
 
 /* Styled Tables */
 div[data-testid="stDataFrame"],
-div[data-testid="stTable"] {
+div[data-testid="stTable"] {{
     border: 1px solid #CBD5E1;
     border-radius: 12px;
     overflow: hidden;
     box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
-}
-div[data-testid="stTable"] thead tr th {
+}}
+div[data-testid="stTable"] thead tr th {{
     background-color: #E6F4F8 !important;
     color: #0F3D82 !important;
     font-weight: 700 !important;
     text-transform: uppercase;
     font-size: 0.78rem !important;
-}
+}}
 
 /* Equal-Height Graph & Image Cards */
 div[data-testid="stImage"],
-div[data-testid="stFullScreenFrame"] > div {
+div[data-testid="stFullScreenFrame"] > div {{
     background: #FFFFFF;
     border: 1px solid #E2E8F0;
     border-radius: 14px;
     padding: 0.6rem;
     box-shadow: 0 3px 10px rgba(15, 23, 42, 0.04);
-}
-div[data-testid="stImage"] {
+}}
+div[data-testid="stImage"] {{
     height: 100% !important;
     min-height: 410px !important;
     display: flex !important;
     flex-direction: column !important;
     justify-content: space-between !important;
-}
+}}
 
 .stDownloadButton > button[kind="primary"],
-.stFormSubmitButton > button[kind="primary"] {
+.stFormSubmitButton > button[kind="primary"] {{
     background-color: #0D9488 !important;
     color: #FFFFFF !important;
     border: none !important;
     font-weight: 700 !important;
     border-radius: 10px !important;
-}
-.portal-footer {
+}}
+.portal-footer {{
     margin-top: 1.5rem;
     padding-top: 0.85rem;
     border-top: 1px solid #CBD5E1;
@@ -406,65 +376,92 @@ div[data-testid="stImage"] {
     align-items: center;
     color: #0F3D82;
     font-size: 0.85rem;
-}
+}}
 </style>""",
     unsafe_allow_html=True,
 )
 
-# Left Sidebar Navigation (Starts cleanly below the Navy Top Bar)
+# Left Sidebar (Full Menu OR Mini Icon-Only Rail)
 with st.sidebar:
-    for page_name, sections in MENU.items():
-        is_page_active = st.session_state.active_page == page_name
-        is_expanded = st.session_state.expanded_page == page_name
-        arrow = " :material/keyboard_arrow_down:" if is_expanded else " :material/chevron_right:"
+    # Custom ☰ / ✕ Toggle Button pinned to Top-Left of the Navy Bar
+    if st.button(
+        "☰" if is_mini else "✕",
+        key="toggle_mini_sidebar",
+        help="Expand Sidebar" if is_mini else "Collapse to Mini Icons",
+    ):
+        st.session_state.mini_sidebar = not is_mini
+        st.rerun()
 
-        if st.button(
-            f"{page_name}{arrow}",
-            key=f"nav_{page_name}",
-            icon=":material/folder:",
-            use_container_width=True,
-            type="primary" if is_page_active else "secondary",
-        ):
-            if is_expanded:
-                st.session_state.expanded_page = None
-            else:
-                st.session_state.expanded_page = page_name
+    if is_mini:
+        # MyGading-style Mini Icon-Only Rail
+        for page_name, sections in MENU.items():
+            is_page_active = st.session_state.active_page == page_name
+            if st.button(
+                "",
+                key=f"mini_{page_name}",
+                icon=PAGE_ICONS[page_name],
+                help=page_name,
+                use_container_width=True,
+                type="primary" if is_page_active else "secondary",
+            ):
                 st.session_state.active_page = page_name
                 st.session_state.active_section = sections[0]
-            st.rerun()
+                st.session_state.expanded_page = page_name
+                st.rerun()
+    else:
+        # Full Expandable Sidebar Navigation
+        for page_name, sections in MENU.items():
+            is_page_active = st.session_state.active_page == page_name
+            is_expanded = st.session_state.expanded_page == page_name
+            arrow = " :material/keyboard_arrow_down:" if is_expanded else " :material/chevron_right:"
 
-        if is_expanded:
-            for sec in sections:
-                is_sec_active = is_page_active and st.session_state.active_section == sec
-                if st.button(
-                    f"**{sec}**" if is_sec_active else sec,
-                    key=f"sub_{page_name}_{sec}",
-                    icon=":material/deployed_code:",
-                    use_container_width=True,
-                    type="secondary",
-                ):
+            if st.button(
+                f"{page_name}{arrow}",
+                key=f"nav_{page_name}",
+                icon=PAGE_ICONS[page_name],
+                use_container_width=True,
+                type="primary" if is_page_active else "secondary",
+            ):
+                if is_expanded:
+                    st.session_state.expanded_page = None
+                else:
+                    st.session_state.expanded_page = page_name
                     st.session_state.active_page = page_name
-                    st.session_state.active_section = sec
-                    st.rerun()
+                    st.session_state.active_section = sections[0]
+                st.rerun()
 
-    st.markdown(
-        """<div class="sidebar-card">
-            <b>⚡ Dual-Model Architecture</b><br>
-            • <b>Model A (Full):</b> Y1 + Y2 GPAs<br>
-            • <b>Model B (Early):</b> Y1 GPAs only
-        </div>""",
-        unsafe_allow_html=True,
-    )
-    st.markdown(
-        """<div class="sidebar-card">
-            <b>👥 Group H — UMPSA</b><br>
-            • Vasanth Kumar (SD24080)<br>
-            • Siti Nur Sabrina (SD24016)<br>
-            • Wan Nurul Syamimie (SD24021)<br>
-            • Muhamad Aiman (SD24009)
-        </div>""",
-        unsafe_allow_html=True,
-    )
+            if is_expanded:
+                for sec in sections:
+                    is_sec_active = is_page_active and st.session_state.active_section == sec
+                    if st.button(
+                        f"**{sec}**" if is_sec_active else sec,
+                        key=f"sub_{page_name}_{sec}",
+                        icon=":material/deployed_code:",
+                        use_container_width=True,
+                        type="secondary",
+                    ):
+                        st.session_state.active_page = page_name
+                        st.session_state.active_section = sec
+                        st.rerun()
+
+        st.markdown(
+            """<div class="sidebar-card">
+                <b>⚡ Dual-Model Architecture</b><br>
+                • <b>Model A (Full):</b> Y1 + Y2 GPAs<br>
+                • <b>Model B (Early):</b> Y1 GPAs only
+            </div>""",
+            unsafe_allow_html=True,
+        )
+        st.markdown(
+            """<div class="sidebar-card">
+                <b>👥 Group H — UMPSA</b><br>
+                • Vasanth Kumar (SD24080)<br>
+                • Siti Nur Sabrina (SD24016)<br>
+                • Wan Nurul Syamimie (SD24021)<br>
+                • Muhamad Aiman (SD24009)
+            </div>""",
+            unsafe_allow_html=True,
+        )
 
 # Hero Banner
 st.markdown(
