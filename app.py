@@ -505,7 +505,7 @@ section[data-testid="stSidebar"] [data-testid="stElementContainer"]:not(.st-key-
     align-items: center !important;
     text-align: left !important;
 }
-section[data-testid="stSidebar"] [data-testid="stElementContainer"]:not(.st-key-toggle_mini_sidebar) button p [data-testid="stIconMaterial"] {
+section[data-testid="stSidebar"] [data-testid="stElementContainer"]:not(.st-key-toggle_mini_sidebar) button p span {
     position: absolute !important;
     right: 0.75rem !important;
     top: 50% !important;
