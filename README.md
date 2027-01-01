@@ -1,9 +1,1 @@
-streamlit
-pandas
-numpy
-scikit-learn
-imbalanced-learn
-xgboost
-shap
-matplotlib
-openpyxl
+
