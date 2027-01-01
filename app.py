@@ -39,7 +39,6 @@ st.markdown(
         font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
     }
 
-
     .stApp {
         background-color: #F3F6FA;
     }
@@ -251,7 +250,6 @@ st.markdown(
 
     /* Styled Graph & Image Cards across all 4 tabs */
     div[data-testid="stImage"],
-    div[data-testid="stPyplotGlobalUseWarning"],
     div[data-testid="stFullScreenFrame"] > div {
         background: #FFFFFF;
         border: 1px solid #E2E8F0;
