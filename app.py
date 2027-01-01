@@ -51,7 +51,7 @@ if "mini_sidebar" not in st.session_state:
     st.session_state.mini_sidebar = False
 
 is_mini = st.session_state.mini_sidebar
-sidebar_width = "68px" if is_mini else "300px"
+sidebar_width = "68px" if is_mini else "315px"
 
 st.markdown(
     '<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">',
@@ -491,7 +491,7 @@ section[data-testid="stSidebar"] [data-testid="stElementContainer"]:not(.st-key-
 }
 section[data-testid="stSidebar"] [data-testid="stElementContainer"]:not(.st-key-toggle_mini_sidebar) button p span {
     position: absolute !important;
-    right: 0.25rem !important;
+    right: 0.35rem !important;
     top: 50% !important;
     transform: translateY(-50%) !important;
 }
