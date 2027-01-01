@@ -495,24 +495,27 @@ section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar button p {{
 section[data-testid="stSidebar"] [class*="st-key-mini_"] {{
     transform: translateX(3px) !important;
 }}
-/* Strict left-align for full sidebar menu + pin > / v chevron to far right */
+/* Force full-width 100% sidebar buttons + strict left-align + chevron far right */
+section[data-testid="stSidebar"] [class*="st-key-nav_"],
+section[data-testid="stSidebar"] [class*="st-key-sub_"],
+section[data-testid="stSidebar"] [class*="st-key-nav_"] .stButton,
+section[data-testid="stSidebar"] [class*="st-key-sub_"] .stButton {{
+    width: 100% !important;
+}}
 section[data-testid="stSidebar"] [class*="st-key-nav_"] button,
 section[data-testid="stSidebar"] [class*="st-key-sub_"] button {{
+    width: 100% !important;
+    min-width: 100% !important;
     display: flex !important;
     justify-content: flex-start !important;
-    width: 100% !important;
-    padding: 0 2.4rem 0 0.85rem !important;
     position: relative !important;
-}}
-section[data-testid="stSidebar"] [class*="st-key-nav_"] button p,
-section[data-testid="stSidebar"] [class*="st-key-sub_"] button p {{
-    width: 100% !important;
-    text-align: left !important;
+    padding: 0 2.2rem 0 0.85rem !important;
 }}
 section[data-testid="stSidebar"] [class*="st-key-nav_"] button p [data-testid="stIconMaterial"] {{
     position: absolute !important;
     right: 0.75rem !important;
 }}
+
 
 </style>""",
     unsafe_allow_html=True,
