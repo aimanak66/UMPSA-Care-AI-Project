@@ -496,25 +496,23 @@ section[data-testid="stSidebar"] [class*="st-key-mini_"] {{
     transform: translateX(3px) !important;
 }}
 {"" if is_mini else '''
-section[data-testid="stSidebar"] [data-testid="stElementContainer"]:not(.st-key-toggle_mini_sidebar) button {
+section[data-testid="stSidebar"] .stButton > button {
     width: 100% !important;
     display: flex !important;
     justify-content: flex-start !important;
     position: relative !important;
     padding: 0 2.4rem 0 0.85rem !important;
 }
-section[data-testid="stSidebar"] [data-testid="stElementContainer"]:not(.st-key-toggle_mini_sidebar) button > div {
-    width: 100% !important;
-    display: flex !important;
-    justify-content: flex-start !important;
-    text-align: left !important;
-    position: static !important;
-}
-section[data-testid="stSidebar"] [data-testid="stElementContainer"]:not(.st-key-toggle_mini_sidebar) button p [data-testid="stIconMaterial"] {
+section[data-testid="stSidebar"] .stButton > button p [data-testid="stIconMaterial"] {
     position: absolute !important;
     right: 0.75rem !important;
 }
+section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar .stButton > button {
+    justify-content: center !important;
+    padding: 0 !important;
+}
 '''}
+
 
 
 
