@@ -22,19 +22,18 @@ PAGES = [
 if "active_page" not in st.session_state:
     st.session_state.active_page = PAGES[0]
 
-# Clean UMPSA-Care Portal CSS
 st.markdown(
     """
     <style>
     .stApp {
-        background-color: #F8FAFC;
+        background-color: #F3F6FA;
     }
     .block-container {
         padding-top: 2.2rem;
         padding-bottom: 2rem;
     }
 
-    /* Hide ONLY right-side Share/GitHub/Menu icons — KEEP sidebar toggle visible! */
+    /* Hide ONLY right-side Share/GitHub/Menu icons — KEEP sidebar toggle visible */
     [data-testid="stToolbarActions"],
     [data-testid="stMainMenu"],
     [data-testid="stAppDeployButton"] {
@@ -69,7 +68,7 @@ st.markdown(
         font-weight: 600;
     }
 
-    /* Rounded Pill Navigation Buttons above Hero Banner */
+    /* Top Quick-Access Pill Buttons */
     div[data-testid="stHorizontalBlock"] .stButton > button {
         border-radius: 999px !important;
         border: 1px solid #CBD5E1 !important;
@@ -78,7 +77,6 @@ st.markdown(
         font-weight: 700 !important;
         padding: 0.45rem 0.9rem !important;
         box-shadow: 0 2px 6px rgba(15, 61, 130, 0.06) !important;
-        transition: all 0.15s ease !important;
     }
     div[data-testid="stHorizontalBlock"] .stButton > button:hover {
         border-color: #0D9488 !important;
@@ -96,7 +94,7 @@ st.markdown(
         border-radius: 16px;
         padding: 1.35rem 1.8rem;
         margin-top: 0.5rem;
-        margin-bottom: 1.3rem;
+        margin-bottom: 1.2rem;
         color: #FFFFFF;
         box-shadow: 0 8px 20px rgba(16, 61, 133, 0.16);
     }
@@ -142,33 +140,29 @@ st.markdown(
         background-color: #E8F5F5;
         border-right: 3px solid #0D9488;
     }
-    section[data-testid="stSidebar"] div[role="radiogroup"] {
-        gap: 0.45rem;
+    /* Sidebar Navigation Buttons (White Active Pill with Teal Left Border) */
+    section[data-testid="stSidebar"] .stButton > button {
+        width: 100%;
+        text-align: left !important;
+        justify-content: flex-start !important;
+        background: transparent !important;
+        border: none !important;
+        border-left: 4px solid transparent !important;
+        border-radius: 10px !important;
+        color: #0F3D82 !important;
+        font-weight: 600 !important;
+        padding: 0.6rem 0.85rem !important;
+        box-shadow: none !important;
     }
-    section[data-testid="stSidebar"] div[role="radiogroup"] > label {
-        background: transparent;
-        border-radius: 10px;
-        padding: 0.55rem 0.85rem;
-        border-left: 4px solid transparent;
+    section[data-testid="stSidebar"] .stButton > button:hover {
+        background: rgba(255, 255, 255, 0.65) !important;
     }
-    section[data-testid="stSidebar"] div[role="radiogroup"] > label:hover {
-        background: rgba(255, 255, 255, 0.65);
-    }
-    section[data-testid="stSidebar"] div[role="radiogroup"] > label:has(input:checked) {
+    section[data-testid="stSidebar"] .stButton > button[kind="primary"] {
         background: #FFFFFF !important;
         border-left: 4px solid #0D9488 !important;
-        box-shadow: 0 3px 10px rgba(15, 61, 130, 0.08);
-    }
-    section[data-testid="stSidebar"] div[role="radiogroup"] > label p {
         color: #0F3D82 !important;
-        font-weight: 600;
-        font-size: 0.9rem;
-    }
-    section[data-testid="stSidebar"] div[role="radiogroup"] > label:has(input:checked) p {
         font-weight: 800 !important;
-    }
-    section[data-testid="stSidebar"] div[role="radiogroup"] > label > div:first-child {
-        display: none;
+        box-shadow: 0 3px 10px rgba(15, 61, 130, 0.08) !important;
     }
 
     .sidebar-card {
@@ -183,18 +177,27 @@ st.markdown(
         line-height: 1.55;
     }
 
+    /* Main Content White Portal Card */
+    div[data-testid="stVerticalBlockBorderWrapper"] {
+        background: #FFFFFF;
+        border: 1px solid #E2E8F0 !important;
+        border-radius: 16px !important;
+        padding: 1.2rem 1.4rem !important;
+        box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+    }
+
     h1, h2, h3 {
         color: #0F3D82 !important;
     }
 
     /* Crisp White Rounded KPI Cards */
     div[data-testid="stMetric"] {
-        background: #FFFFFF;
+        background: #F8FAFC;
         border: 1px solid #E2E8F0;
         border-left: 4px solid #0D9488;
         border-radius: 12px;
         padding: 0.9rem 1.1rem;
-        box-shadow: 0 3px 10px rgba(15, 23, 42, 0.05);
+        box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
     }
     div[data-testid="stMetricLabel"] {
         color: #475569;
@@ -217,7 +220,7 @@ st.markdown(
 
     /* Footer */
     .portal-footer {
-        margin-top: 2rem;
+        margin-top: 1.5rem;
         padding-top: 0.85rem;
         border-top: 1px solid #CBD5E1;
         display: flex;
@@ -231,20 +234,21 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-# Left Sidebar Navigation (synced with pill bar)
+# Left Sidebar Navigation (Zero radio circles, white active card)
 with st.sidebar:
     st.markdown("### 🎓 UMPSA-Care AI")
     st.caption("BSD3513 Introduction to AI • Group H")
 
-    sidebar_choice = st.radio(
-        "Navigation",
-        options=PAGES,
-        index=PAGES.index(st.session_state.active_page),
-        label_visibility="collapsed",
-    )
-    if sidebar_choice != st.session_state.active_page:
-        st.session_state.active_page = sidebar_choice
-        st.rerun()
+    for label in PAGES:
+        is_active = st.session_state.active_page == label
+        if st.button(
+            label,
+            key=f"side_{label}",
+            use_container_width=True,
+            type="primary" if is_active else "secondary",
+        ):
+            st.session_state.active_page = label
+            st.rerun()
 
     st.markdown(
         """
@@ -282,11 +286,16 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-# Quick-Access Pill Tabs (Synced with Left Sidebar)
+# Quick-Access Pill Tabs
 pill_cols = st.columns(4)
 for col, label in zip(pill_cols, PAGES):
     is_active = st.session_state.active_page == label
-    if col.button(label, use_container_width=True, type="primary" if is_active else "secondary"):
+    if col.button(
+        label,
+        key=f"top_{label}",
+        use_container_width=True,
+        type="primary" if is_active else "secondary",
+    ):
         st.session_state.active_page = label
         st.rerun()
 
@@ -307,15 +316,16 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-# Render Selected Page
-if st.session_state.active_page == PAGES[0]:
-    render_tab1()
-elif st.session_state.active_page == PAGES[1]:
-    render_prediction_tab()
-elif st.session_state.active_page == PAGES[2]:
-    render_tab3()
-else:
-    render_tab4()
+# Unified White Portal Card for Every Tab
+with st.container(border=True):
+    if st.session_state.active_page == PAGES[0]:
+        render_tab1()
+    elif st.session_state.active_page == PAGES[1]:
+        render_prediction_tab()
+    elif st.session_state.active_page == PAGES[2]:
+        render_tab3()
+    else:
+        render_tab4()
 
 # Footer
 st.markdown(
