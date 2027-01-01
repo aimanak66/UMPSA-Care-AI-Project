@@ -236,7 +236,10 @@ code {{
 
 /* Sidebar Navigation Buttons */
 section[data-testid="stSidebar"] .stButton > button {{
-    width: 100%;
+    width: {"44px" if is_mini else "100%"} !important;
+    height: {"44px" if is_mini else "auto"} !important;
+    min-height: {"44px" if is_mini else "auto"} !important;
+    margin: {"0 auto" if is_mini else "0"} !important;
     position: relative !important;
     display: flex !important;
     justify-content: {"center" if is_mini else "flex-start"} !important;
@@ -245,15 +248,15 @@ section[data-testid="stSidebar"] .stButton > button {{
     background: transparent !important;
     border: none !important;
     border-left: 4px solid transparent !important;
-    border-radius: 10px !important;
+    border-radius: 12px !important;
     color: #0F3D82 !important;
     font-weight: 600 !important;
     font-size: 0.88rem !important;
-    padding: {"0.55rem 0" if is_mini else "0.46rem 2rem 0.46rem 0.75rem"} !important;
+    padding: {"0" if is_mini else "0.46rem 2rem 0.46rem 0.75rem"} !important;
     box-shadow: none !important;
     white-space: normal !important;
-    height: auto !important;
 }}
+
 section[data-testid="stSidebar"] .stButton > button > div {{
     display: flex !important;
     justify-content: {"center" if is_mini else "flex-start"} !important;
