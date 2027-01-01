@@ -476,6 +476,12 @@ section[data-testid="stSidebar"] [class*="st-key-sub_"] button > div {{
     margin-right: auto !important;
     text-align: left !important;
 }}
+section[data-testid="stSidebar"] button[data-testid^="stBaseButton"] {{
+    justify-content: {"center" if is_mini else "flex-start"} !important;
+}}
+section[data-testid="stSidebar"] button[data-testid^="stBaseButton"] > * {{
+    flex: 0 0 auto !important;
+}}
 
 </style>""",
     unsafe_allow_html=True,
