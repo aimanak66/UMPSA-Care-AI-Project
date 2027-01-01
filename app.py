@@ -494,8 +494,8 @@ section[data-testid="stSidebar"] [data-testid="stElementContainer"]:not(.st-key-
     padding-right: 0 !important;
 }
 [data-testid="stSidebarUserContent"] {
-    padding-left: 0.30rem !important;
-    padding-right: 0.30rem !important;
+    padding-left: 0.15rem !important;
+    padding-right: 0.15rem !important;
 }
 
 section[data-testid="stSidebar"] [data-testid="stElementContainer"]:not(.st-key-toggle_mini_sidebar) button p span {
