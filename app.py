@@ -113,6 +113,9 @@ header[data-testid="stHeader"] [data-testid="stIconMaterial"] {
     top: 0.55rem !important;
     left: 0.85rem !important;
     z-index: 10000 !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    display: block !important;
 }
 [data-testid="stSidebarCollapseButton"] button,
 [data-testid="stExpandSidebarButton"] button {
