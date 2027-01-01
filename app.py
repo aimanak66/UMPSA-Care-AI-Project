@@ -106,22 +106,23 @@ header[data-testid="stHeader"] [data-testid="stIconMaterial"] {
     color: #FFFFFF !important;
     fill: #FFFFFF !important;
 }
-/* Pin Open (☰) & Close (✕) Sidebar buttons to the exact top-left of the Navy Bar */
+/* 1. Match Open (☰) & Close (✕) Sidebar buttons — exact same box, size & position */
 [data-testid="stSidebarCollapseButton"],
-[data-testid="stExpandSidebarButton"] {
+button[data-testid="stExpandSidebarButton"] {
     position: fixed !important;
     top: 0.55rem !important;
     left: 0.85rem !important;
     z-index: 10000 !important;
     opacity: 1 !important;
     visibility: visible !important;
-    display: block !important;
 }
 [data-testid="stSidebarCollapseButton"] button,
-[data-testid="stExpandSidebarButton"] button {
+button[data-testid="stExpandSidebarButton"] {
     width: 2.3rem !important;
     height: 2.3rem !important;
-    border: 1.5px solid rgba(255, 255, 255, 0.8) !important;
+    min-height: 2.3rem !important;
+    padding: 0 !important;
+    border: 1.5px solid rgba(255, 255, 255, 0.85) !important;
     border-radius: 10px !important;
     background: rgba(255, 255, 255, 0.12) !important;
     display: flex !important;
@@ -129,7 +130,7 @@ header[data-testid="stHeader"] [data-testid="stIconMaterial"] {
     justify-content: center !important;
 }
 [data-testid="stSidebarCollapseButton"] button *,
-[data-testid="stExpandSidebarButton"] button * {
+button[data-testid="stExpandSidebarButton"] * {
     display: none !important;
 }
 [data-testid="stSidebarCollapseButton"] button::after {
@@ -138,12 +139,37 @@ header[data-testid="stHeader"] [data-testid="stIconMaterial"] {
     font-size: 1.1rem;
     font-weight: 700;
 }
-[data-testid="stExpandSidebarButton"] button::after {
+button[data-testid="stExpandSidebarButton"]::after {
     content: "☰";
     color: #FFFFFF;
-    font-size: 1.1rem;
+    font-size: 1.15rem;
     font-weight: 700;
 }
+
+/* 2. Mini Icon-Only Rail when Sidebar is Closed (MyGading style) */
+section[data-testid="stSidebar"][aria-expanded="false"] {
+    width: 66px !important;
+    min-width: 66px !important;
+    max-width: 66px !important;
+    transform: none !important;
+    visibility: visible !important;
+    overflow: hidden !important;
+}
+section[data-testid="stSidebar"][aria-expanded="false"] [data-testid="stSidebarUserContent"] {
+    padding: 0.5rem 0.45rem !important;
+}
+section[data-testid="stSidebar"][aria-expanded="false"] .stButton > button {
+    padding: 0.55rem 0 !important;
+    justify-content: center !important;
+}
+section[data-testid="stSidebar"][aria-expanded="false"] .stButton > button > div {
+    justify-content: center !important;
+}
+section[data-testid="stSidebar"][aria-expanded="false"] .stButton > button [data-testid="stMarkdownContainer"],
+section[data-testid="stSidebar"][aria-expanded="false"] .sidebar-card {
+    display: none !important;
+}
+
 
 
 [data-testid="stToolbarActions"],
