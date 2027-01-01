@@ -465,51 +465,28 @@ div[data-testid="stImage"] {{
     color: #0F3D82;
     font-size: 0.85rem;
 }}
-section[data-testid="stSidebar"] [class*="st-key-nav_"] button,
-section[data-testid="stSidebar"] [class*="st-key-sub_"] button {{
-    justify-content: flex-start !important;
-    gap: 0.65rem !important;
-}}
-section[data-testid="stSidebar"] [class*="st-key-nav_"] button > div,
-section[data-testid="stSidebar"] [class*="st-key-sub_"] button > div {{
-    flex: 1 1 auto !important;
-    margin-right: auto !important;
-    text-align: left !important;
-}}
-section[data-testid="stSidebar"] button[data-testid^="stBaseButton"] {{
-    justify-content: {"center" if is_mini else "flex-start"} !important;
-}}
-section[data-testid="stSidebar"] button[data-testid^="stBaseButton"] > * {{
-    flex: 0 0 auto !important;
-}}
-
 {"" if is_mini else '''
-section[data-testid="stSidebar"] button {
+section[data-testid="stSidebar"] [class*="st-key-nav_"] button,
+section[data-testid="stSidebar"] [class*="st-key-sub_"] button {
     width: 100% !important;
     display: flex !important;
     justify-content: flex-start !important;
-    align-items: center !important;
-    text-align: left !important;
-    position: relative !important;
-    padding: 0 2.4rem 0 0.85rem !important;
+    padding: 0 0.85rem 0 0.85rem !important;
 }
 section[data-testid="stSidebar"] [class*="st-key-sub_"] button {
     padding-left: 2.1rem !important;
 }
-section[data-testid="stSidebar"] button p [data-testid="stIconMaterial"] {
-    position: absolute !important;
-    right: 0.85rem !important;
-    top: 50% !important;
-    transform: translateY(-50%) !important;
+section[data-testid="stSidebar"] [class*="st-key-nav_"] button > div,
+section[data-testid="stSidebar"] [class*="st-key-sub_"] button > div {
+    flex: 1 1 auto !important;
+    width: 100% !important;
 }
-section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar button {
-    position: fixed !important;
-    width: 2.3rem !important;
-    justify-content: center !important;
-    padding: 0 !important;
+section[data-testid="stSidebar"] [class*="st-key-nav_"] button p {
+    display: flex !important;
+    justify-content: space-between !important;
+    width: 100% !important;
 }
 '''}
-
 
 </style>""",
     unsafe_allow_html=True,
