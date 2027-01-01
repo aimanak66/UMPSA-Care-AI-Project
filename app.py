@@ -489,6 +489,15 @@ section[data-testid="stSidebar"] [data-testid="stElementContainer"]:not(.st-key-
     align-items: center !important;
     text-align: left !important;
 }
+[data-testid="stSidebarContent"] {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+[data-testid="stSidebarUserContent"] {
+    padding-left: 0.65rem !important;
+    padding-right: 0.65rem !important;
+}
+
 section[data-testid="stSidebar"] [data-testid="stElementContainer"]:not(.st-key-toggle_mini_sidebar) button p span {
     position: absolute !important;
     right: 0.35rem !important;
