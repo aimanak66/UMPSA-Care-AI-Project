@@ -6,17 +6,25 @@ from src.tab3 import render_tab3
 from src.tab4 import render_tab4
 
 st.set_page_config(
-    page_title="UMPSA-Care | MyGading AI Portal",
+    page_title="UMPSA-Care — AI Student Dropout Risk System",
     page_icon="🎓",
     layout="wide",
     initial_sidebar_state="expanded",
 )
 
-# Official UMPSA MyGading Portal CSS
+# Clean UMPSA-Care Portal CSS (Left-Side Navigation + Navy/Gold/Teal Theme)
 st.markdown(
     """
     <style>
-        /* Hide Streamlit top-right toolbar (Share, GitHub, menu) */
+    .stApp {
+        background-color: #F8FAFC;
+    }
+    .block-container {
+        padding-top: 1.4rem;
+        padding-bottom: 2rem;
+    }
+
+    /* Hide Streamlit top-right toolbar */
     [data-testid="stToolbar"] {
         display: none !important;
     }
@@ -24,17 +32,8 @@ st.markdown(
         background: transparent !important;
     }
 
-    /* Clean page background & spacing */
-    .stApp {
-        background-color: #F8FAFC;
-    }
-    .block-container {
-        padding-top: 1.5rem;
-        padding-bottom: 2rem;
-    }
-
-    /* Top MyGading Navy Bar with Gold Accent Line */
-    .mygading-topbar {
+    /* Top Navy Header Bar with Gold Accent Line */
+    .portal-topbar {
         background: #103D85;
         border-bottom: 4px solid #FACC15;
         border-radius: 10px;
@@ -47,39 +46,37 @@ st.markdown(
         box-shadow: 0 4px 12px rgba(16, 61, 133, 0.15);
     }
     .topbar-brand {
-        font-size: 1.2rem;
+        font-size: 1.15rem;
         font-weight: 800;
         letter-spacing: 0.01em;
     }
-    .topbar-user {
-        font-size: 0.85rem;
-        background: rgba(255, 255, 255, 0.15);
-        padding: 0.3rem 0.85rem;
+    .topbar-tag {
+        font-size: 0.82rem;
+        background: rgba(255, 255, 255, 0.16);
+        padding: 0.28rem 0.85rem;
         border-radius: 999px;
         font-weight: 600;
     }
 
-    /* MyGading Hero Welcome Banner */
-    .mygading-hero {
+    /* Hero Banner */
+    .portal-hero {
         background: linear-gradient(120deg, #0B357A 0%, #1657A8 60%, #0D9488 100%);
         border-radius: 16px;
-        padding: 1.5rem 1.8rem;
-        margin-bottom: 1.25rem;
+        padding: 1.4rem 1.8rem;
+        margin-bottom: 1.4rem;
         color: #FFFFFF;
-        position: relative;
-        overflow: hidden;
-        box-shadow: 0 8px 20px rgba(16, 61, 133, 0.18);
+        box-shadow: 0 8px 20px rgba(16, 61, 133, 0.16);
     }
     .hero-eyebrow {
         color: #FACC15;
-        font-size: 0.78rem;
+        font-size: 0.76rem;
         font-weight: 800;
         letter-spacing: 0.08em;
         text-transform: uppercase;
         margin-bottom: 0.25rem;
     }
     .hero-title {
-        font-size: 1.75rem;
+        font-size: 1.65rem;
         font-weight: 800;
         color: #FFFFFF;
         margin: 0 0 0.65rem 0;
@@ -93,7 +90,7 @@ st.markdown(
         background: rgba(255, 255, 255, 0.16);
         border: 1px solid rgba(255, 255, 255, 0.28);
         color: #FFFFFF;
-        padding: 0.25rem 0.8rem;
+        padding: 0.24rem 0.78rem;
         border-radius: 999px;
         font-size: 0.78rem;
         font-weight: 600;
@@ -101,26 +98,61 @@ st.markdown(
     .hero-pill-active {
         background: #FFFFFF;
         color: #0F3D82;
-        padding: 0.25rem 0.8rem;
+        padding: 0.24rem 0.78rem;
         border-radius: 999px;
         font-size: 0.78rem;
         font-weight: 800;
     }
 
-    /* Sidebar: Mint-Teal Tint + Teal Right Border (MyGading style) */
+    /* Sidebar: Mint-Teal Tint + Teal Right Border */
     section[data-testid="stSidebar"] {
         background-color: #E8F5F5;
         border-right: 3px solid #0D9488;
     }
-    .sidebar-pill {
+
+    /* Left-Side Navigation Menu (Radio styled as white active pills) */
+    section[data-testid="stSidebar"] div[role="radiogroup"] {
+        gap: 0.45rem;
+    }
+    section[data-testid="stSidebar"] div[role="radiogroup"] > label {
+        background: transparent;
+        border-radius: 10px;
+        padding: 0.6rem 0.85rem;
+        margin: 0;
+        transition: all 0.15s ease;
+        border-left: 4px solid transparent;
+    }
+    section[data-testid="stSidebar"] div[role="radiogroup"] > label:hover {
+        background: rgba(255, 255, 255, 0.6);
+    }
+    section[data-testid="stSidebar"] div[role="radiogroup"] > label:has(input:checked) {
+        background: #FFFFFF !important;
+        border-left: 4px solid #0D9488 !important;
+        box-shadow: 0 3px 10px rgba(15, 61, 130, 0.08);
+    }
+    section[data-testid="stSidebar"] div[role="radiogroup"] > label p {
+        color: #0F3D82 !important;
+        font-weight: 600;
+        font-size: 0.92rem;
+    }
+    section[data-testid="stSidebar"] div[role="radiogroup"] > label:has(input:checked) p {
+        font-weight: 800 !important;
+    }
+    /* Hide default radio circle in sidebar nav */
+    section[data-testid="stSidebar"] div[role="radiogroup"] > label > div:first-child {
+        display: none;
+    }
+
+    /* Sidebar Info Card */
+    .sidebar-card {
         background: #FFFFFF;
         border-left: 4px solid #0D9488;
         border-radius: 10px;
-        padding: 0.75rem 0.9rem;
-        margin-bottom: 0.8rem;
-        box-shadow: 0 2px 8px rgba(15, 61, 130, 0.07);
+        padding: 0.7rem 0.85rem;
+        margin-top: 0.75rem;
+        box-shadow: 0 2px 8px rgba(15, 61, 130, 0.06);
         color: #0F3D82;
-        font-size: 0.86rem;
+        font-size: 0.83rem;
         line-height: 1.55;
     }
 
@@ -147,28 +179,7 @@ st.markdown(
         font-weight: 800;
     }
 
-    /* MyGading Underline Tabs (Teal Active Bar) */
-    .stTabs [data-baseweb="tab-list"] {
-        gap: 0.4rem;
-        background-color: #FFFFFF;
-        padding: 0.35rem 0.5rem 0 0.5rem;
-        border-radius: 10px 10px 0 0;
-        border-bottom: 2px solid #E2E8F0;
-    }
-    .stTabs [data-baseweb="tab"] {
-        font-weight: 700;
-        color: #475569;
-        padding: 0.65rem 1.1rem;
-    }
-    .stTabs [aria-selected="true"] {
-        color: #0F3D82 !important;
-        border-bottom: 3px solid #0D9488 !important;
-    }
-    .stTabs [data-baseweb="tab-highlight"] {
-        background-color: #0D9488 !important;
-    }
-
-    /* Primary Buttons in MyGading Gold/Yellow */
+    /* Primary Buttons in Gold/Yellow */
     .stButton > button[kind="primary"],
     .stDownloadButton > button[kind="primary"],
     .stFormSubmitButton > button[kind="primary"] {
@@ -185,8 +196,8 @@ st.markdown(
         color: #0F172A !important;
     }
 
-    /* MyGading Footer */
-    .mygading-footer {
+    /* Footer */
+    .portal-footer {
         margin-top: 2rem;
         padding-top: 0.85rem;
         border-top: 1px solid #CBD5E1;
@@ -194,24 +205,35 @@ st.markdown(
         justify-content: space-between;
         align-items: center;
         color: #0F3D82;
-        font-size: 0.88rem;
+        font-size: 0.86rem;
     }
     </style>
     """,
     unsafe_allow_html=True,
 )
 
-# Sidebar (MyGading Navigation & Info)
+# Left Sidebar Navigation
 with st.sidebar:
-    st.markdown("### 🎓 UMPSA MyGading")
-    st.caption("UMPSA-Care AI Decision Support • BSD3513")
+    st.markdown("### 🎓 UMPSA-Care AI")
+    st.caption("BSD3513 Introduction to AI • Group H")
+
+    page = st.radio(
+        "Navigation",
+        options=[
+            "📊 Data & Cohort Explorer",
+            "🎯 Single-Student Predictor",
+            "🏆 AI Model Benchmark",
+            "🔍 SHAP XAI & Batch Screener",
+        ],
+        label_visibility="collapsed",
+    )
 
     st.markdown(
         """
-        <div class="sidebar-pill">
-            <b>⚡ Dual-Model AI Engine</b><br>
-            • <b>Model A (Full):</b> Y1 + Y2 GPAs + Profile<br>
-            • <b>Model B (Early Warning):</b> Y1 GPAs only
+        <div class="sidebar-card">
+            <b>⚡ Dual-Model Architecture</b><br>
+            • <b>Model A (Full):</b> Y1 + Y2 GPAs<br>
+            • <b>Model B (Early):</b> Y1 GPAs only
         </div>
         """,
         unsafe_allow_html=True,
@@ -219,39 +241,39 @@ with st.sidebar:
 
     st.markdown(
         """
-        <div class="sidebar-pill">
-            <b>👥 Group H — Pusat Sains Matematik</b><br>
-            • Vasanth Kumar (SD24080) — Tab 1<br>
-            • Siti Nur Sabrina (SD24016) — Tab 2<br>
-            • Wan Nurul Syamimie (SD24021) — Tab 3<br>
-            • Muhamad Aiman (SD24009) — Tab 4 & App
+        <div class="sidebar-card">
+            <b>👥 Group H — UMPSA</b><br>
+            • Vasanth Kumar (SD24080)<br>
+            • Siti Nur Sabrina (SD24016)<br>
+            • Wan Nurul Syamimie (SD24021)<br>
+            • Muhamad Aiman (SD24009)
         </div>
         """,
         unsafe_allow_html=True,
     )
 
-    st.info("Dataset: 500-student synthetic UMPSA Data Science benchmark.")
+    st.caption("Dataset: 500-student synthetic UMPSA benchmark.")
 
-# Top MyGading Header Bar
+# Top Header Bar
 st.markdown(
     """
-    <div class="mygading-topbar">
-        <div class="topbar-brand">🎓 UMPSA MyGading &nbsp;|&nbsp; UMPSA-Care AI Portal</div>
-        <div class="topbar-user">Group H • BSD3513 AI</div>
+    <div class="portal-topbar">
+        <div class="topbar-brand">🎓 UMPSA-Care &nbsp;|&nbsp; AI Student Dropout Risk Prediction System</div>
+        <div class="topbar-tag">BSD3513 • Group H</div>
     </div>
     """,
     unsafe_allow_html=True,
 )
 
-# Hero Banner (MyGading Dashboard Style)
+# Hero Banner
 st.markdown(
     """
-    <div class="mygading-hero">
-        <div class="hero-eyebrow">SELAMAT DATANG / PENASIHAT AKADEMIK AI PORTAL</div>
+    <div class="portal-hero">
+        <div class="hero-eyebrow">PENASIHAT AKADEMIK DECISION SUPPORT PORTAL</div>
         <div class="hero-title">UMPSA-Care: Student Academic Performance & Dropout Risk System</div>
         <div class="hero-pills">
             <span class="hero-pill-active">● ACTIVE v1.0</span>
-            <span class="hero-pill">🏛️ Centre for Mathematical Sciences</span>
+            <span class="hero-pill">🏛️ Pusat Sains Matematik, UMPSA</span>
             <span class="hero-pill">🧠 RF • XGBoost • MLP</span>
             <span class="hero-pill">🔍 SHAP Explainable AI</span>
         </div>
@@ -260,32 +282,22 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-# 4-Tab Navigation
-tab1, tab2, tab3, tab4 = st.tabs([
-    "📊 1. Data & Cohort Explorer",
-    "🎯 2. Single-Student Predictor",
-    "🏆 3. AI Model Benchmark",
-    "🔍 4. SHAP XAI & Batch Screener",
-])
-
-with tab1:
+# Render Selected Page from Left Navigation
+if page == "📊 Data & Cohort Explorer":
     render_tab1()
-
-with tab2:
+elif page == "🎯 Single-Student Predictor":
     render_prediction_tab()
-
-with tab3:
+elif page == "🏆 AI Model Benchmark":
     render_tab3()
-
-with tab4:
+else:
     render_tab4()
 
-# Official MyGading-style Footer
+# Footer
 st.markdown(
     """
-    <div class="mygading-footer">
-        <div><span style="color:#0D9488; font-weight:900;">●</span> &nbsp;<i><b>Aspire • Dynamic • Agile • Balanced</b></i></div>
-        <div style="color:#64748B;">UMPSA-Care AI • Release 1.0</div>
+    <div class="portal-footer">
+        <div><span style="color:#0D9488; font-weight:900;">●</span> &nbsp;<b>UMPSA-Care AI</b> • Pusat Sains Matematik, UMPSA</div>
+        <div style="color:#64748B;">BSD3513 Group H • Release 1.0</div>
     </div>
     """,
     unsafe_allow_html=True,
