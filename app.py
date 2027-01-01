@@ -493,7 +493,7 @@ section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar button p {{
     text-align: center !important;
 }}
 section[data-testid="stSidebar"] [class*="st-key-mini_"] {{
-    transform: translateX(8px) !important;
+    transform: translateX(7px) !important;
 }}
 
 </style>""",
