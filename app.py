@@ -64,6 +64,18 @@ html, body, .stApp, h1, h2, h3, h4, h5, h6, p, label, button, input, select, tex
 [data-testid="stAppDeployButton"] { display: none !important; }
 header[data-testid="stHeader"] { background: transparent !important; }
 
+/* Upgrade ugly green monospace `code` tags into sleek portal pill badges */
+code {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    background-color: #E6F4F8 !important;
+    color: #0F3D82 !important;
+    font-weight: 700 !important;
+    font-size: 0.85em !important;
+    padding: 0.14rem 0.48rem !important;
+    border-radius: 6px !important;
+    border: 1px solid #CBE6F0 !important;
+}
+
 .portal-topbar {
     background: #103D85;
     border-bottom: 4px solid #FACC15;
@@ -127,7 +139,7 @@ header[data-testid="stHeader"] { background: transparent !important; }
     font-weight: 800;
 }
 
-/* Sidebar: Mint-Teal Tint + True Left-Aligned Navigation */
+/* Sidebar: Mint-Teal Tint + Left-Aligned Full-Text Navigation */
 section[data-testid="stSidebar"] {
     background-color: #E8F5F5;
     border-right: 3px solid #0D9488;
@@ -144,8 +156,11 @@ section[data-testid="stSidebar"] .stButton > button {
     border-radius: 10px !important;
     color: #0F3D82 !important;
     font-weight: 600 !important;
-    padding: 0.48rem 0.85rem !important;
+    font-size: 0.88rem !important;
+    padding: 0.46rem 0.75rem !important;
     box-shadow: none !important;
+    white-space: normal !important;
+    height: auto !important;
 }
 section[data-testid="stSidebar"] .stButton > button > div {
     display: flex !important;
@@ -155,6 +170,9 @@ section[data-testid="stSidebar"] .stButton > button > div {
 section[data-testid="stSidebar"] .stButton > button p {
     text-align: left !important;
     margin: 0 !important;
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: unset !important;
 }
 section[data-testid="stSidebar"] .stButton > button:hover {
     background: rgba(255, 255, 255, 0.65) !important;
@@ -251,7 +269,7 @@ with st.sidebar:
     for page_name, sections in MENU.items():
         is_page_active = st.session_state.active_page == page_name
         is_expanded = st.session_state.expanded_page == page_name
-        arrow = "  ⌄" if is_expanded else "  ›"
+        arrow = "  ∨" if is_expanded else "  ›"
 
         if st.button(
             f"{page_name}{arrow}",
@@ -271,18 +289,16 @@ with st.sidebar:
         if is_expanded:
             for sec in sections:
                 is_sec_active = is_page_active and st.session_state.active_section == sec
-                sub_col1, sub_col2 = st.columns([0.1, 0.9])
-                with sub_col2:
-                    if st.button(
-                        f"**{sec}**" if is_sec_active else sec,
-                        key=f"sub_{page_name}_{sec}",
-                        icon=":material/deployed_code:",
-                        use_container_width=True,
-                        type="secondary",
-                    ):
-                        st.session_state.active_page = page_name
-                        st.session_state.active_section = sec
-                        st.rerun()
+                if st.button(
+                    f"**{sec}**" if is_sec_active else sec,
+                    key=f"sub_{page_name}_{sec}",
+                    icon=":material/deployed_code:",
+                    use_container_width=True,
+                    type="secondary",
+                ):
+                    st.session_state.active_page = page_name
+                    st.session_state.active_section = sec
+                    st.rerun()
 
     st.markdown(
         """<div class="sidebar-card">
