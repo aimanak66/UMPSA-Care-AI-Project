@@ -503,6 +503,18 @@ section[data-testid="stSidebar"] [data-testid="stElementContainer"]:not(.st-key-
     transform: translateY(-50%) !important;
 }
 '''}
+@media (max-width: 640px) {{
+    header[data-testid="stHeader"]::after {{
+        display: none !important;
+    }}
+    section[data-testid="stSidebar"] {{
+        max-width: 80vw !important;
+    }}
+    .block-container {{
+        padding-left: 0.75rem !important;
+        padding-right: 0.75rem !important;
+    }}
+}}
 
 </style>""",
     unsafe_allow_html=True,
