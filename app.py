@@ -504,9 +504,9 @@ section[data-testid="stSidebar"] [data-testid="stElementContainer"]:not(.st-key-
     justify-content: flex-start !important;
     align-items: center !important;
     text-align: left !important;
-    position: relative !important;
 }
 section[data-testid="stSidebar"] [data-testid="stElementContainer"]:not(.st-key-toggle_mini_sidebar) button {
+    position: relative !important;
     padding: 0 2.4rem 0 0.85rem !important;
 }
 section[data-testid="stSidebar"] [data-testid="stElementContainer"]:not(.st-key-toggle_mini_sidebar) button p [data-testid="stIconMaterial"] {
