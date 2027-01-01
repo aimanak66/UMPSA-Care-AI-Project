@@ -179,9 +179,18 @@ section[data-testid="stSidebar"] .stButton > button p {
     text-align: left !important;
     margin: 0 !important;
 }
-section[data-testid="stSidebar"] .stButton > button p span {
-    margin-left: auto !important;
+
+section[data-testid="stSidebar"] .stButton > button {
+    position: relative !important;
+    padding-right: 2rem !important;
 }
+section[data-testid="stSidebar"] .stButton > button p span {
+    position: absolute !important;
+    right: 0.75rem !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+}
+
 
 section[data-testid="stSidebar"] .stButton > button:hover {
     background: rgba(255, 255, 255, 0.65) !important;
