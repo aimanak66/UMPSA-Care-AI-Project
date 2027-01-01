@@ -138,8 +138,13 @@ section[data-testid="stSidebar"] {{
     margin: 0 !important;
 }}
 [data-testid="stSidebarUserContent"] {{
-    padding: {"0.5rem 0.4rem" if is_mini else "0.5rem 0.85rem"} !important;
+    padding: {"0.5rem 0px" if is_mini else "0.5rem 0.85rem"} !important;
 }}
+section[data-testid="stSidebar"] .stButton {{
+    display: flex !important;
+    justify-content: center !important;
+}}
+
 
 /* Pin Custom Toggle Button (☰ / ✕) to the exact top-left of the Navy Bar */
 section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar button {{
