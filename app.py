@@ -167,13 +167,18 @@ section[data-testid="stSidebar"] .stButton > button > div {
     justify-content: flex-start !important;
     width: 100% !important;
 }
+section[data-testid="stSidebar"] .stButton > button [data-testid="stMarkdownContainer"] {
+    width: 100% !important;
+}
 section[data-testid="stSidebar"] .stButton > button p {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    width: 100% !important;
     text-align: left !important;
     margin: 0 !important;
-    white-space: normal !important;
-    overflow: visible !important;
-    text-overflow: unset !important;
 }
+
 section[data-testid="stSidebar"] .stButton > button:hover {
     background: rgba(255, 255, 255, 0.65) !important;
 }
