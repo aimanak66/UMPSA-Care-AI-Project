@@ -150,7 +150,7 @@ section[data-testid="stSidebar"] .stButton {{
 section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar button {{
     position: fixed !important;
     top: 0.55rem !important;
-    left: 15px !important;
+    left: 9px !important;
     z-index: 10000 !important;
     width: 2.3rem !important;
     height: 2.3rem !important;
