@@ -16,12 +16,20 @@ st.set_page_config(
 st.markdown(
     """
     <style>
+        /* Hide Streamlit top-right toolbar (Share, GitHub, menu) */
+    [data-testid="stToolbar"] {
+        display: none !important;
+    }
+    header[data-testid="stHeader"] {
+        background: transparent !important;
+    }
+
     /* Clean page background & spacing */
     .stApp {
         background-color: #F8FAFC;
     }
     .block-container {
-        padding-top: 1rem;
+        padding-top: 1.5rem;
         padding-bottom: 2rem;
     }
 
