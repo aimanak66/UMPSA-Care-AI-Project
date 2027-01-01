@@ -509,7 +509,7 @@ section[data-testid="stSidebar"] [class*="st-key-sub_"] button p {{
     width: 100% !important;
     text-align: left !important;
 }}
-section[data-testid="stSidebar"] [class*="st-key-nav_"] button [data-testid="stIconMaterial"]:last-of-type {{
+section[data-testid="stSidebar"] [class*="st-key-nav_"] button p [data-testid="stIconMaterial"] {{
     position: absolute !important;
     right: 0.75rem !important;
 }}
