@@ -168,6 +168,7 @@ section[data-testid="stSidebar"] .stButton > button > div {
     width: 100% !important;
 }
 section[data-testid="stSidebar"] .stButton > button [data-testid="stMarkdownContainer"] {
+    flex: 1 !important;
     width: 100% !important;
 }
 section[data-testid="stSidebar"] .stButton > button p {
