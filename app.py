@@ -455,7 +455,7 @@ section[data-testid="stSidebar"] [class*="st-key-mini_"] button {{
     height: 46px !important;
     min-height: 46px !important;
     max-height: 46px !important;
-    margin: 0 auto !important;
+    margin: 0 0 0 11px !important;
     padding: 0 !important;
     border: none !important;
     background: transparent !important;
