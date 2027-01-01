@@ -41,3 +41,24 @@ UMPSA-Care-AI-Project/
 ├── data/                         # Dataset, processed_splits.pkl & sample_umpsa_batch.csv
 ├── models/                       # Saved pipelines (model_a_best.pkl, model_b_best.pkl, mlp_*.pkl)
 └── assets/                       # High-res EDA, ROC, Confusion Matrix & SHAP figures
+```
+
+---
+
+## 🚀 Run Locally
+```bash
+git clone https://github.com/aimanak66/UMPSA-Care-AI-Project.git
+cd UMPSA-Care-AI-Project
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+---
+
+## 👥 Group H Members (Equal 25% Share)
+| Name | Matric ID | Module Ownership |
+|:---|:---|:---|
+| Vasanth Kumar Batumalai | SD24080 | Data Pipeline, EDA & Tab 1 |
+| Siti Nur Sabrina Binti Mat Hassan | SD24016 | Tree Models (RF/XGBoost) & Tab 2 |
+| Wan Nurul Syamimie Binti Wan Aziz | SD24021 | Neural Network (MLP), Benchmarks & Tab 3 |
+| Muhamad Aiman Bin Ahmad Karsani | SD24009 | SHAP XAI, Batch CSV, Tab 4 & Cloud Deploy |
