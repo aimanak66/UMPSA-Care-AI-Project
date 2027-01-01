@@ -25,6 +25,13 @@ if "active_page" not in st.session_state:
 st.markdown(
     """
     <style>
+    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+    /* Global Font */
+    html, body, [class*="css"], .stApp, button, input, select, textarea {
+        font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    }
+
     .stApp {
         background-color: #F3F6FA;
     }
@@ -48,7 +55,7 @@ st.markdown(
         background: #103D85;
         border-bottom: 4px solid #FACC15;
         border-radius: 10px;
-        padding: 0.7rem 1.4rem;
+        padding: 0.72rem 1.4rem;
         margin-bottom: 0.9rem;
         display: flex;
         justify-content: space-between;
@@ -57,11 +64,12 @@ st.markdown(
         box-shadow: 0 4px 12px rgba(16, 61, 133, 0.15);
     }
     .topbar-brand {
-        font-size: 1.15rem;
+        font-size: 1.12rem;
         font-weight: 800;
+        letter-spacing: -0.01em;
     }
     .topbar-tag {
-        font-size: 0.82rem;
+        font-size: 0.8rem;
         background: rgba(255, 255, 255, 0.16);
         padding: 0.25rem 0.85rem;
         border-radius: 999px;
@@ -75,8 +83,9 @@ st.markdown(
         background: #FFFFFF !important;
         color: #0F3D82 !important;
         font-weight: 700 !important;
+        font-size: 0.86rem !important;
         padding: 0.45rem 0.9rem !important;
-        box-shadow: 0 2px 6px rgba(15, 61, 130, 0.06) !important;
+        box-shadow: 0 2px 6px rgba(15, 61, 130, 0.05) !important;
     }
     div[data-testid="stHorizontalBlock"] .stButton > button:hover {
         border-color: #0D9488 !important;
@@ -100,17 +109,18 @@ st.markdown(
     }
     .hero-eyebrow {
         color: #FACC15;
-        font-size: 0.76rem;
+        font-size: 0.74rem;
         font-weight: 800;
         letter-spacing: 0.08em;
         text-transform: uppercase;
         margin-bottom: 0.25rem;
     }
     .hero-title {
-        font-size: 1.6rem;
+        font-size: 1.55rem;
         font-weight: 800;
         color: #FFFFFF;
         margin: 0 0 0.65rem 0;
+        letter-spacing: -0.02em;
     }
     .hero-pills {
         display: flex;
@@ -123,7 +133,7 @@ st.markdown(
         color: #FFFFFF;
         padding: 0.24rem 0.78rem;
         border-radius: 999px;
-        font-size: 0.78rem;
+        font-size: 0.76rem;
         font-weight: 600;
     }
     .hero-pill-active {
@@ -131,7 +141,7 @@ st.markdown(
         color: #0F3D82;
         padding: 0.24rem 0.78rem;
         border-radius: 999px;
-        font-size: 0.78rem;
+        font-size: 0.76rem;
         font-weight: 800;
     }
 
@@ -140,7 +150,6 @@ st.markdown(
         background-color: #E8F5F5;
         border-right: 3px solid #0D9488;
     }
-    /* Sidebar Navigation Buttons (White Active Pill with Teal Left Border) */
     section[data-testid="stSidebar"] .stButton > button {
         width: 100%;
         text-align: left !important;
@@ -164,16 +173,15 @@ st.markdown(
         font-weight: 800 !important;
         box-shadow: 0 3px 10px rgba(15, 61, 130, 0.08) !important;
     }
-
     .sidebar-card {
         background: #FFFFFF;
         border-left: 4px solid #0D9488;
-        border-radius: 10px;
-        padding: 0.7rem 0.85rem;
+        border-radius: 12px;
+        padding: 0.75rem 0.9rem;
         margin-top: 0.75rem;
         box-shadow: 0 2px 8px rgba(15, 61, 130, 0.06);
         color: #0F3D82;
-        font-size: 0.83rem;
+        font-size: 0.82rem;
         line-height: 1.55;
     }
 
@@ -181,41 +189,92 @@ st.markdown(
     div[data-testid="stVerticalBlockBorderWrapper"] {
         background: #FFFFFF;
         border: 1px solid #E2E8F0 !important;
+        border-top: 3px solid #0D9488 !important;
         border-radius: 16px !important;
-        padding: 1.2rem 1.4rem !important;
+        padding: 1.25rem 1.5rem !important;
         box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
     }
 
     h1, h2, h3 {
         color: #0F3D82 !important;
+        font-weight: 800 !important;
+        letter-spacing: -0.015em;
     }
 
     /* Crisp White Rounded KPI Cards */
     div[data-testid="stMetric"] {
-        background: #F8FAFC;
+        background: #FFFFFF;
         border: 1px solid #E2E8F0;
         border-left: 4px solid #0D9488;
-        border-radius: 12px;
-        padding: 0.9rem 1.1rem;
-        box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+        border-radius: 14px;
+        padding: 0.95rem 1.15rem;
+        box-shadow: 0 3px 10px rgba(15, 23, 42, 0.05);
     }
     div[data-testid="stMetricLabel"] {
         color: #475569;
         font-weight: 600;
+        font-size: 0.84rem;
     }
     div[data-testid="stMetricValue"] {
         color: #0F3D82;
         font-weight: 800;
     }
 
-    /* Gold Action Buttons inside Forms / Downloads */
+    /* Styled Tables (Ice-Blue Header + Rounded Borders) */
+    div[data-testid="stDataFrame"],
+    div[data-testid="stTable"] {
+        border: 1px solid #CBD5E1;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    }
+    div[data-testid="stTable"] thead tr th {
+        background-color: #E6F4F8 !important;
+        color: #0F3D82 !important;
+        font-weight: 700 !important;
+        text-transform: uppercase;
+        font-size: 0.78rem !important;
+        border-bottom: 1px solid #CBD5E1 !important;
+    }
+    div[data-testid="stTable"] tbody tr td {
+        border-bottom: 1px solid #F1F5F9 !important;
+        color: #1E293B !important;
+    }
+
+    /* Styled Graph & Image Cards across all 4 tabs */
+    div[data-testid="stImage"],
+    div[data-testid="stPyplotGlobalUseWarning"],
+    div[data-testid="stFullScreenFrame"] > div {
+        background: #FFFFFF;
+        border: 1px solid #E2E8F0;
+        border-radius: 14px;
+        padding: 0.65rem;
+        box-shadow: 0 3px 10px rgba(15, 23, 42, 0.04);
+    }
+
+    /* Styled Forms & Expanders */
+    div[data-testid="stForm"],
+    details[data-testid="stExpander"] {
+        background: #F8FAFC;
+        border: 1px solid #E2E8F0 !important;
+        border-radius: 14px !important;
+        padding: 0.5rem 0.9rem;
+    }
+
+    /* Teal Primary Action Buttons (View/Predict/Download) */
     .stDownloadButton > button[kind="primary"],
     .stFormSubmitButton > button[kind="primary"] {
-        background-color: #FACC15 !important;
-        color: #0F172A !important;
+        background-color: #0D9488 !important;
+        color: #FFFFFF !important;
         border: none !important;
         font-weight: 700 !important;
-        border-radius: 8px !important;
+        border-radius: 10px !important;
+        padding: 0.5rem 1.2rem !important;
+        box-shadow: 0 4px 10px rgba(13, 148, 136, 0.25) !important;
+    }
+    .stDownloadButton > button[kind="primary"]:hover,
+    .stFormSubmitButton > button[kind="primary"]:hover {
+        background-color: #0F766E !important;
     }
 
     /* Footer */
@@ -227,14 +286,14 @@ st.markdown(
         justify-content: space-between;
         align-items: center;
         color: #0F3D82;
-        font-size: 0.86rem;
+        font-size: 0.85rem;
     }
     </style>
     """,
     unsafe_allow_html=True,
 )
 
-# Left Sidebar Navigation (Zero radio circles, white active card)
+# Left Sidebar Navigation
 with st.sidebar:
     st.markdown("### 🎓 UMPSA-Care AI")
     st.caption("BSD3513 Introduction to AI • Group H")
