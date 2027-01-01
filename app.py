@@ -107,15 +107,17 @@ header[data-testid="stHeader"] [data-testid="stIconMaterial"] {
     fill: #FFFFFF !important;
 }
 /* 1. Match Open (☰) & Close (✕) Sidebar buttons — exact same box, size & position */
-[data-testid="stSidebarCollapseButton"],
+[data-testid="stSidebarCollapseButton"] button,
 button[data-testid="stExpandSidebarButton"] {
     position: fixed !important;
     top: 0.55rem !important;
     left: 0.85rem !important;
+    margin: 0 !important;
     z-index: 10000 !important;
     opacity: 1 !important;
     visibility: visible !important;
 }
+
 [data-testid="stSidebarCollapseButton"] button,
 button[data-testid="stExpandSidebarButton"] {
     width: 2.3rem !important;
