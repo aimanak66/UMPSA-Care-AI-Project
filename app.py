@@ -465,6 +465,18 @@ div[data-testid="stImage"] {{
     color: #0F3D82;
     font-size: 0.85rem;
 }}
+section[data-testid="stSidebar"] [class*="st-key-nav_"] button,
+section[data-testid="stSidebar"] [class*="st-key-sub_"] button {{
+    justify-content: flex-start !important;
+    gap: 0.65rem !important;
+}}
+section[data-testid="stSidebar"] [class*="st-key-nav_"] button > div,
+section[data-testid="stSidebar"] [class*="st-key-sub_"] button > div {{
+    flex: 1 1 auto !important;
+    margin-right: auto !important;
+    text-align: left !important;
+}}
+
 </style>""",
     unsafe_allow_html=True,
 )
