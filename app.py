@@ -492,7 +492,9 @@ section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar button p {{
     justify-content: center !important;
     text-align: center !important;
 }}
-
+section[data-testid="stSidebar"] [class*="st-key-mini_"] {{
+    transform: translateX(8px) !important;
+}}
 
 </style>""",
     unsafe_allow_html=True,
