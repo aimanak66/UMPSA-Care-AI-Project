@@ -413,6 +413,35 @@ div[data-testid="stImage"] {{
     color: #0F3D82;
     font-size: 0.85rem;
 }}
+/* Remove top empty space in sidebar completely */
+[data-testid="stSidebarHeader"] {{ display: none !important; }}
+[data-testid="stSidebarUserContent"] {{
+    padding-top: 0.35rem !important;
+    padding-left: {"0px" if is_mini else "0.85rem"} !important;
+    padding-right: {"0px" if is_mini else "0.85rem"} !important;
+}}
+
+/* Override Streamlit's exact base button selectors for true 48x48 MyGading squares */
+section[data-testid="stSidebar"] button[data-testid="stBaseButton-secondary"],
+section[data-testid="stSidebar"] button[data-testid="stBaseButton-primary"] {{
+    width: {"48px" if is_mini else "100%"} !important;
+    min-width: {"48px" if is_mini else "100%"} !important;
+    max-width: {"48px" if is_mini else "100%"} !important;
+    height: {"48px" if is_mini else "auto"} !important;
+    min-height: {"48px" if is_mini else "auto"} !important;
+    max-height: {"48px" if is_mini else "none"} !important;
+    border: none !important;
+    background: transparent !important;
+    color: #0F3D82 !important;
+    padding: {"0" if is_mini else "0.46rem 2rem 0.46rem 0.75rem"} !important;
+}}
+section[data-testid="stSidebar"] button[data-testid="stBaseButton-primary"] {{
+    background: #FFFFFF !important;
+    color: #0D9488 !important;
+    border-left: 4px solid #0D9488 !important;
+    border-radius: 12px !important;
+    box-shadow: 0 3px 10px rgba(15, 61, 130, 0.08) !important;
+}}
 </style>""",
     unsafe_allow_html=True,
 )
