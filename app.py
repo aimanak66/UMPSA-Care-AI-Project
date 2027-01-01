@@ -12,7 +12,17 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-# Clean UMPSA-Care Portal CSS (Left-Side Navigation + Navy/Gold/Teal Theme)
+PAGES = [
+    "📊 Data & Cohort Explorer",
+    "🎯 Single-Student Predictor",
+    "🏆 AI Model Benchmark",
+    "🔍 SHAP XAI & Batch Screener",
+]
+
+if "active_page" not in st.session_state:
+    st.session_state.active_page = PAGES[0]
+
+# Clean UMPSA-Care Portal CSS
 st.markdown(
     """
     <style>
@@ -20,12 +30,14 @@ st.markdown(
         background-color: #F8FAFC;
     }
     .block-container {
-        padding-top: 1.4rem;
+        padding-top: 2.2rem;
         padding-bottom: 2rem;
     }
 
-    /* Hide Streamlit top-right toolbar */
-    [data-testid="stToolbar"] {
+    /* Hide ONLY right-side Share/GitHub/Menu icons — KEEP sidebar toggle visible! */
+    [data-testid="stToolbarActions"],
+    [data-testid="stMainMenu"],
+    [data-testid="stAppDeployButton"] {
         display: none !important;
     }
     header[data-testid="stHeader"] {
@@ -37,8 +49,8 @@ st.markdown(
         background: #103D85;
         border-bottom: 4px solid #FACC15;
         border-radius: 10px;
-        padding: 0.75rem 1.4rem;
-        margin-bottom: 1.1rem;
+        padding: 0.7rem 1.4rem;
+        margin-bottom: 0.9rem;
         display: flex;
         justify-content: space-between;
         align-items: center;
@@ -48,22 +60,43 @@ st.markdown(
     .topbar-brand {
         font-size: 1.15rem;
         font-weight: 800;
-        letter-spacing: 0.01em;
     }
     .topbar-tag {
         font-size: 0.82rem;
         background: rgba(255, 255, 255, 0.16);
-        padding: 0.28rem 0.85rem;
+        padding: 0.25rem 0.85rem;
         border-radius: 999px;
         font-weight: 600;
+    }
+
+    /* Rounded Pill Navigation Buttons above Hero Banner */
+    div[data-testid="stHorizontalBlock"] .stButton > button {
+        border-radius: 999px !important;
+        border: 1px solid #CBD5E1 !important;
+        background: #FFFFFF !important;
+        color: #0F3D82 !important;
+        font-weight: 700 !important;
+        padding: 0.45rem 0.9rem !important;
+        box-shadow: 0 2px 6px rgba(15, 61, 130, 0.06) !important;
+        transition: all 0.15s ease !important;
+    }
+    div[data-testid="stHorizontalBlock"] .stButton > button:hover {
+        border-color: #0D9488 !important;
+        background: #F0FDFA !important;
+    }
+    div[data-testid="stHorizontalBlock"] .stButton > button[kind="primary"] {
+        background: #E6F7F5 !important;
+        border: 2px solid #0D9488 !important;
+        color: #0F3D82 !important;
     }
 
     /* Hero Banner */
     .portal-hero {
         background: linear-gradient(120deg, #0B357A 0%, #1657A8 60%, #0D9488 100%);
         border-radius: 16px;
-        padding: 1.4rem 1.8rem;
-        margin-bottom: 1.4rem;
+        padding: 1.35rem 1.8rem;
+        margin-top: 0.5rem;
+        margin-bottom: 1.3rem;
         color: #FFFFFF;
         box-shadow: 0 8px 20px rgba(16, 61, 133, 0.16);
     }
@@ -76,7 +109,7 @@ st.markdown(
         margin-bottom: 0.25rem;
     }
     .hero-title {
-        font-size: 1.65rem;
+        font-size: 1.6rem;
         font-weight: 800;
         color: #FFFFFF;
         margin: 0 0 0.65rem 0;
@@ -109,21 +142,17 @@ st.markdown(
         background-color: #E8F5F5;
         border-right: 3px solid #0D9488;
     }
-
-    /* Left-Side Navigation Menu (Radio styled as white active pills) */
     section[data-testid="stSidebar"] div[role="radiogroup"] {
         gap: 0.45rem;
     }
     section[data-testid="stSidebar"] div[role="radiogroup"] > label {
         background: transparent;
         border-radius: 10px;
-        padding: 0.6rem 0.85rem;
-        margin: 0;
-        transition: all 0.15s ease;
+        padding: 0.55rem 0.85rem;
         border-left: 4px solid transparent;
     }
     section[data-testid="stSidebar"] div[role="radiogroup"] > label:hover {
-        background: rgba(255, 255, 255, 0.6);
+        background: rgba(255, 255, 255, 0.65);
     }
     section[data-testid="stSidebar"] div[role="radiogroup"] > label:has(input:checked) {
         background: #FFFFFF !important;
@@ -133,17 +162,15 @@ st.markdown(
     section[data-testid="stSidebar"] div[role="radiogroup"] > label p {
         color: #0F3D82 !important;
         font-weight: 600;
-        font-size: 0.92rem;
+        font-size: 0.9rem;
     }
     section[data-testid="stSidebar"] div[role="radiogroup"] > label:has(input:checked) p {
         font-weight: 800 !important;
     }
-    /* Hide default radio circle in sidebar nav */
     section[data-testid="stSidebar"] div[role="radiogroup"] > label > div:first-child {
         display: none;
     }
 
-    /* Sidebar Info Card */
     .sidebar-card {
         background: #FFFFFF;
         border-left: 4px solid #0D9488;
@@ -156,7 +183,6 @@ st.markdown(
         line-height: 1.55;
     }
 
-    /* Headings in UMPSA Navy */
     h1, h2, h3 {
         color: #0F3D82 !important;
     }
@@ -179,8 +205,7 @@ st.markdown(
         font-weight: 800;
     }
 
-    /* Primary Buttons in Gold/Yellow */
-    .stButton > button[kind="primary"],
+    /* Gold Action Buttons inside Forms / Downloads */
     .stDownloadButton > button[kind="primary"],
     .stFormSubmitButton > button[kind="primary"] {
         background-color: #FACC15 !important;
@@ -188,12 +213,6 @@ st.markdown(
         border: none !important;
         font-weight: 700 !important;
         border-radius: 8px !important;
-    }
-    .stButton > button[kind="primary"]:hover,
-    .stDownloadButton > button[kind="primary"]:hover,
-    .stFormSubmitButton > button[kind="primary"]:hover {
-        background-color: #EAB308 !important;
-        color: #0F172A !important;
     }
 
     /* Footer */
@@ -212,21 +231,20 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-# Left Sidebar Navigation
+# Left Sidebar Navigation (synced with pill bar)
 with st.sidebar:
     st.markdown("### 🎓 UMPSA-Care AI")
     st.caption("BSD3513 Introduction to AI • Group H")
 
-    page = st.radio(
+    sidebar_choice = st.radio(
         "Navigation",
-        options=[
-            "📊 Data & Cohort Explorer",
-            "🎯 Single-Student Predictor",
-            "🏆 AI Model Benchmark",
-            "🔍 SHAP XAI & Batch Screener",
-        ],
+        options=PAGES,
+        index=PAGES.index(st.session_state.active_page),
         label_visibility="collapsed",
     )
+    if sidebar_choice != st.session_state.active_page:
+        st.session_state.active_page = sidebar_choice
+        st.rerun()
 
     st.markdown(
         """
@@ -251,7 +269,6 @@ with st.sidebar:
         """,
         unsafe_allow_html=True,
     )
-
     st.caption("Dataset: 500-student synthetic UMPSA benchmark.")
 
 # Top Header Bar
@@ -264,6 +281,14 @@ st.markdown(
     """,
     unsafe_allow_html=True,
 )
+
+# Quick-Access Pill Tabs (Synced with Left Sidebar)
+pill_cols = st.columns(4)
+for col, label in zip(pill_cols, PAGES):
+    is_active = st.session_state.active_page == label
+    if col.button(label, use_container_width=True, type="primary" if is_active else "secondary"):
+        st.session_state.active_page = label
+        st.rerun()
 
 # Hero Banner
 st.markdown(
@@ -282,12 +307,12 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-# Render Selected Page from Left Navigation
-if page == "📊 Data & Cohort Explorer":
+# Render Selected Page
+if st.session_state.active_page == PAGES[0]:
     render_tab1()
-elif page == "🎯 Single-Student Predictor":
+elif st.session_state.active_page == PAGES[1]:
     render_prediction_tab()
-elif page == "🏆 AI Model Benchmark":
+elif st.session_state.active_page == PAGES[2]:
     render_tab3()
 else:
     render_tab4()
