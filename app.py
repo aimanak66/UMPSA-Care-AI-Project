@@ -601,6 +601,7 @@ with st.sidebar:
                     ):
                         st.session_state.active_page = page_name
                         st.session_state.active_section = sec
+                        st.session_state.mini_sidebar = True
                         st.rerun()
 
         st.markdown(
