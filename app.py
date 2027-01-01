@@ -449,12 +449,12 @@ section[data-testid="stSidebar"] [class*="st-key-mini_"] .stButton {{
     justify-content: center !important;
 }}
 section[data-testid="stSidebar"] [class*="st-key-mini_"] button {{
-    width: 46px !important;
-    min-width: 46px !important;
-    max-width: 46px !important;
-    height: 46px !important;
-    min-height: 46px !important;
-    max-height: 46px !important;
+    width: 37px !important;
+    min-width: 37px !important;
+    max-width: 37px !important;
+    height: 37px !important;
+    min-height: 37px !important;
+    max-height: 37px !important;
     margin: 0 0 0 11px !important;
     padding: 0 !important;
     border: none !important;
