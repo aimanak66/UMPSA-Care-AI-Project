@@ -140,10 +140,6 @@ section[data-testid="stSidebar"] {{
 [data-testid="stSidebarUserContent"] {{
     padding: {"0.5rem 0px" if is_mini else "0.5rem 0.85rem"} !important;
 }}
-section[data-testid="stSidebar"] .stButton {{
-    display: flex !important;
-    justify-content: center !important;
-}}
 
 
 /* Pin Custom Toggle Button (☰ / ✕) to the exact top-left of the Navy Bar */
@@ -239,88 +235,144 @@ code {{
     font-weight: 800;
 }}
 
-/* Sidebar Navigation Buttons */
-section[data-testid="stSidebar"] .stButton > button {{
-    width: {"44px" if is_mini else "100%"} !important;
-    min-width: {"46px" if is_mini else "100%"} !important;
-    max-width: {"46px" if is_mini else "100%"} !important;
-    height: {"44px" if is_mini else "auto"} !important;
-    min-height: {"44px" if is_mini else "auto"} !important;
-    margin: {"0 auto" if is_mini else "0"} !important;
-    position: relative !important;
-    display: flex !important;
-    justify-content: {"center" if is_mini else "flex-start"} !important;
-    align-items: center !important;
-    text-align: {"center" if is_mini else "left"} !important;
-    background: transparent !important;
-    border: none !important;
-    border-left: 4px solid transparent !important;
-    border-radius: 12px !important;
-    color: #0F3D82 !important;
-    font-weight: 600 !important;
-    font-size: 0.88rem !important;
-    padding: {"0" if is_mini else "0.46rem 2rem 0.46rem 0.75rem"} !important;
-    box-shadow: none !important;
-    white-space: normal !important;
+/* Sidebar Navigation Buttons (Clean, Conflict-Free) */
+[data-testid="stSidebarHeader"] {{ display: none !important; }}
+[data-testid="stSidebarUserContent"] {{
+    padding-top: 0.5rem !important;
+    padding-left: {"11px" if is_mini else "0.75rem"} !important;
+    padding-right: {"11px" if is_mini else "0.75rem"} !important;
 }}
-
-section[data-testid="stSidebar"] .stButton > button > div {{
-    display: flex !important;
-    justify-content: {"center" if is_mini else "flex-start"} !important;
-    width: 100% !important;
-}}
-section[data-testid="stSidebar"] .stButton > button [data-testid="stMarkdownContainer"] {{
-    flex: 1 !important;
-    width: 100% !important;
-}}
-section[data-testid="stSidebar"] .stButton > button p {{
-    display: flex !important;
-    justify-content: space-between !important;
-    align-items: center !important;
-    width: 100% !important;
-    text-align: left !important;
-    margin: 0 !important;
-}}
-section[data-testid="stSidebar"] .stButton > button p span {{
-    position: absolute !important;
-    right: 0.75rem !important;
-    top: 50% !important;
-    transform: translateY(-50%) !important;
-}}
-section[data-testid="stSidebar"] .stButton > button:hover {{
-    background: rgba(255, 255, 255, 0.65) !important;
-}}
-section[data-testid="stSidebar"] .stButton > button[kind="primary"] {{
-    background: #FFFFFF !important;
-    border-left: 4px solid #0D9488 !important;
-    color: #0F3D82 !important;
-    font-weight: 800 !important;
-    box-shadow: 0 3px 10px rgba(15, 61, 130, 0.08) !important;
-}}
-/* Remove top empty gap from the pinned toggle button wrapper */
 section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar {{
     height: 0 !important;
     margin: 0 !important;
     padding: 0 !important;
 }}
 section[data-testid="stSidebar"] [data-testid="stVerticalBlock"] {{
-    gap: {"0.25rem" if is_mini else "0.5rem"} !important;
+    gap: {"0.25rem" if is_mini else "0.35rem"} !important;
 }}
 
-/* MyGading Mini Rail: clean borderless icons + crisp white active square with teal left bar */
-section[data-testid="stSidebar"] .stButton > button {{
+/* Pin ✕ / ☰ Toggle Button at Top-Left of Navy Bar */
+section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar button {{
+    position: fixed !important;
+    top: 0.6rem !important;
+    left: 0.85rem !important;
+    width: 2.3rem !important;
+    min-width: 2.3rem !important;
+    max-width: 2.3rem !important;
+    height: 2.3rem !important;
+    min-height: 2.3rem !important;
+    padding: 0 !important;
+    border: 1.5px solid rgba(255, 255, 255, 0.85) !important;
+    border-radius: 10px !important;
+    background: rgba(255, 255, 255, 0.12) !important;
+    color: #FFFFFF !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    z-index: 10000 !important;
+}}
+section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar button:hover {{
+    background: rgba(255, 255, 255, 0.24) !important;
+}}
+section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar button div,
+section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar button p {{
+    justify-content: center !important;
+    text-align: center !important;
+    color: #FFFFFF !important;
+    font-size: 1.15rem !important;
+    font-weight: 700 !important;
+    margin: 0 !important;
+}}
+
+/* Mini Rail Mode (37x37 Squares Aligned Under ☰) */
+section[data-testid="stSidebar"] [class*="st-key-mini_"] {{
+    transform: translateX(3px) !important;
+}}
+section[data-testid="stSidebar"] [class*="st-key-mini_"] .stButton {{
+    display: flex !important;
+    justify-content: center !important;
+}}
+section[data-testid="stSidebar"] [class*="st-key-mini_"] button {{
+    width: 37px !important;
+    min-width: 37px !important;
+    max-width: 37px !important;
+    height: 37px !important;
+    min-height: 37px !important;
+    max-height: 37px !important;
+    margin: 0 0 0 11px !important;
+    padding: 0 !important;
     border: none !important;
     background: transparent !important;
-    aspect-ratio: {"1 / 1" if is_mini else "auto"} !important;
-    width: {"52px" if is_mini else "100%"} !important;
-    height: {"52px" if is_mini else "auto"} !important;
+    color: #0F3D82 !important;
+    border-radius: 10px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
 }}
-section[data-testid="stSidebar"] .stButton > button[kind="primary"] {{
+section[data-testid="stSidebar"] [class*="st-key-mini_"] button[kind="primary"] {{
     background: #FFFFFF !important;
     color: #0D9488 !important;
     border-left: 4px solid #0D9488 !important;
-    border-radius: 12px !important;
     box-shadow: 0 3px 10px rgba(15, 61, 130, 0.08) !important;
+}}
+
+/* Full Sidebar Mode (100% Left-Aligned + Chevrons Pinned Far Right) */
+section[data-testid="stSidebar"] [class*="st-key-nav_"] .stButton,
+section[data-testid="stSidebar"] [class*="st-key-sub_"] .stButton {{
+    display: block !important;
+    width: 100% !important;
+}}
+section[data-testid="stSidebar"] [class*="st-key-nav_"] button,
+section[data-testid="stSidebar"] [class*="st-key-sub_"] button {{
+    width: 100% !important;
+    height: 42px !important;
+    min-height: 42px !important;
+    display: flex !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+    text-align: left !important;
+    position: relative !important;
+    background: transparent !important;
+    border: none !important;
+    border-left: 4px solid transparent !important;
+    border-radius: 12px !important;
+    color: #0F3D82 !important;
+    font-weight: 600 !important;
+    font-size: 0.85rem !important;
+    white-space: nowrap !important;
+    padding: 0 2.2rem 0 0.75rem !important;
+    box-shadow: none !important;
+}}
+section[data-testid="stSidebar"] [class*="st-key-sub_"] button {{
+    padding-left: 1.75rem !important;
+}}
+section[data-testid="stSidebar"] [class*="st-key-nav_"] button:hover,
+section[data-testid="stSidebar"] [class*="st-key-sub_"] button:hover {{
+    background: rgba(255, 255, 255, 0.65) !important;
+}}
+section[data-testid="stSidebar"] [class*="st-key-nav_"] button[kind="primary"] {{
+    background: #FFFFFF !important;
+    border-left: 4px solid #0D9488 !important;
+    color: #0D9488 !important;
+    font-weight: 800 !important;
+    box-shadow: 0 3px 10px rgba(15, 61, 130, 0.08) !important;
+}}
+section[data-testid="stSidebar"] [class*="st-key-nav_"] button div,
+section[data-testid="stSidebar"] [class*="st-key-sub_"] button div,
+section[data-testid="stSidebar"] [class*="st-key-nav_"] button p,
+section[data-testid="stSidebar"] [class*="st-key-sub_"] button p {{
+    display: flex !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+    text-align: left !important;
+    width: 100% !important;
+    margin: 0 !important;
+}}
+section[data-testid="stSidebar"] [class*="st-key-nav_"] button p [data-testid="stIconMaterial"] {{
+    position: absolute !important;
+    right: 0.75rem !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
 }}
 
 .sidebar-card {{
@@ -413,109 +465,6 @@ div[data-testid="stImage"] {{
     color: #0F3D82;
     font-size: 0.85rem;
 }}
-/* Remove top empty space in sidebar */
-[data-testid="stSidebarHeader"] {{ display: none !important; }}
-[data-testid="stSidebarUserContent"] {{
-    padding-top: 0.5rem !important;
-    padding-left: {"11px" if is_mini else "0.75rem"} !important;
-    padding-right: {"11px" if is_mini else "0.75rem"} !important;
-}}
-
-/* Full sidebar mode: semua item 1 baris, rata kiri, tinggi seragam 42px */
-section[data-testid="stSidebar"] .stButton {{
-    display: block !important;
-    width: 100% !important;
-}}
-section[data-testid="stSidebar"] [class*="st-key-nav_"] button,
-section[data-testid="stSidebar"] [class*="st-key-sub_"] button {{
-    width: 100% !important;
-    height: 42px !important;
-    min-height: 42px !important;
-    justify-content: flex-start !important;
-    white-space: nowrap !important;
-    font-size: 0.85rem !important;
-    padding: 0 2.1rem 0 0.75rem !important;
-}}
-section[data-testid="stSidebar"] [class*="st-key-nav_"] button > div,
-section[data-testid="stSidebar"] [class*="st-key-sub_"] button > div {{
-    justify-content: flex-start !important;
-    text-align: left !important;
-}}
-
-
-/* Mini sidebar mode: 100% SEGI EMPAT SAMA (46x46), tiada border kelabu, aktif putih + bar teal */
-section[data-testid="stSidebar"] [class*="st-key-mini_"] .stButton {{
-    display: flex !important;
-    justify-content: center !important;
-}}
-section[data-testid="stSidebar"] [class*="st-key-mini_"] button {{
-    width: 37px !important;
-    min-width: 37px !important;
-    max-width: 37px !important;
-    height: 37px !important;
-    min-height: 37px !important;
-    max-height: 37px !important;
-    margin: 0 0 0 11px !important;
-    padding: 0 !important;
-    border: none !important;
-    background: transparent !important;
-    color: #0F3D82 !important;
-    border-radius: 12px !important;
-}}
-section[data-testid="stSidebar"] [class*="st-key-mini_"] button[kind="primary"] {{
-    background: #FFFFFF !important;
-    color: #0D9488 !important;
-    border-left: 4px solid #0D9488 !important;
-    box-shadow: 0 3px 10px rgba(15, 61, 130, 0.08) !important;
-}}
-
-/* Keep ✕ / ☰ toggle button locked at top-left of the Navy Bar */
-section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar button {{
-    position: fixed !important;
-    top: 0.6rem !important;
-    left: 0.85rem !important;
-    width: 2.3rem !important;
-    min-width: 2.3rem !important;
-    max-width: 2.3rem !important;
-    height: 2.3rem !important;
-    min-height: 2.3rem !important;
-    padding: 0 !important;
-    border: 1.5px solid rgba(255, 255, 255, 0.85) !important;
-    border-radius: 10px !important;
-    background: rgba(255, 255, 255, 0.12) !important;
-    color: #FFFFFF !important;
-    z-index: 10000 !important;
-}}
-section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar button,
-section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar button > div,
-section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar button p {{
-    justify-content: center !important;
-    text-align: center !important;
-}}
-section[data-testid="stSidebar"] [class*="st-key-mini_"] {{
-    transform: translateX(3px) !important;
-}}
-{"" if is_mini else '''
-html body section[data-testid="stSidebar"] [data-testid="stVerticalBlock"] .stButton > button[data-testid^="stBaseButton"] {
-    width: 100% !important;
-    display: flex !important;
-    justify-content: flex-start !important;
-    text-align: left !important;
-    position: relative !important;
-    padding: 0 2.4rem 0 0.85rem !important;
-}
-html body section[data-testid="stSidebar"] [data-testid="stVerticalBlock"] .stButton > button[data-testid^="stBaseButton"] p [data-testid="stIconMaterial"] {
-    position: absolute !important;
-    right: 0.75rem !important;
-}
-html body section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar .stButton > button[data-testid^="stBaseButton"] {
-    position: fixed !important;
-    width: 2.3rem !important;
-    justify-content: center !important;
-    padding: 0 !important;
-}
-'''}
-
 </style>""",
     unsafe_allow_html=True,
 )
