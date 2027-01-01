@@ -482,6 +482,13 @@ section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar button {{
     color: #FFFFFF !important;
     z-index: 10000 !important;
 }}
+section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar button,
+section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar button > div,
+section[data-testid="stSidebar"] .st-key-toggle_mini_sidebar button p {{
+    justify-content: center !important;
+    text-align: center !important;
+}}
+
 
 </style>""",
     unsafe_allow_html=True,
