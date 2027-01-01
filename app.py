@@ -179,6 +179,9 @@ section[data-testid="stSidebar"] .stButton > button p {
     text-align: left !important;
     margin: 0 !important;
 }
+section[data-testid="stSidebar"] .stButton > button p span {
+    margin-left: auto !important;
+}
 
 section[data-testid="stSidebar"] .stButton > button:hover {
     background: rgba(255, 255, 255, 0.65) !important;
