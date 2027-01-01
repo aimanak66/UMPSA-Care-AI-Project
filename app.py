@@ -444,6 +444,10 @@ section[data-testid="stSidebar"] [class*="st-key-sub_"] button > div {{
 
 
 /* Mini sidebar mode: 100% SEGI EMPAT SAMA (46x46), tiada border kelabu, aktif putih + bar teal */
+section[data-testid="stSidebar"] [class*="st-key-mini_"] .stButton {{
+    display: flex !important;
+    justify-content: center !important;
+}}
 section[data-testid="stSidebar"] [class*="st-key-mini_"] button {{
     width: 46px !important;
     min-width: 46px !important;
