@@ -106,6 +106,29 @@ header[data-testid="stHeader"] [data-testid="stIconMaterial"] {
     color: #FFFFFF !important;
     fill: #FFFFFF !important;
 }
+/* Pin both Open & Close Sidebar buttons to the exact same top-left spot on the Navy Bar */
+[data-testid="stSidebarCollapseButton"],
+[data-testid="stExpandSidebarButton"] {
+    position: fixed !important;
+    top: 0.55rem !important;
+    left: 0.85rem !important;
+    z-index: 1000000 !important;
+}
+[data-testid="stSidebarCollapseButton"] button,
+[data-testid="stExpandSidebarButton"] button {
+    border: 1.5px solid rgba(255, 255, 255, 0.75) !important;
+    border-radius: 10px !important;
+    background: rgba(255, 255, 255, 0.1) !important;
+    color: #FFFFFF !important;
+}
+[data-testid="stSidebarCollapseButton"] svg,
+[data-testid="stExpandSidebarButton"] svg,
+[data-testid="stSidebarCollapseButton"] [data-testid="stIconMaterial"],
+[data-testid="stExpandSidebarButton"] [data-testid="stIconMaterial"] {
+    color: #FFFFFF !important;
+    fill: #FFFFFF !important;
+}
+
 [data-testid="stToolbarActions"],
 [data-testid="stMainMenu"],
 [data-testid="stAppDeployButton"] { display: none !important; }
