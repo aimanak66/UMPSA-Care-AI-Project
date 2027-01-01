@@ -1,0 +1,501 @@
+Student_ID,Discrete Mathematical Structure,Linear Algebra,Problem Solving,Introduction to Data Science,Counting and Probability,Y1S1_GPA,Industry Quality Management,Programming Technique,Storytelling and Data Visualisation,Applied Statistics,Applied Calculus,Principles of Operation Management,Y1S2_GPA,Differential Equation,Data Structure and Algorithm,Database System,Data Science Programming I,Data Science Programming II,Y2S3_GPA,Mathematical Statistics,Data Wrangling,Data Warehousing,Artificial Intelligence,Research Methodology,Y2S4_GPA,Latest_CGPA,Adab_Point_Status,Cocurriculum_Module,Academic_Standing,College_Fee_Status,Family_Financial_Status,Gender,Parents_Marital_Status,Mental_Health_Status,Target
+SD24001,A,A,A-,A,A-,3.87,A,A-,A,A-,A-,A,3.84,A-,A,A,A,A-,3.87,A-,A,A,A,A-,3.87,3.86,Green,Completed,KC,Paid,T20,Female,Married,Good,Graduate
+SD24002,B,B-,B+,B,B-,2.93,B+,B,B,B-,B-,B,2.95,B-,B,B+,B-,B-,2.87,B,B-,B,B-,B+,2.93,2.92,Green,Completed,KB,Paid,M40,Male,Married,Good,Graduate
+SD24003,C-,D+,C,C-,D,1.53,D+,C-,C-,D+,D,C-,1.45,D,F,C-,D+,D,1,F,D+,D,C-,D+,1.07,1.27,Red,Not Completed,KG,Overdue,B40,Male,Divorced,Poor,Dropout
+SD24004,B+,B,A-,B+,B,3.27,B+,B+,A-,B,B-,B+,3.22,B,B+,B+,B,B-,3.07,B,B+,B,B+,B-,3.07,3.16,Green,Completed,KB,Paid,M40,Female,Married,Moderate,Graduate
+SD24005,A-,B+,A,A-,B+,3.6,A,A-,A-,B+,B+,A,3.67,B+,A-,A,A-,B+,3.6,B+,A-,A-,A,A-,3.67,3.64,Green,Completed,KC,Paid,M40,Female,Married,Good,Graduate
+SD24006,B+,B,B+,A-,B,3.27,B,B-,B+,B-,C+,B,2.83,C+,C,C+,C-,C,2.07,C,C-,D+,C,C-,1.73,2.49,Yellow,Not Completed,KB,Overdue,B40,Male,Separated,Poor,Dropout
+SD24007,B-,C+,B,B,C+,2.67,B,B-,B,C+,C,B,2.67,C+,B-,B,B-,C+,2.6,B-,C+,B-,C+,B,2.6,2.63,Yellow,Completed,KB,Paid,B40,Female,Married,Moderate,Graduate
+SD24008,D+,D,C-,D+,F,1.07,D,D+,C-,F,D,D+,1.06,F,D,D+,F,D,0.67,D,D,F,D+,D,0.87,0.92,Red,Not Completed,KG,Overdue,B40,Male,Widowed,Poor,Dropout
+SD24009,A,A,A,A-,A,3.93,A,A,A,A,A-,A,3.95,A-,A,A,A,A,3.93,A,A,A-,A,A,3.93,3.94,Green,Completed,KC,Paid,T20,Male,Married,Good,Graduate
+SD24010,B+,B+,A-,B+,B,3.33,A-,B+,A-,B+,B,B+,3.39,B+,B+,A-,B+,B,3.33,A-,B+,B+,A-,B,3.4,3.36,Green,Completed,KB,Paid,B40,Female,Married,Good,Graduate
+SD24011,C,C-,C+,C-,D+,1.8,C-,C,C,D+,D,C-,1.61,D+,C-,C,D+,C-,1.6,C-,D+,C-,C-,D+,1.53,1.64,Yellow,Not Completed,KG,Paid,M40,Female,Divorced,Poor,Dropout
+SD24012,C,C-,C+,B-,C,2.13,C+,C,B-,C+,C,B-,2.33,B-,B,B-,B+,B-,2.87,B,B-,B+,B,B+,3.07,2.59,Green,Completed,KB,Paid,M40,Male,Married,Good,Graduate
+SD24013,B,B-,B,B+,C+,2.87,B-,C+,B,B-,C+,B,2.67,B-,B,B-,C+,B,2.73,C+,B-,B,B-,B,2.73,2.75,Yellow,Completed,KB,Paid,T20,Male,Married,Moderate,Graduate
+SD24014,C-,C,D+,C-,C-,1.67,D+,D+,C-,C-,D,C,1.5,D+,C-,D+,C-,D,1.4,C-,D,D+,C-,D+,1.4,1.49,Red,Not Completed,KG,Overdue,B40,Female,Married,Poor,Dropout
+SD24015,A-,A-,A,B+,A-,3.67,A,B+,A,A-,B+,A-,3.67,B+,A-,A-,A,B+,3.6,A-,A-,A,B+,A-,3.67,3.65,Yellow,Completed,KC,Paid,M40,Male,Married,Moderate,Graduate
+SD24016,C+,C,B-,C+,C,2.27,C,C+,B-,C,C-,C+,2.17,C,C+,C-,C,C+,2.07,C+,C-,C,C+,C,2.07,2.14,Yellow,Not Completed,KB,Paid,B40,Female,Widowed,Moderate,Dropout
+SD24017,B,B,B+,B,B-,3,B+,B,B,B,B-,B+,3.06,B,B+,B,B,B-,3,B,B,B+,B-,B,3,3.02,Green,Completed,KB,Paid,T20,Female,Married,Good,Graduate
+SD24018,D,F,D+,D,F,0.67,F,D,D+,F,F,D,0.56,F,D,F,D+,D,0.67,F,F,D,D+,F,0.47,0.59,Red,Not Completed,KG,Overdue,B40,Male,Divorced,Poor,Dropout
+SD24019,B+,A-,B,B+,B-,3.2,B+,B+,A-,B,B+,B+,3.33,B,B+,B+,A-,B,3.27,B+,B,B+,B+,A-,3.33,3.28,Green,Completed,KB,Paid,M40,Male,Married,Good,Graduate
+SD24020,C+,B-,C,C+,C+,2.33,C,C+,B-,C+,C-,C+,2.22,C-,C+,C,C+,C,2.07,C+,C,B-,C,C+,2.27,2.22,Yellow,Completed,KB,Overdue,M40,Female,Married,Moderate,Graduate
+SD24021,A-,B+,A-,A,B+,3.6,A-,B+,A-,B+,B+,A-,3.5,B+,A-,B+,A-,B+,3.47,B+,A-,A-,B+,A-,3.53,3.52,Green,Completed,KC,Paid,B40,Female,Married,Good,Graduate
+SD24022,B,B,B-,B+,C+,2.87,B,B-,B+,B,B-,B,2.95,B-,B,B,B-,B+,2.93,B,B-,B+,B,B-,2.93,2.92,Green,Not Completed,KB,Paid,M40,Male,Married,Moderate,Graduate
+SD24023,C-,D+,C-,C,D+,1.6,C-,D,C,D+,D,C-,1.45,D+,D,C-,C-,D+,1.4,D,C-,D+,C-,D+,1.4,1.46,Red,Not Completed,KG,Overdue,M40,Male,Married,Poor,Dropout
+SD24024,B+,B,B+,B+,B,3.2,B+,B,B+,B-,B,B+,3.11,B,B+,B,B+,B,3.13,B+,B,B,B+,B-,3.07,3.13,Green,Completed,KB,Paid,T20,Female,Married,Good,Graduate
+SD24025,C,C-,C,C,C-,1.87,C-,C,C,D+,C-,C,1.78,C-,C,C-,D+,C-,1.67,C,C-,D+,C-,C,1.73,1.76,Yellow,Not Completed,KG,Paid,B40,Male,Separated,Moderate,Dropout
+SD24026,A,A-,A,A-,B+,3.73,A,A-,A,A-,A-,A,3.84,A-,A,A-,A,A-,3.8,A,A-,A,A-,A-,3.8,3.8,Green,Completed,KC,Paid,T20,Female,Married,Good,Graduate
+SD24027,B-,C+,B-,B,C,2.53,C+,B-,B,C+,C,B-,2.5,C+,C+,B-,B-,C+,2.47,B-,C+,B-,C+,C+,2.47,2.49,Yellow,Completed,KB,Paid,B40,Male,Married,Moderate,Graduate
+SD24028,B,B-,B,B-,C+,2.73,B-,C+,B-,C+,C,C+,2.39,C,C-,C+,C-,D+,1.8,D+,C-,C,C-,D+,1.6,2.14,Red,Not Completed,KB,Overdue,B40,Female,Divorced,Poor,Dropout
+SD24029,B+,A-,A-,B+,A-,3.53,A-,B+,A-,B+,B+,A-,3.5,B+,A-,B+,A-,B+,3.47,A-,B+,B+,A-,A-,3.53,3.51,Green,Completed,KC,Paid,M40,Male,Married,Good,Graduate
+SD24030,B-,B,B+,C+,B,2.87,B,B-,B,B-,C+,B,2.78,B-,B,C+,B-,B,2.73,B,B-,B,C+,B-,2.73,2.78,Green,Completed,KB,Paid,M40,Female,Married,Good,Graduate
+SD24031,D+,C-,D+,C-,D,1.4,D,D+,C-,D,F,C-,1.11,D+,D,D+,C-,D,1.27,D,D+,F,C-,D+,1.07,1.21,Red,Not Completed,KG,Overdue,B40,Male,Married,Poor,Dropout
+SD24032,A-,B+,A-,B+,B+,3.47,A-,A-,B+,B+,B,A-,3.45,B+,A-,B+,A-,B+,3.47,B+,B+,A-,B+,B+,3.4,3.44,Green,Completed,KB,Paid,M40,Female,Married,Good,Graduate
+SD24033,C,C+,C-,C,C,2,C-,C,C+,C-,D+,C,1.83,C,C-,C,C+,D+,1.87,C-,C,C,C-,C+,1.93,1.9,Yellow,Not Completed,KG,Overdue,M40,Male,Widowed,Moderate,Dropout
+SD24034,A,A,A-,A,A,3.93,A,A,A,A-,A-,A,3.89,A,A,A-,A,A-,3.87,A,A-,A,A,A,3.93,3.91,Green,Completed,KC,Overdue,T20,Male,Married,Good,Graduate
+SD24035,B,B+,B,B-,B,3,B+,B,B+,B-,B-,B,3,B,B+,B-,B,B+,3.07,B,B-,B,B+,B,3,3.02,Green,Completed,KB,Paid,B40,Female,Married,Moderate,Graduate
+SD24036,C-,C,D+,C-,C-,1.67,C-,D+,C,C-,D,C-,1.56,C-,D+,C,D+,C-,1.6,D+,C-,C-,C-,D+,1.53,1.59,Red,Not Completed,KG,Paid,T20,Male,Divorced,Poor,Dropout
+SD24037,C+,C,B-,C+,C+,2.33,C+,B-,B,C+,C,B-,2.5,B,B-,B+,B,B-,2.93,B+,B,A-,B,B+,3.27,2.75,Green,Completed,KB,Paid,B40,Female,Married,Good,Graduate
+SD24038,C+,B-,C+,B-,C,2.4,B-,C+,C+,C,C-,C+,2.22,C+,C,B-,C+,C,2.27,C+,C+,B-,C,B-,2.4,2.32,Yellow,Completed,KB,Paid,M40,Male,Married,Moderate,Graduate
+SD24039,D,D+,F,D,D+,0.93,F,D,D+,F,D,D,0.72,D,F,D,D+,F,0.67,F,D+,D,D,F,0.67,0.75,Red,Not Completed,KG,Overdue,B40,Female,Separated,Poor,Dropout
+SD24040,A-,A-,B+,A,B+,3.6,A,B+,A-,A-,B+,A-,3.61,A-,B+,A-,A-,B+,3.53,B+,A-,A-,A,B+,3.6,3.59,Green,Completed,KC,Paid,M40,Female,Married,Good,Graduate
+SD24041,B+,B+,B,B+,B,3.2,B+,B,A-,B+,B-,B+,3.22,B,B+,B+,B,B+,3.2,B+,B+,B,B+,B,3.2,3.2,Yellow,Completed,KB,Paid,T20,Male,Married,Moderate,Graduate
+SD24042,C,C-,C,D+,C-,1.73,C,C-,C+,D+,D,C-,1.67,C-,C,C-,C-,D+,1.67,C-,C,D+,C,C-,1.73,1.7,Yellow,Not Completed,KG,Overdue,B40,Female,Married,Poor,Dropout
+SD24043,B-,B,B-,C+,B,2.73,B,C+,B-,B,C+,B-,2.67,B-,C+,B,B-,C+,2.6,B,B-,B,C+,B-,2.73,2.68,Green,Completed,KB,Paid,M40,Male,Married,Good,Graduate
+SD24044,A-,B+,A-,A-,B+,3.53,A-,B+,A-,B+,A-,B+,3.5,B+,A-,A-,B+,B+,3.47,A-,B+,A-,A-,B+,3.53,3.51,Green,Completed,KC,Paid,B40,Female,Married,Moderate,Graduate
+SD24045,C+,C,B-,C,C+,2.27,C,C+,B-,C-,C,C+,2.17,C,C+,C-,C+,C,2.07,C+,C,C,C+,C-,2.07,2.14,Yellow,Not Completed,KB,Paid,M40,Male,Divorced,Moderate,Graduate
+SD24046,C-,D+,D,C-,C-,1.47,D+,D,C-,C-,D+,D,1.33,D,C-,D+,C-,D+,1.4,C-,D+,D,C-,D+,1.4,1.4,Red,Not Completed,KG,Overdue,M40,Male,Married,Poor,Dropout
+SD24047,B+,A-,B+,B,B+,3.33,A-,B+,B+,B+,B,A-,3.39,B+,B+,A-,B+,B,3.33,B+,A-,B+,B+,B,3.33,3.35,Green,Completed,KB,Paid,T20,Female,Married,Good,Graduate
+SD24048,B-,C+,B,C+,C+,2.53,B-,C+,B-,B,C,C+,2.5,C+,B-,B-,C+,B-,2.53,B-,C+,B-,B,C+,2.6,2.54,Yellow,Completed,KB,Paid,B40,Male,Married,Moderate,Graduate
+SD24049,A,A-,B+,A,A-,3.73,A,A-,A,A-,B+,A,3.78,A-,A-,A,A-,B+,3.67,A,A-,A,A-,A-,3.8,3.75,Green,Completed,KC,Paid,M40,Female,Married,Good,Graduate
+SD24050,D+,D,C-,D+,D,1.27,D,D+,C-,D,F,D+,1.06,D+,D,F,C-,D,1,D,C-,D+,D,F,1,1.08,Red,Not Completed,KG,Overdue,B40,Female,Widowed,Poor,Dropout
+SD24051,B-,B-,B+,B,B,2.93,B,C+,B+,B,B,B+,3,B-,A-,B,B+,B+,3.2,C,A-,B,B-,B,2.87,3,Green,Completed,KB,Overdue,B40,Female,Widowed,Good,Graduate
+SD24052,B+,B,B+,A,A-,3.47,A-,A-,B,B+,B+,B-,3.28,B,C+,B-,B+,B,2.87,B,B+,B,B,B+,3.13,3.19,Green,Completed,KB,Paid,T20,Male,Widowed,Good,Graduate
+SD24053,D,D,D,D,D,1,D,D,D,D,D,D+,1.06,F,D,D,D,D+,0.87,D,D,D+,D,D,1.07,1,Green,Not Completed,KG,Paid,T20,Male,Divorced,Poor,Dropout
+SD24054,D,D,D+,C-,D,1.2,D,D,D+,D,D,D,1.06,D,F,D,F,D,0.6,D+,C-,D+,D+,D,1.33,1.05,Yellow,Completed,KG,Overdue,M40,Male,Divorced,Poor,Dropout
+SD24055,A-,B,A-,B+,B+,3.4,A,B+,B+,A-,B+,A-,3.56,B+,B+,A-,A-,B+,3.47,B+,A-,A-,A-,A,3.67,3.52,Green,Completed,KC,Overdue,M40,Female,Married,Good,Graduate
+SD24056,B,B-,B-,B+,B+,3,B+,B,B-,B+,B-,B,3,B+,B+,C,B,B+,3,C+,B+,B,C+,C+,2.66,2.92,Green,Completed,KB,Paid,M40,Female,Separated,Good,Graduate
+SD24057,C-,C,C,C+,C-,1.93,C+,C,C,D+,C,B-,2.06,C,C,C,B,C,2.2,C+,C,B-,B-,B-,2.47,2.16,Yellow,Not Completed,KB,Overdue,M40,Male,Married,Moderate,Dropout
+SD24058,A-,A-,A,A,A-,3.8,A,A,A,A-,B+,A,3.83,A-,A,A,A-,A-,3.8,B+,A,A,B+,A-,3.67,3.78,Green,Completed,KC,Paid,B40,Male,Married,Moderate,Graduate
+SD24059,B+,A-,A-,A-,B+,3.53,B+,B-,B-,B-,B-,B,2.84,C,B-,C,C+,B+,2.47,C,B-,C,C+,C,2.2,2.76,Yellow,Not Completed,KB,Paid,M40,Female,Married,Moderate,Graduate
+SD24060,C,C,B-,C,C-,2.07,C,C+,C,C-,C,C+,2.06,C-,C,B-,C+,C,2.13,C-,C+,C,C+,C+,2.13,2.1,Green,Completed,KB,Paid,T20,Male,Married,Moderate,Graduate
+SD24061,C,C+,C,C,C,2.07,C+,B-,C+,C-,C,B-,2.28,C+,C+,C+,C+,C+,2.33,C+,B,B-,B,B,2.8,2.36,Green,Completed,KB,Paid,M40,Male,Married,Moderate,Graduate
+SD24062,C-,C+,C,C+,C-,2,C-,C-,C-,D+,C,C,1.72,D+,C-,C,C+,C,1.87,C-,C,C-,C-,D+,1.67,1.81,Red,Not Completed,KG,Paid,B40,Female,Married,Moderate,Dropout
+SD24063,A-,B+,A,B,A-,3.53,A-,B+,A-,B-,B,A-,3.34,B,C+,B-,B,B-,2.73,C+,C+,B-,B-,C+,2.47,3.03,Red,Not Completed,KB,Paid,T20,Female,Married,Poor,Dropout
+SD24064,B-,B+,B,B+,B+,3.13,B,B+,B,B,C+,B,2.94,B-,C+,C+,C+,B,2.53,B-,B,B-,B,B-,2.8,2.86,Green,Completed,KB,Paid,B40,Male,Married,Moderate,Graduate
+SD24065,D,C-,D+,D,D,1.2,D,D,D+,C-,D,C-,1.28,D,D,C-,C-,C-,1.4,D,C-,D,D,D,1.13,1.25,Red,Not Completed,KG,Overdue,M40,Female,Widowed,Moderate,Dropout
+SD24066,C+,B,B-,B-,C+,2.6,B-,C,C,C,C+,B,2.33,C+,C+,C+,C+,C+,2.33,C+,B,C,B-,C+,2.47,2.43,Red,Not Completed,KB,Paid,B40,Male,Married,Moderate,Dropout
+SD24067,B+,A-,B+,A,B+,3.53,B,B+,B-,B+,B-,B,3,B-,B,B-,B,A-,3,A-,B,B+,A-,B+,3.4,3.22,Green,Completed,KB,Paid,M40,Female,Married,Good,Graduate
+SD24068,B,B,B+,B,B,3.07,B,B,B+,B,C+,B,2.94,B-,B,B+,A-,B-,3.07,B,B+,C+,C+,C+,2.66,2.94,Green,Completed,KB,Paid,B40,Male,Married,Moderate,Graduate
+SD24069,C+,C+,C+,B-,B-,2.47,B-,C+,C+,C+,C+,C+,2.39,C+,C,C+,C+,C,2.2,C-,C-,C,C,C,1.87,2.24,Green,Not Completed,KB,Overdue,M40,Male,Separated,Moderate,Dropout
+SD24070,C+,B-,B,B,C,2.6,B,C+,B,B,C+,B-,2.72,B-,C,C,B-,C,2.27,C+,C+,B-,C+,C+,2.4,2.51,Red,Not Completed,KB,Paid,M40,Male,Married,Moderate,Graduate
+SD24071,B-,B+,A-,B,B,3.13,B+,B,B+,B,B-,A-,3.17,A,B,B,B+,B+,3.33,B,B,B+,B+,B-,3.07,3.17,Green,Completed,KB,Paid,B40,Female,Married,Moderate,Graduate
+SD24072,B+,B+,A-,B+,B+,3.4,B+,B+,B+,B+,A-,A-,3.44,A-,B,A-,B+,B+,3.4,B,A,B,B+,A-,3.4,3.41,Yellow,Completed,KB,Paid,B40,Male,Married,Moderate,Graduate
+SD24073,B+,B,B,B+,A-,3.27,B,A-,A,A,A-,B+,3.61,B+,B+,B,B+,B,3.2,B+,B+,A-,B,B+,3.33,3.36,Yellow,Completed,KB,Paid,M40,Male,Married,Moderate,Graduate
+SD24074,C-,D+,C,C,C-,1.73,C+,C,C+,C-,C-,C-,1.95,C-,C,B-,C+,C+,2.2,C+,B-,B-,B,B-,2.67,2.13,Yellow,Completed,KB,Paid,T20,Male,Married,Poor,Graduate
+SD24075,B-,C,B,B+,B-,2.73,C+,B,B-,B-,B-,B-,2.67,C+,B-,C+,C+,C,2.33,C+,C+,C+,B,C+,2.46,2.56,Yellow,Not Completed,KB,Paid,M40,Male,Married,Good,Graduate
+SD24076,B+,A-,A-,B+,A-,3.53,B+,B-,B,C+,B-,B+,2.89,B,B,B,A-,B,3.13,B+,A,A-,B,B+,3.47,3.24,Red,Not Completed,KB,Paid,B40,Female,Married,Good,Graduate
+SD24077,A-,B+,A,A,A-,3.73,A-,A,A,A,B+,A-,3.78,A-,B+,B+,A,B+,3.53,B,B+,B,B,B+,3.13,3.56,Green,Completed,KC,Overdue,T20,Male,Separated,Moderate,Graduate
+SD24078,B,B,B,B+,B+,3.13,B+,B-,B,B-,C+,B,2.83,C,C+,B,C+,C-,2.27,C,C-,C-,C+,C-,1.87,2.54,Red,Not Completed,KB,Paid,B40,Male,Married,Poor,Dropout
+SD24079,C+,C+,B-,C+,B-,2.47,C,B-,B-,B-,B-,B-,2.56,B-,C+,B-,C+,C+,2.47,C,B-,B,B,C+,2.6,2.52,Yellow,Not Completed,KB,Paid,T20,Male,Married,Moderate,Graduate
+SD24080,B,C+,B+,B,B,2.93,C+,C+,C+,C+,B,B,2.55,B,C,C+,B-,C+,2.47,B,C,B-,C+,B-,2.53,2.62,Yellow,Completed,KB,Paid,M40,Female,Married,Moderate,Graduate
+SD24081,B-,C,C+,C+,C+,2.33,C+,C,C,B-,C,B-,2.28,C+,C+,C+,B,C+,2.46,C,B-,B-,C+,B,2.53,2.4,Green,Not Completed,KB,Paid,T20,Male,Married,Moderate,Graduate
+SD24082,B+,B,B+,B+,B,3.2,B-,C+,C+,B,B-,B-,2.61,C,C-,C+,C,C+,2.07,C,C-,C,D,D+,1.6,2.38,Yellow,Completed,KB,Paid,B40,Female,Married,Poor,Dropout
+SD24083,A,A-,A-,A,A,3.87,A-,A,A-,A,B+,A,3.78,A-,A-,A-,A-,B,3.54,B,A,A-,B+,A,3.6,3.7,Yellow,Completed,KC,Paid,B40,Female,Married,Good,Graduate
+SD24084,A-,A,A,A,B+,3.8,A,A,A,A,A,A,4,A-,B+,A-,A-,A,3.67,A-,B+,A-,A-,A,3.67,3.79,Green,Completed,KC,Paid,B40,Female,Married,Good,Graduate
+SD24085,A-,A,A,A-,A,3.87,A,A,B+,A,A-,A,3.83,B+,B+,A-,A,B+,3.53,A-,B+,B+,A-,A-,3.53,3.7,Green,Completed,KC,Overdue,B40,Male,Married,Good,Graduate
+SD24086,C-,C,C+,C,C,2,C,C+,B-,C+,B-,B-,2.45,C,C-,C+,C,C+,2.07,C,C+,C+,C,C+,2.2,2.19,Yellow,Not Completed,KB,Paid,M40,Male,Married,Good,Graduate
+SD24087,C-,B-,B-,C+,C+,2.33,B-,C,C,C+,C+,B-,2.33,C,C,B-,C,C-,2.07,C+,C+,C+,C,C+,2.26,2.25,Yellow,Completed,KB,Paid,B40,Male,Married,Good,Graduate
+SD24088,D+,D,D,D+,D,1.13,D,D+,D+,D+,D,C-,1.28,D+,D+,C-,C-,C,1.6,D,C-,C-,D,D+,1.33,1.33,Yellow,Not Completed,KG,Overdue,T20,Male,Married,Good,Dropout
+SD24089,A-,A-,A,A,A,3.87,B+,A,A-,A-,A-,A,3.72,A-,A,A,A,B+,3.8,B+,A,A-,B+,A,3.67,3.76,Yellow,Completed,KC,Paid,M40,Male,Married,Good,Graduate
+SD24090,B+,B+,B+,B+,B+,3.33,A-,A,A-,A-,A,B,3.67,B+,B+,A,B+,B,3.4,A,A-,A-,A-,A-,3.74,3.54,Green,Not Completed,KC,Paid,T20,Female,Divorced,Good,Graduate
+SD24091,B+,A-,A-,A-,B,3.47,A,A-,A,B,A-,A-,3.67,B+,A,A-,A-,A,3.73,B+,A-,A-,A-,B+,3.53,3.6,Green,Completed,KC,Paid,M40,Male,Married,Good,Graduate
+SD24092,B+,A-,B+,A,B,3.47,A-,A,B+,B+,B+,A-,3.56,B-,A-,B,B+,B+,3.2,B+,B-,B+,B,A-,3.2,3.36,Red,Not Completed,KB,Paid,B40,Female,Separated,Good,Graduate
+SD24093,A-,A,A,A,A-,3.87,A-,A,A-,A,B+,A-,3.72,B+,A,A-,A-,A-,3.67,A,A,B+,A-,A,3.8,3.76,Green,Completed,KC,Paid,M40,Female,Married,Good,Graduate
+SD24094,D,C-,C+,C,C-,1.73,B-,C+,B-,C,C+,C+,2.39,C+,C,B,B-,C,2.4,C,B+,B+,B,C+,2.8,2.33,Yellow,Not Completed,KB,Paid,M40,Male,Married,Good,Graduate
+SD24095,B-,B,B+,B,B-,2.93,C+,B-,C+,C+,B-,B-,2.5,C,C,C,B-,C+,2.2,C-,C,C,C-,D+,1.73,2.35,Red,Not Completed,KB,Paid,M40,Male,Married,Poor,Dropout
+SD24096,B-,B+,B,B+,B+,3.13,B+,B-,B+,A-,B,B,3.17,B-,B,B-,B,B-,2.8,B,B+,B+,B-,B+,3.13,3.06,Yellow,Completed,KB,Paid,B40,Female,Married,Good,Graduate
+SD24097,B,C,C+,B,B-,2.6,B,C+,B-,B-,B-,C+,2.61,C,C,C-,C+,C-,1.93,C+,B,B-,C+,C+,2.53,2.43,Green,Completed,KB,Paid,B40,Female,Married,Good,Graduate
+SD24098,C-,C-,C,C,D,1.67,C,C,C,D+,C-,C,1.83,C-,D+,C,C,C-,1.73,C,C-,C-,C,C-,1.8,1.76,Yellow,Not Completed,KG,Paid,T20,Male,Divorced,Poor,Dropout
+SD24099,D+,C-,D,C,D+,1.47,C,C-,C-,C-,C-,C+,1.84,C+,C+,C,C-,C,2.07,B-,C,C-,B-,C,2.2,1.89,Red,Not Completed,KG,Overdue,B40,Male,Married,Poor,Dropout
+SD24100,C,C,C,C,C,2,C,C-,C+,C,D+,C-,1.83,C,C+,C+,C+,C-,2.13,C+,B-,C,C,C+,2.27,2.05,Yellow,Not Completed,KB,Paid,T20,Female,Married,Moderate,Graduate
+SD24101,C-,D,D,D+,C-,1.33,C-,D+,C,C-,D+,C-,1.61,D,D,D+,C-,D+,1.27,D+,D,C-,D,D,1.2,1.37,Red,Not Completed,KG,Paid,B40,Male,Married,Poor,Dropout
+SD24102,B,C+,B-,B-,B-,2.67,C,C+,B,C,B,B,2.56,B-,B,B-,B-,B+,2.87,B-,C+,B-,B-,B-,2.6,2.67,Red,Not Completed,KB,Paid,B40,Female,Divorced,Moderate,Dropout
+SD24103,B-,B-,B,B,B-,2.8,C,B,C+,B-,C+,B-,2.5,B-,C-,C+,C,C,2.13,C-,C,C+,C-,C+,2,2.37,Red,Not Completed,KB,Overdue,B40,Male,Divorced,Poor,Dropout
+SD24104,C,C+,C+,C,C+,2.2,C,C+,C+,C,C+,C+,2.22,C,C,C+,C+,C+,2.2,C,C,C+,B-,C+,2.27,2.22,Green,Not Completed,KB,Overdue,M40,Female,Married,Good,Graduate
+SD24105,B-,B-,B-,B+,B-,2.8,B-,B-,B+,B,B-,B-,2.84,B,B-,B+,B,B-,2.93,C,B-,B-,B-,B-,2.54,2.78,Green,Completed,KB,Paid,B40,Female,Married,Moderate,Graduate
+SD24106,A-,A-,B+,A-,A-,3.6,A,A-,B,A-,A,A-,3.67,A,A-,A,A-,A-,3.8,A,A,A,A,A-,3.93,3.75,Green,Completed,KC,Paid,M40,Female,Married,Good,Graduate
+SD24107,B+,A-,A-,A,A,3.73,A,A-,A,B+,A,A,3.83,A-,B,A-,B+,B+,3.4,A-,A-,A-,A-,A-,3.67,3.67,Green,Completed,KC,Paid,T20,Male,Widowed,Good,Graduate
+SD24108,D+,D+,C-,D+,C-,1.47,C-,D+,C-,C,C-,C,1.72,C+,C-,C,B-,C+,2.2,C+,B-,B-,C+,C+,2.47,1.95,Red,Completed,KG,Overdue,B40,Female,Married,Good,Dropout
+SD24109,C,B-,B-,B-,B-,2.54,B,B,B-,C+,B,B-,2.78,C+,C,C,C+,C+,2.2,C+,C+,B-,C+,B-,2.47,2.51,Green,Not Completed,KB,Paid,B40,Female,Divorced,Moderate,Graduate
+SD24110,C-,B-,B-,B-,C,2.34,C,C+,B-,B,C+,C+,2.44,C+,C+,C+,C+,C,2.26,C,C+,B-,C,C,2.2,2.32,Yellow,Not Completed,KB,Paid,B40,Male,Married,Poor,Dropout
+SD24111,B,B,B+,B,B+,3.13,B,B-,B,B-,B,C+,2.78,C+,C+,C+,C+,C+,2.33,C-,B-,C,C+,B-,2.27,2.63,Red,Not Completed,KB,Paid,B40,Female,Married,Poor,Dropout
+SD24112,D+,D+,C-,D+,C-,1.47,C+,C-,C+,C-,C,D+,1.89,C-,C+,B-,C+,C+,2.27,B-,B,B-,B-,B-,2.74,2.08,Red,Completed,KB,Overdue,M40,Male,Married,Good,Graduate
+SD24113,D+,C-,C-,C-,C-,1.6,C,C,C,C,C,C+,2.06,D+,D+,C,C,D+,1.6,D+,D+,D,C-,D+,1.33,1.67,Yellow,Not Completed,KG,Overdue,B40,Male,Separated,Moderate,Dropout
+SD24114,C-,D,D+,D,C-,1.33,C-,C,C,D+,C-,C,1.78,C-,C-,C-,C-,C-,1.67,D+,C-,C,D+,C+,1.73,1.64,Yellow,Not Completed,KG,Paid,B40,Male,Divorced,Moderate,Dropout
+SD24115,B-,C+,C+,B-,C+,2.47,B-,B-,C+,B-,C+,B-,2.56,C,B-,B-,C+,B-,2.47,B+,B+,B+,B,B+,3.26,2.68,Yellow,Not Completed,KB,Paid,M40,Female,Married,Good,Graduate
+SD24116,B+,A-,A,A-,B+,3.6,A,A-,A,B+,A-,A-,3.72,B+,A-,A-,A-,B+,3.53,B+,A,A,A,A,3.87,3.68,Green,Completed,KC,Paid,T20,Female,Married,Moderate,Graduate
+SD24117,C,C+,B-,C+,C+,2.33,C+,B,B-,C,B-,B,2.61,C+,C+,C,C,C,2.13,C-,B-,C+,C,C,2.13,2.32,Yellow,Not Completed,KB,Paid,B40,Female,Married,Moderate,Graduate
+SD24118,C,C,C+,B-,C+,2.27,B,C,C,C+,C+,C+,2.33,B-,B,B-,C+,C+,2.6,B,B,B-,C+,B,2.8,2.49,Red,Not Completed,KB,Paid,M40,Male,Married,Moderate,Graduate
+SD24119,A-,A-,A,A-,A-,3.74,A,A,A-,A,A,A-,3.89,A-,A,A-,A-,A,3.8,B+,A-,B+,A,A,3.67,3.78,Green,Completed,KC,Paid,T20,Female,Married,Good,Graduate
+SD24120,A,B+,B-,B,B+,3.27,B,A-,B+,B,B,A-,3.28,B,B+,A-,B-,A,3.33,B-,C+,B,B,B+,2.87,3.19,Yellow,Completed,KB,Paid,M40,Male,Married,Moderate,Graduate
+SD24121,B,B-,B,B+,B+,3.07,B,B,B,B-,B-,B-,2.84,C+,B-,C+,B,C+,2.53,C,C+,C,B-,C,2.2,2.67,Yellow,Not Completed,KB,Paid,M40,Male,Divorced,Good,Graduate
+SD24122,C-,C+,D+,C-,C-,1.73,C,C,C+,C,C-,C+,2.06,D+,D+,D+,C-,D+,1.4,C-,D+,C,C-,D+,1.6,1.71,Red,Completed,KG,Paid,M40,Female,Divorced,Poor,Dropout
+SD24123,C,B-,B-,C+,C,2.33,B-,B,B-,B-,B+,B-,2.84,C+,B-,B-,B,C,2.53,B-,B,B-,B,B,2.87,2.65,Red,Not Completed,KB,Overdue,B40,Female,Married,Moderate,Dropout
+SD24124,C,D+,C,D+,C-,1.67,C,B-,C,C+,C+,C,2.22,C,C,C+,C+,C+,2.2,B,C+,B-,B,B-,2.73,2.21,Yellow,Not Completed,KB,Overdue,B40,Female,Married,Moderate,Dropout
+SD24125,B-,B,B-,B,B-,2.8,B-,B-,C+,B,B-,B+,2.78,B-,B-,B+,B-,B+,2.93,B-,C,C,C+,B,2.4,2.73,Red,Completed,KB,Paid,B40,Female,Married,Moderate,Graduate
+SD24126,A-,A-,A,A,B+,3.73,A-,A-,A-,A-,A-,B+,3.61,A,A-,A,B,B+,3.6,A-,B+,B,B+,B+,3.33,3.57,Green,Completed,KC,Paid,T20,Male,Married,Good,Graduate
+SD24127,C+,B-,B,C+,C+,2.53,B,C,B-,C,C+,B-,2.45,C+,B-,C,B-,B-,2.47,C-,B-,C+,C,C+,2.2,2.41,Yellow,Completed,KB,Paid,M40,Male,Married,Poor,Graduate
+SD24128,B,B,B-,B-,B-,2.8,B-,C-,B-,C+,C+,B-,2.39,C,C,C+,C-,C,2,D,D+,D+,D+,C-,1.33,2.14,Yellow,Not Completed,KB,Paid,M40,Male,Married,Poor,Dropout
+SD24129,A,A-,A,A,A,3.93,B+,B+,A,A-,B,A-,3.5,A-,A,B+,A-,A,3.73,B+,A,A-,A-,A-,3.67,3.7,Green,Completed,KC,Paid,T20,Female,Married,Moderate,Graduate
+SD24130,B+,B,B+,A-,A-,3.4,A,A-,A-,A,B+,A-,3.72,A-,A-,B,A,A-,3.6,A-,A,B+,A-,A,3.73,3.62,Green,Completed,KC,Paid,M40,Male,Married,Good,Graduate
+SD24131,D+,C-,C+,C+,C,1.93,B-,C,C+,C,B-,C,2.28,B-,B-,B,B-,B-,2.74,B,C+,B-,B,B-,2.73,2.41,Green,Not Completed,KB,Paid,M40,Female,Married,Poor,Graduate
+SD24132,D,D+,C-,C,C-,1.53,C,C,C-,D,C-,C,1.72,C,C-,C-,C,C,1.87,C,C+,C,C,C+,2.13,1.81,Red,Not Completed,KG,Overdue,B40,Male,Divorced,Poor,Dropout
+SD24133,A-,B+,A-,A,A-,3.67,A-,B,A,A,A-,A,3.72,A,A,A,A,A,4,A-,A-,B+,A-,A,3.67,3.76,Green,Not Completed,KC,Paid,M40,Male,Married,Moderate,Graduate
+SD24134,B+,B,A-,A,A-,3.53,A,B+,A,A,B,A,3.72,A-,A,A,A-,A,3.87,A,A,A,A,A,4,3.78,Yellow,Completed,KC,Paid,B40,Male,Married,Poor,Graduate
+SD24135,A-,A-,A-,A,A,3.8,A,A,B+,A,B+,A,3.78,B+,B+,B,B+,A-,3.33,B+,A,A,A,A,3.87,3.7,Green,Completed,KC,Paid,B40,Male,Married,Good,Graduate
+SD24136,C,C,B-,C+,C+,2.27,B-,C,B,C+,C,B-,2.45,C+,C+,C+,B-,B-,2.47,C,B-,C+,C+,B-,2.4,2.4,Red,Not Completed,KB,Paid,M40,Female,Divorced,Poor,Dropout
+SD24137,C+,C,C+,B,C,2.33,B,B-,B-,C+,C+,C+,2.56,C-,C+,C+,C+,C,2.13,C-,C-,C,C,C,1.87,2.24,Green,Not Completed,KB,Paid,T20,Male,Married,Moderate,Graduate
+SD24138,C+,B-,B-,B-,B,2.67,C,B-,C,C,C,B-,2.22,C+,C-,C+,C+,C,2.13,C+,B-,B-,B-,C+,2.53,2.38,Yellow,Not Completed,KB,Paid,B40,Female,Divorced,Moderate,Dropout
+SD24139,C,B-,B,B-,C+,2.53,C+,B-,B,C+,B-,B,2.67,C,B-,B-,C+,C,2.33,B,B-,C+,B-,B-,2.67,2.56,Red,Completed,KB,Paid,M40,Male,Married,Moderate,Graduate
+SD24140,A-,A,A,A,A-,3.87,B+,A,A-,A,A-,A,3.78,A,A,A,A,B+,3.87,B+,B,B+,A,B+,3.4,3.73,Green,Not Completed,KC,Paid,T20,Female,Divorced,Good,Graduate
+SD24141,C,C-,C+,C-,C-,1.87,C+,C+,C,C-,C-,C+,2.06,C+,C-,B-,C,C-,2.07,C,C,C+,C,C-,2,2,Green,Not Completed,KB,Overdue,B40,Female,Married,Poor,Dropout
+SD24142,C-,C,B-,C+,C-,2.07,C+,C,B-,B-,B-,C,2.39,B-,B-,B,B-,B,2.8,B+,B+,B+,B,B+,3.26,2.62,Red,Not Completed,KB,Paid,B40,Male,Married,Moderate,Graduate
+SD24143,A-,A-,A,A-,A-,3.74,A-,A,A-,A-,A-,A,3.78,B+,B+,A-,A,B+,3.53,A-,A,A-,A,A-,3.8,3.72,Green,Not Completed,KC,Paid,T20,Female,Married,Good,Graduate
+SD24144,B-,C+,C+,C+,C,2.33,C+,C+,B-,C+,C,C,2.28,C+,B-,C+,B-,B-,2.53,C,B-,B-,B-,C+,2.47,2.4,Red,Not Completed,KB,Paid,M40,Female,Married,Poor,Dropout
+SD24145,C,C+,B-,C+,B-,2.4,B-,C+,B-,C+,B-,B+,2.67,B-,B-,B,C+,B-,2.67,C+,C,C+,C+,C+,2.26,2.51,Red,Not Completed,KB,Paid,B40,Male,Married,Moderate,Graduate
+SD24146,D+,D+,C-,C-,D+,1.47,C-,C,C-,D,D+,C-,1.56,C,C,C-,C-,C,1.87,C,C-,C+,C,C-,1.93,1.7,Yellow,Not Completed,KG,Overdue,B40,Female,Married,Poor,Dropout
+SD24147,B,C+,B-,C+,C+,2.53,B-,C+,C,C,C,C,2.17,B-,C+,B-,B-,C,2.47,C+,C,B-,B-,B-,2.47,2.4,Red,Not Completed,KB,Overdue,M40,Male,Married,Moderate,Dropout
+SD24148,D+,C-,D+,C,C,1.67,C-,C-,D+,C-,D,C-,1.5,D,D+,C-,C-,D+,1.4,C-,C,C-,C-,C-,1.74,1.57,Red,Not Completed,KG,Overdue,M40,Male,Married,Poor,Dropout
+SD24149,B+,A,A-,A-,A-,3.67,A,A-,A,A,A-,B+,3.78,A,A,A-,A,A-,3.87,A,A,B+,A,B,3.67,3.75,Green,Completed,KC,Paid,M40,Male,Married,Poor,Graduate
+SD24150,D+,D,D+,C-,D+,1.33,C,C-,C,D+,C,C,1.83,C-,D+,D,D,C-,1.33,C-,D,D+,D+,D+,1.33,1.48,Yellow,Completed,KG,Overdue,M40,Female,Widowed,Poor,Dropout
+SD24151,B+,B+,A-,A-,B,3.4,B-,B+,B+,B,B,B,3.06,C+,B-,B+,B,B,2.87,C+,C+,B-,C+,C,2.33,2.92,Yellow,Not Completed,KB,Paid,M40,Female,Widowed,Good,Graduate
+SD24152,C+,B+,B-,B+,C,2.73,B-,B,B-,B-,B-,B,2.78,B-,B-,C+,C,C+,2.4,B-,B-,B-,B,B-,2.74,2.67,Green,Not Completed,KB,Paid,M40,Male,Married,Poor,Graduate
+SD24153,B,B+,A,A-,B+,3.47,A-,A-,A-,A,A-,A,3.78,A,A-,A-,A,A,3.87,A,B+,B+,B+,A-,3.53,3.67,Green,Completed,KC,Overdue,B40,Male,Married,Good,Graduate
+SD24154,C+,B-,C+,B,C+,2.53,C+,C+,C+,C,C+,C+,2.28,D,C-,C+,C-,C+,1.8,C,C+,C+,C-,C+,2.13,2.19,Yellow,Not Completed,KB,Paid,M40,Male,Married,Moderate,Graduate
+SD24155,B-,C+,C+,C,C+,2.33,B,C+,B,C+,B-,B-,2.67,B-,C,C+,B-,B-,2.47,C+,B-,B-,B-,B,2.67,2.54,Yellow,Not Completed,KB,Paid,M40,Male,Widowed,Moderate,Graduate
+SD24156,B,B,B,B+,C+,2.93,B-,C+,B-,B-,B-,C+,2.56,C-,C,C,C+,B-,2.13,D,C+,C,C,C-,1.8,2.37,Yellow,Not Completed,KB,Overdue,M40,Female,Married,Moderate,Dropout
+SD24157,D+,D+,C,C-,C-,1.6,C-,C,C-,D+,D+,C-,1.61,C-,C,C+,C,D+,1.87,C,C-,C-,C,C,1.87,1.73,Yellow,Not Completed,KG,Overdue,B40,Male,Married,Poor,Dropout
+SD24158,C-,C+,C+,B-,C-,2.13,C+,C,C,B-,C+,B,2.39,C,C+,B-,C+,B-,2.4,B+,B,B,B-,B,3,2.48,Yellow,Completed,KB,Paid,M40,Male,Widowed,Moderate,Graduate
+SD24159,B+,B,A-,B,B,3.2,B-,C+,C+,B-,C+,B-,2.5,C,C+,C+,C+,C,2.2,C,D+,C,D,D+,1.53,2.36,Yellow,Not Completed,KB,Paid,B40,Male,Married,Poor,Dropout
+SD24160,A-,A-,B,A,A-,3.6,A-,A-,A-,A-,B+,B+,3.56,A,A-,A-,A,A,3.87,B+,A,B,A,A-,3.6,3.65,Green,Completed,KC,Paid,B40,Female,Married,Good,Graduate
+SD24161,D+,D+,C,C-,D+,1.53,C-,C-,C,C,D+,C,1.78,C+,C-,C,C+,C-,2,C,C+,C+,B-,C+,2.33,1.9,Red,Not Completed,KG,Paid,T20,Male,Divorced,Poor,Dropout
+SD24162,A-,B+,B+,A-,A-,3.53,B,B+,A,B,B-,A-,3.28,B+,A,B+,A-,B,3.47,A-,B,B,A-,B+,3.33,3.4,Green,Completed,KB,Paid,M40,Male,Separated,Moderate,Graduate
+SD24163,D+,C-,D,C,C-,1.53,C,C,C,C-,D+,C+,1.89,C+,B-,C+,C+,C,2.33,C+,C,C+,B-,B-,2.4,2.03,Red,Not Completed,KB,Overdue,B40,Female,Married,Good,Dropout
+SD24164,B+,A-,A,A,A,3.8,B+,A-,A,A-,A,A-,3.72,B+,B+,A-,A,A,3.67,A-,A,A-,A-,A-,3.74,3.73,Green,Completed,KC,Paid,M40,Female,Married,Moderate,Graduate
+SD24165,D+,D,D+,D+,D+,1.26,C,D,D+,D+,D+,D+,1.39,D,D,D+,D+,C,1.33,D+,C-,D,C-,C-,1.47,1.36,Red,Not Completed,KG,Paid,M40,Female,Widowed,Poor,Dropout
+SD24166,D+,C-,C+,C,C-,1.8,B-,B-,C,C,C,C+,2.28,B-,B-,B,B-,B,2.8,B,B,B-,C+,B,2.8,2.41,Yellow,Not Completed,KB,Paid,T20,Male,Married,Poor,Graduate
+SD24167,C-,C-,C+,B-,C,2.07,C+,C,C+,B-,C-,B-,2.28,C+,C,C,C+,C+,2.2,C+,C+,B,B-,C+,2.53,2.27,Green,Completed,KB,Paid,M40,Female,Married,Good,Graduate
+SD24168,D+,D+,D+,D+,D,1.26,D,D,D,F,D,D,0.83,D,D+,C-,D,D,1.2,D,D,D+,D,C-,1.2,1.11,Red,Not Completed,KG,Paid,T20,Female,Divorced,Poor,Dropout
+SD24169,B,B+,B+,A,B+,3.4,B,B+,B+,B,B,A-,3.22,B,C+,B,B,B,2.87,C+,B-,B-,B-,C+,2.53,3.02,Red,Completed,KB,Paid,B40,Male,Separated,Good,Graduate
+SD24170,C+,C+,B-,C+,C-,2.27,C+,B-,B-,C+,C+,C,2.39,C,C+,B-,C+,C+,2.33,C+,C,C,C,C-,2,2.25,Yellow,Completed,KB,Paid,B40,Female,Married,Moderate,Graduate
+SD24171,D+,C-,C+,C,C-,1.8,C-,C,C-,C,C-,C,1.84,C,C,C-,C-,D+,1.73,D+,C-,C-,D,C+,1.6,1.75,Red,Not Completed,KG,Overdue,B40,Female,Married,Moderate,Dropout
+SD24172,C+,C+,C+,C+,C+,2.33,C,C,C-,C-,C,D+,1.78,C+,C,C+,C,C-,2.07,C-,C-,C,C-,B-,1.94,2.02,Yellow,Completed,KB,Overdue,B40,Female,Married,Moderate,Dropout
+SD24173,C-,C+,C,C-,C,1.93,C,C+,C,C,B-,C+,2.22,C,C,B-,C+,C,2.2,C,D+,C,C-,B,2,2.1,Red,Not Completed,KB,Overdue,M40,Female,Married,Moderate,Dropout
+SD24174,B-,B,B,B+,A-,3.13,B-,B+,B,B,B-,B+,3,C+,B-,B+,B,B+,2.93,C+,B+,B,B-,B-,2.8,2.97,Yellow,Completed,KB,Paid,T20,Male,Married,Moderate,Graduate
+SD24175,C+,C+,B-,B,C+,2.53,C,C+,C-,C,B-,C,2.11,C-,C+,C-,C+,C+,2.07,D+,D+,C-,D+,C-,1.47,2.05,Yellow,Completed,KB,Paid,M40,Male,Married,Moderate,Graduate
+SD24176,B,B+,A-,A-,B+,3.4,B,B+,B+,C+,C+,B+,2.94,B-,C+,C+,B,C-,2.4,C,B-,C,B-,B-,2.4,2.79,Green,Not Completed,KB,Overdue,M40,Male,Married,Moderate,Dropout
+SD24177,A,A-,A,A,B,3.73,A,A,A,A-,A,B+,3.83,B+,B,A-,A-,A,3.53,B+,A-,A-,A,A-,3.67,3.7,Green,Completed,KC,Paid,T20,Female,Married,Good,Graduate
+SD24178,B-,C+,B,B+,B-,2.8,B-,B-,B,B-,B,C-,2.61,C,C+,B-,C+,C,2.27,B-,C+,B-,B-,B-,2.6,2.57,Red,Not Completed,KB,Paid,M40,Female,Married,Moderate,Graduate
+SD24179,A-,B+,A,A-,A-,3.67,A-,A,A,A-,A-,A,3.84,A,A-,B+,B+,A,3.67,A,A-,B+,A,A,3.8,3.75,Green,Completed,KC,Paid,B40,Male,Married,Moderate,Graduate
+SD24180,B,B,A-,B+,B-,3.13,B+,B-,B+,B+,B,B+,3.17,A-,B+,A-,B+,B,3.4,B+,B,B+,B,B,3.13,3.21,Green,Completed,KB,Paid,M40,Female,Married,Good,Graduate
+SD24181,C+,C,C+,C,C+,2.2,C+,C,C+,C,B-,C+,2.28,C,C,C,C+,C+,2.13,C+,C+,C,C+,C+,2.26,2.22,Yellow,Not Completed,KB,Paid,T20,Male,Married,Moderate,Graduate
+SD24182,B-,B-,C+,C,B-,2.47,C+,C,B-,C+,C-,B,2.33,B,C,C+,B-,B,2.6,C,C,C+,C+,C+,2.2,2.4,Yellow,Completed,KB,Paid,T20,Female,Married,Moderate,Graduate
+SD24183,B-,B+,B,B,B,3,B,C+,C+,B-,C+,B-,2.56,B-,B-,B-,C+,B+,2.73,B-,B-,C+,B-,C+,2.53,2.7,Yellow,Not Completed,KB,Paid,M40,Female,Widowed,Moderate,Graduate
+SD24184,D+,D+,D+,D+,D+,1.33,D,C-,D+,D,C+,C-,1.5,D,D+,D+,C-,D,1.27,D,D,C-,D+,D+,1.27,1.35,Yellow,Completed,KG,Overdue,B40,Female,Separated,Poor,Dropout
+SD24185,A-,A-,A,A,A-,3.8,A-,A,A-,A-,B+,A-,3.67,A,A-,A,A,B+,3.8,B+,B,A,A-,A,3.6,3.72,Green,Completed,KC,Paid,T20,Female,Divorced,Good,Graduate
+SD24186,D,D+,D+,D+,C-,1.33,C-,C,D+,D,C,C-,1.61,C-,C-,C-,C-,D+,1.6,C-,C,C-,D,C-,1.6,1.54,Red,Completed,KG,Paid,B40,Female,Married,Moderate,Dropout
+SD24187,B+,B+,B+,A,B+,3.46,A-,A,A,B+,B+,A,3.72,A-,A,A,A,B+,3.8,A-,B+,A,B+,B+,3.53,3.63,Yellow,Completed,KC,Paid,T20,Female,Married,Good,Graduate
+SD24188,A-,A,A,A,A,3.93,A,B+,A,A,A-,A-,3.78,B+,B+,A-,A-,A-,3.53,B+,A-,A,A-,A,3.73,3.75,Green,Completed,KC,Paid,T20,Male,Married,Good,Graduate
+SD24189,B-,C+,B-,B,C+,2.6,C,C+,B-,B-,C+,B,2.5,C+,C+,C,C,C+,2.2,C,B-,C+,C+,B-,2.4,2.43,Yellow,Not Completed,KB,Paid,B40,Female,Married,Good,Graduate
+SD24190,A-,B,B+,B+,B+,3.33,B+,B-,B,B,B-,B,2.95,B-,B,B+,B+,A-,3.2,A-,B,B-,B+,B+,3.2,3.16,Red,Not Completed,KB,Paid,M40,Female,Married,Good,Graduate
+SD24191,A,A-,B+,A-,A-,3.67,A,A-,A,A,B+,A,3.83,A,A,A-,A,A,3.93,A-,A-,B+,A-,A,3.67,3.78,Green,Completed,KC,Paid,T20,Male,Married,Good,Graduate
+SD24192,B,A-,B,A-,B+,3.33,B+,B+,B,B,B+,B+,3.22,B+,B-,A,A-,B+,3.4,B,B+,A,A,A-,3.6,3.38,Green,Completed,KB,Paid,B40,Female,Married,Moderate,Graduate
+SD24193,B+,B,A-,A-,A-,3.47,B,B-,B,B,B+,B,3,B-,B-,B-,B-,B,2.74,C,B,B-,C,B,2.53,2.94,Red,Not Completed,KB,Overdue,B40,Male,Married,Poor,Dropout
+SD24194,A-,B+,A,A,B,3.6,B+,A,A,A,A-,A,3.83,A,B+,A,A,A-,3.8,A-,A-,A-,A,A,3.8,3.76,Green,Completed,KC,Paid,M40,Male,Married,Good,Graduate
+SD24195,B,B,B,C+,B,2.87,B,B-,C+,B,C+,B-,2.67,B-,C+,B-,B-,B,2.67,B,B-,B-,B-,B-,2.74,2.73,Yellow,Not Completed,KB,Paid,M40,Female,Married,Poor,Graduate
+SD24196,C-,C-,C-,C,C-,1.74,C+,C+,C+,C,C+,B-,2.33,C-,C-,C+,C-,C+,1.93,C+,C+,B-,C,C,2.27,2.08,Red,Completed,KB,Paid,M40,Female,Married,Moderate,Graduate
+SD24197,C+,C+,C+,C,C,2.2,C,C+,C,C,C,D+,1.94,C-,C,B,B,B-,2.47,C-,C,C,C,C-,1.87,2.11,Yellow,Completed,KB,Overdue,T20,Female,Divorced,Moderate,Dropout
+SD24198,C,C,C+,B-,C,2.2,C+,C,C,C,C,C-,2,D+,C+,C,C,C,1.93,C,C,C,C,C,2,2.03,Yellow,Not Completed,KB,Paid,T20,Female,Married,Poor,Graduate
+SD24199,C+,B-,C+,B-,C+,2.47,B,C+,B-,B,C+,B-,2.67,B-,B,B,B-,B-,2.8,B,B,B,B,B+,3.07,2.75,Yellow,Completed,KB,Paid,T20,Female,Divorced,Good,Graduate
+SD24200,B,A-,A-,B,B+,3.33,A-,A-,B+,B,B+,B+,3.39,B+,A-,A-,B+,B,3.4,B-,B+,B,B+,B+,3.13,3.32,Green,Completed,KB,Paid,M40,Female,Married,Moderate,Graduate
+SD24201,C,B-,C+,C+,C,2.27,B-,B-,B-,B,C+,B+,2.78,B,B,B-,B-,B-,2.8,B-,B+,B-,B+,B,3,2.71,Green,Not Completed,KB,Paid,B40,Female,Married,Poor,Graduate
+SD24202,C,C+,B-,C+,B-,2.4,B-,B-,B-,B-,B-,B-,2.67,B-,B+,B,B+,B,3.07,B,A,B+,B,A-,3.4,2.87,Yellow,Completed,KB,Paid,T20,Female,Married,Good,Graduate
+SD24203,B+,B+,B,A-,B+,3.33,B+,B,B+,C+,B-,B,2.94,C,B,C,B-,B-,2.47,C+,C+,C,C+,C+,2.26,2.76,Green,Completed,KB,Paid,M40,Female,Married,Poor,Graduate
+SD24204,B-,B-,B,C+,C,2.53,C+,B-,B,C+,C+,C,2.44,C+,C-,B,B-,B-,2.47,B-,B,C+,C+,B-,2.6,2.51,Yellow,Not Completed,KB,Paid,B40,Male,Married,Poor,Graduate
+SD24205,B-,B-,B-,B-,B-,2.67,B,B,B+,B,B,A-,3.17,B+,B,B+,B,B+,3.2,B,B,B-,B+,B,3,3.02,Green,Completed,KB,Paid,B40,Male,Married,Good,Graduate
+SD24206,D+,C,C,C-,C-,1.73,D+,C+,C,C,C-,C,1.89,B-,C+,C+,C+,C+,2.4,B,C,B-,B-,B,2.67,2.16,Red,Completed,KB,Paid,B40,Male,Married,Poor,Dropout
+SD24207,D,D,D,D,D,1,F,D,D,F,F,D,0.5,D,D+,D+,D,D+,1.2,D+,D+,D,D,D,1.13,0.94,Red,Not Completed,KG,Overdue,B40,Male,Divorced,Poor,Dropout
+SD24208,B,B,B+,B+,B,3.13,B-,B,B,B,C+,B-,2.78,C+,B-,C,B-,C,2.33,C-,C,C-,C-,C,1.8,2.52,Yellow,Not Completed,KB,Paid,M40,Female,Married,Poor,Dropout
+SD24209,B,B,B-,B,B+,3,B+,C+,B+,C+,B,B,2.89,B,B-,B,C+,B,2.8,C+,B,B+,B,B+,3,2.92,Green,Completed,KB,Paid,M40,Female,Married,Poor,Graduate
+SD24210,C,D+,D+,B-,C-,1.8,B-,C-,C-,C-,C,C+,2,C+,C+,B-,C,C+,2.33,C-,B-,C+,D+,C,2,2.03,Yellow,Completed,KB,Overdue,B40,Male,Married,Moderate,Dropout
+SD24211,B-,B-,C+,C,C+,2.4,C,C,C,C+,C-,C+,2.06,C+,B-,B-,B,C,2.53,C-,C+,C-,C-,C,1.87,2.21,Green,Completed,KB,Paid,B40,Male,Married,Good,Graduate
+SD24212,A,A-,B-,A,A,3.67,A,A,B+,A-,B+,A,3.72,B+,A,A,A,A,3.87,B+,B+,B+,A-,B+,3.4,3.67,Green,Completed,KC,Paid,M40,Female,Married,Good,Graduate
+SD24213,D,D,D+,D,D,1.07,D+,D,D+,D+,D,D,1.17,D,D,D,D+,D,1.07,C-,D,D+,D+,D+,1.33,1.16,Red,Not Completed,KG,Overdue,B40,Male,Married,Poor,Dropout
+SD24214,B-,B-,A-,A-,B+,3.2,B,B+,B,B,B-,B,3,B+,B,B,B+,B-,3.07,B,B-,B-,A-,B+,3.07,3.08,Yellow,Completed,KB,Overdue,B40,Female,Married,Moderate,Graduate
+SD24215,A-,B+,A-,A,B,3.53,B,B-,B,B,B,B,2.95,B-,B,B-,B,B,2.87,C-,C+,B-,C+,C,2.2,2.89,Red,Not Completed,KB,Paid,T20,Male,Widowed,Good,Dropout
+SD24216,C-,C,C-,D+,C-,1.67,C-,C,C-,C-,D,C-,1.61,D,D+,C-,C-,C-,1.47,C-,C-,C-,C+,C-,1.8,1.64,Red,Not Completed,KG,Paid,M40,Female,Widowed,Poor,Dropout
+SD24217,D+,D+,D,C,D+,1.4,C-,D+,C,C,D,C-,1.61,D,D,D,D+,D,1.07,D+,D+,C-,D+,D+,1.4,1.38,Red,Not Completed,KG,Overdue,B40,Male,Married,Poor,Dropout
+SD24218,C,B,C+,B,C,2.47,B,B,B-,B-,B,B,2.89,B-,B,B-,B-,B+,2.87,C+,B,B+,B-,B+,2.93,2.79,Red,Not Completed,KB,Paid,T20,Male,Married,Good,Graduate
+SD24219,A,A-,A,A,A-,3.87,A-,B+,A,B+,B+,A-,3.56,B+,B+,A,A,A-,3.67,B,A,A-,A,A-,3.67,3.68,Green,Not Completed,KC,Overdue,T20,Male,Married,Good,Graduate
+SD24220,C+,C+,C+,C+,B-,2.4,B,B,B-,B,B-,B-,2.84,C+,C+,B,B,B+,2.8,B-,B-,C+,B-,C+,2.53,2.65,Yellow,Not Completed,KB,Paid,T20,Female,Divorced,Good,Graduate
+SD24221,C-,C-,D+,D+,D+,1.47,C,C,C+,C-,C-,C+,2,C,C+,C+,C,C+,2.2,B-,C+,B,C+,B,2.67,2.08,Yellow,Completed,KB,Paid,B40,Male,Married,Poor,Graduate
+SD24222,A,A-,A,A,A,3.93,A,A,A,B,A,A-,3.78,A-,A-,A,A-,A,3.8,A-,A-,A,A,A,3.87,3.84,Red,Not Completed,KC,Paid,M40,Female,Married,Good,Graduate
+SD24223,A,A,A,A,A-,3.93,A,A-,A,A,A-,A,3.89,A,A-,A-,A-,A-,3.74,B,A,B+,A,A-,3.6,3.79,Green,Completed,KC,Paid,T20,Male,Married,Good,Graduate
+SD24224,A-,A,A,A,A-,3.87,A,A,A-,A,A-,A,3.89,A-,A,A-,A-,A-,3.74,B,A,A-,A,A-,3.67,3.8,Green,Completed,KC,Paid,B40,Female,Married,Good,Graduate
+SD24225,B,C+,B+,B-,C+,2.73,C+,C+,B,B,B-,C+,2.61,B-,C+,B,B-,B-,2.67,C+,B-,B+,B-,B,2.8,2.7,Yellow,Not Completed,KB,Paid,M40,Male,Married,Good,Graduate
+SD24226,C,B-,C+,B-,C+,2.4,C+,C+,C,C-,C,C+,2.11,C+,B-,C+,C+,C+,2.4,C,B-,C+,B,B,2.6,2.36,Green,Not Completed,KB,Paid,T20,Male,Married,Good,Graduate
+SD24227,B,A-,B,B,B,3.13,B,B+,B,B,B+,B+,3.17,B,B,B+,B+,B,3.13,B,B,B+,B,B+,3.13,3.14,Green,Not Completed,KB,Paid,M40,Male,Separated,Good,Graduate
+SD24228,B+,B,B,B,B,3.07,B+,B+,B+,B+,B,B+,3.28,B-,B+,B+,B+,B-,3.07,B-,B+,B,B-,B-,2.87,3.08,Green,Completed,KB,Paid,M40,Male,Married,Good,Graduate
+SD24229,A-,B+,A-,A-,B+,3.53,A,A,A-,B+,B+,A-,3.67,A-,A-,A-,A,A,3.8,A-,A,A-,B+,B+,3.6,3.65,Green,Completed,KC,Paid,M40,Female,Married,Good,Graduate
+SD24230,C+,C,B-,B,B-,2.53,C+,C,C,C+,C,C+,2.17,C,C+,C,C+,C+,2.2,C+,C+,C+,C+,C+,2.33,2.3,Red,Not Completed,KB,Paid,T20,Male,Separated,Poor,Dropout
+SD24231,C+,C+,B-,B-,C+,2.47,B-,C+,B-,C,B-,C+,2.45,B,B,B-,B+,B,3,C+,B,B-,B-,B-,2.67,2.64,Yellow,Completed,KB,Paid,T20,Female,Married,Moderate,Graduate
+SD24232,B+,B,B+,B-,A-,3.2,B+,B,B,B-,B-,B+,3,B+,B+,B+,B+,B+,3.33,B-,B,B,B+,A-,3.13,3.16,Green,Completed,KB,Paid,B40,Male,Married,Poor,Graduate
+SD24233,B-,B-,B,B-,B,2.8,B-,B,B,B,B,B-,2.89,B+,C+,B+,B-,B-,2.87,B-,B-,B-,B-,B-,2.67,2.81,Yellow,Completed,KB,Paid,M40,Male,Married,Moderate,Graduate
+SD24234,D+,D+,C-,D+,D,1.33,F,F,F,F,F,D,0.17,F,D,F,D,F,0.4,F,D,D,D,D+,0.87,0.67,Yellow,Not Completed,KG,Paid,T20,Male,Married,Poor,Dropout
+SD24235,C-,D+,C-,C-,C-,1.6,D,C,D+,D+,D,D+,1.33,C-,D+,C-,D,C-,1.47,C-,D+,C,C-,C-,1.67,1.51,Yellow,Not Completed,KG,Overdue,B40,Female,Married,Poor,Dropout
+SD24236,C+,C+,B,B,B,2.73,B-,B-,B,C+,B-,B,2.72,B-,C,B,C+,C+,2.47,C,B-,B-,C+,C+,2.4,2.59,Green,Not Completed,KB,Overdue,B40,Female,Widowed,Poor,Dropout
+SD24237,B+,A-,A,A-,A-,3.67,B+,B+,B+,A-,A-,A,3.56,A-,A,A-,A-,A-,3.74,A-,A-,A,A,A,3.87,3.7,Green,Completed,KC,Paid,T20,Male,Married,Moderate,Graduate
+SD24238,C+,B-,B-,B,C,2.53,C,B-,B-,C,C,C-,2.17,D+,D+,C-,D+,D+,1.4,D+,D,D,D,D+,1.13,1.83,Red,Completed,KG,Paid,T20,Male,Divorced,Poor,Dropout
+SD24239,C-,C,C,C+,C+,2.07,C+,C,C+,B-,C,B-,2.33,B,B-,C,B,B-,2.67,C,B-,B-,B-,B-,2.54,2.4,Yellow,Completed,KB,Paid,B40,Female,Married,Moderate,Graduate
+SD24240,B-,B-,B,B,B,2.87,B-,B-,B-,B,B,B-,2.78,C,B-,B-,C,C,2.27,D,C,C,C,C+,1.87,2.46,Red,Not Completed,KB,Paid,B40,Female,Widowed,Moderate,Dropout
+SD24241,B-,B,C+,A-,B-,2.87,C-,B-,C+,B-,C,B-,2.34,C,C,C,C+,C-,2,D+,C+,D+,C-,B-,1.87,2.27,Red,Completed,KB,Paid,M40,Male,Married,Good,Graduate
+SD24242,B-,C,C,B-,C+,2.33,B,C,C+,C,C,C,2.22,C-,C-,C,C-,C-,1.74,C+,C+,C,B,B,2.53,2.21,Red,Not Completed,KB,Paid,M40,Female,Married,Moderate,Graduate
+SD24243,C-,C-,C,C,C,1.87,C-,D+,C,D+,C-,C-,1.61,D+,D+,C-,C-,D+,1.47,D,D+,C-,D,C,1.4,1.59,Red,Not Completed,KG,Overdue,B40,Female,Married,Poor,Dropout
+SD24244,B,B-,B,B-,B+,2.93,B+,A-,A-,B+,B,A-,3.45,B+,B+,B,B,A-,3.27,B,B+,B+,B,B,3.13,3.21,Yellow,Completed,KB,Overdue,B40,Male,Married,Moderate,Graduate
+SD24245,B+,B+,B+,B+,B,3.26,B-,B+,B,B-,B-,B,2.89,C,C+,C,B-,B-,2.33,C-,C+,C,C,C,2,2.63,Red,Not Completed,KB,Paid,M40,Male,Married,Poor,Dropout
+SD24246,B-,B-,B,B,B,2.87,B,B-,B-,B-,B-,B-,2.73,B-,B,B-,B,B-,2.8,B-,B,B+,B,B-,2.93,2.83,Green,Completed,KB,Paid,M40,Female,Divorced,Good,Graduate
+SD24247,C,C-,C,C,C,1.93,C+,C,C,C-,C,C,2,C-,C,D+,C-,C-,1.67,C-,C,C,C,C,1.93,1.89,Red,Not Completed,KG,Overdue,M40,Male,Separated,Moderate,Dropout
+SD24248,B-,B,B,B-,B-,2.8,B+,B-,B-,C+,C,C,2.5,C+,C,B-,C+,C-,2.2,D+,C+,C-,C,C-,1.8,2.33,Red,Not Completed,KB,Overdue,M40,Female,Separated,Moderate,Dropout
+SD24249,C-,C,C-,C,C-,1.8,D+,D,D,C-,D,D,1.17,D+,D+,C-,D,C,1.47,C-,C,C,C,C-,1.87,1.56,Yellow,Not Completed,KG,Overdue,M40,Female,Divorced,Poor,Dropout
+SD24250,A-,B+,B,A-,B,3.33,B+,B+,B+,B,B,B+,3.22,B-,B,B,A-,B-,3,B+,B,B,B+,B,3.13,3.17,Green,Completed,KB,Paid,M40,Male,Married,Poor,Graduate
+SD24251,A-,B,B,B,A-,3.27,A,B+,A-,B,B-,B,3.28,B,B+,B+,A-,A-,3.4,A-,B+,A,B+,A-,3.6,3.38,Red,Not Completed,KB,Paid,M40,Male,Separated,Good,Graduate
+SD24252,B,B,B,B+,B,3.07,B+,A,A-,B+,B+,B+,3.5,A-,A-,B+,B,C+,3.2,B-,B,B,B+,A-,3.13,3.24,Green,Completed,KB,Paid,B40,Female,Married,Good,Graduate
+SD24253,C+,B,B+,C+,C+,2.66,C+,C+,C+,C,C,C+,2.22,D+,D+,C-,C,D+,1.53,D+,C-,D,D+,C-,1.4,1.97,Red,Not Completed,KG,Overdue,M40,Female,Married,Poor,Dropout
+SD24254,C+,B-,C+,B,B-,2.6,B-,C-,B-,B-,C,C+,2.34,B-,C+,C,B-,C+,2.4,C+,B,C,C,C+,2.33,2.41,Yellow,Completed,KB,Paid,M40,Male,Married,Moderate,Graduate
+SD24255,B,C+,B,B-,B,2.8,B-,B-,B,B-,B-,B+,2.84,B-,C,C+,B-,B-,2.47,B,C+,B,B,B,2.87,2.75,Green,Not Completed,KB,Paid,B40,Male,Married,Moderate,Graduate
+SD24256,C+,C,C+,C+,C,2.2,B-,C+,B,B,C+,B-,2.67,C,C+,B,C-,C+,2.27,C+,C,C+,C+,C+,2.26,2.36,Yellow,Completed,KB,Paid,T20,Female,Married,Moderate,Graduate
+SD24257,B,B,B+,B,B+,3.13,B+,B+,A-,B+,B+,A-,3.44,B-,B-,B,B,B-,2.8,B,A-,B,B,B,3.13,3.14,Green,Not Completed,KB,Paid,T20,Female,Married,Good,Graduate
+SD24258,A-,B+,A,A-,B+,3.6,A,A,A,A,A,A,4,A-,A,A-,A,A,3.87,B+,A,A-,A,A-,3.73,3.81,Green,Completed,KC,Overdue,B40,Female,Separated,Moderate,Graduate
+SD24259,B-,B,B+,B-,B+,3,B+,B,A-,B,B-,B+,3.17,C+,B-,B,B,B,2.8,C+,B,B,B-,B,2.8,2.95,Green,Not Completed,KB,Paid,B40,Male,Married,Poor,Graduate
+SD24260,C+,B,B+,B,B-,2.87,B+,B+,B+,B,B,B+,3.22,B-,B,C+,B,C+,2.67,B,B+,B,B,B-,3,2.95,Green,Completed,KB,Paid,B40,Female,Married,Poor,Graduate
+SD24261,B-,B-,B+,A-,B,3.07,B-,B,B,B,C+,B-,2.78,B-,C+,B-,C+,C+,2.47,C,C+,C+,B-,C-,2.2,2.64,Green,Not Completed,KB,Paid,B40,Female,Widowed,Poor,Dropout
+SD24262,A,A,A,A,A,4,A-,A,A-,A-,B,A,3.67,A-,A,A,A,B+,3.8,A,A-,A,A-,A,3.87,3.83,Green,Completed,KC,Paid,T20,Male,Married,Good,Graduate
+SD24263,C,C,C,C+,C-,2,C+,C,C,C+,B-,C,2.22,C,C,C-,C+,C-,1.93,C-,B-,C+,C-,C+,2.13,2.08,Yellow,Not Completed,KB,Overdue,M40,Male,Married,Moderate,Dropout
+SD24264,C+,B,B+,B,B,2.93,B,B,B-,B-,B+,B,2.95,B+,B-,B+,A-,B,3.2,B-,B,C+,C+,B,2.67,2.94,Yellow,Completed,KB,Paid,M40,Male,Married,Moderate,Graduate
+SD24265,C,C+,B-,C+,C,2.27,C-,C,C,C,C-,B-,2,C+,C-,C,C+,C,2.07,C,C,C+,C,C+,2.13,2.11,Yellow,Not Completed,KB,Paid,B40,Male,Married,Moderate,Graduate
+SD24266,A,B+,A,A,A-,3.8,A,A-,B+,A,A,A,3.83,A,A,A-,A-,A-,3.8,A,A-,A-,A-,B+,3.67,3.78,Green,Completed,KC,Paid,T20,Female,Married,Good,Graduate
+SD24267,C,C+,C+,C,C,2.13,C+,C+,C,C-,C,C+,2.11,C,C+,C,C+,B-,2.27,C,C,C,C,C+,2.07,2.14,Yellow,Completed,KB,Overdue,B40,Male,Married,Moderate,Dropout
+SD24268,B,B,B+,B,B-,3,B-,B-,B,B-,B,B+,2.89,B,B,B+,B,B,3.07,B,B-,B,B-,A,3.07,3,Green,Completed,KB,Paid,M40,Female,Separated,Good,Graduate
+SD24269,D,D,C-,D+,D,1.2,C-,C+,C-,D+,D,C,1.67,C-,D+,C-,C,C-,1.67,D,D,D,D,D+,1.07,1.41,Yellow,Not Completed,KG,Overdue,B40,Male,Married,Poor,Dropout
+SD24270,C+,C,B-,B-,C+,2.4,C+,C+,C+,B-,C+,C+,2.39,B,B,B,B-,B,2.93,C+,B,B+,B-,B-,2.8,2.62,Yellow,Completed,KB,Paid,T20,Male,Married,Moderate,Graduate
+SD24271,C,D+,C-,C-,C-,1.67,C,C,C-,C-,C+,C+,2,C+,C,C,C+,C,2.13,C,B-,C,B-,B-,2.4,2.05,Yellow,Not Completed,KB,Overdue,B40,Male,Widowed,Poor,Dropout
+SD24272,A-,A-,A-,A-,A-,3.67,A-,A-,A,B+,A,A-,3.72,A-,A,A-,B+,B+,3.6,A-,B+,A-,A-,A-,3.6,3.65,Green,Not Completed,KC,Paid,T20,Male,Married,Moderate,Graduate
+SD24273,C-,D+,C-,D+,C-,1.53,C-,C,C,C-,C-,C,1.84,C-,C,C-,B+,C,2.13,C,C+,B-,C,C+,2.27,1.94,Yellow,Not Completed,KG,Paid,B40,Female,Divorced,Poor,Dropout
+SD24274,B-,B,B,B,A-,3.07,B-,B,B+,B-,B+,A-,3.11,B+,C+,B-,B+,B+,3,B-,A-,B+,B+,B,3.2,3.1,Yellow,Completed,KB,Paid,M40,Male,Married,Moderate,Graduate
+SD24275,A-,A-,A-,A-,B,3.54,A-,B+,B+,B+,B,B+,3.33,B,B+,B+,A-,B+,3.33,B,B-,A-,A-,B+,3.27,3.37,Green,Completed,KB,Paid,B40,Male,Married,Moderate,Graduate
+SD24276,C+,B-,C,B+,C+,2.53,B-,B,B-,C+,C+,B-,2.61,B-,B-,C+,B,C,2.53,C+,B-,B+,B-,B,2.8,2.62,Green,Completed,KB,Paid,T20,Male,Married,Moderate,Graduate
+SD24277,B-,C+,B,B-,C,2.53,C+,C+,B-,C+,B,B-,2.56,C+,B-,B-,B-,C+,2.53,C,C+,C+,C,C,2.13,2.44,Yellow,Not Completed,KB,Paid,B40,Male,Married,Poor,Dropout
+SD24278,F,F,D,D,D,0.6,D,F,D,F,D,D,0.67,D,D,F,F,D,0.6,F,D,D+,D,D,0.87,0.68,Red,Not Completed,KG,Overdue,B40,Female,Married,Poor,Dropout
+SD24279,D,D+,D+,D,D,1.13,D,D,D+,D+,D,C-,1.22,D,D,D,D,D,1,D+,C-,D+,C-,D+,1.47,1.21,Red,Not Completed,KG,Overdue,B40,Female,Widowed,Poor,Dropout
+SD24280,C,C,C-,C,C,1.93,C,D+,D+,C-,D+,D,1.44,D,C-,C,C-,D+,1.53,C-,C-,C-,C-,C-,1.67,1.64,Yellow,Completed,KG,Overdue,B40,Female,Married,Moderate,Dropout
+SD24281,A-,A-,B+,A-,B,3.47,A,A-,B+,B+,B+,A-,3.56,B+,B+,B+,A,B+,3.46,A,B+,A-,B+,B+,3.53,3.51,Green,Completed,KC,Overdue,B40,Female,Widowed,Moderate,Graduate
+SD24282,D,D,D+,D,D,1.07,D+,D,D,D,D+,D,1.11,D,D,C-,D,D,1.13,D,D,D,D,D,1,1.08,Red,Not Completed,KG,Paid,M40,Male,Widowed,Poor,Dropout
+SD24283,C,D+,C-,C-,C-,1.67,C+,C-,C,C-,C-,C,1.89,C,C,C,C+,C+,2.13,C-,C+,C+,C+,B-,2.27,1.98,Red,Not Completed,KG,Overdue,M40,Female,Married,Moderate,Dropout
+SD24284,C+,C,C,C+,B-,2.27,C,C,C+,B-,B-,C+,2.33,C+,B-,B-,B-,C,2.47,C+,C,C,C,C+,2.13,2.3,Red,Not Completed,KB,Overdue,M40,Male,Married,Moderate,Dropout
+SD24285,B+,B+,B+,B+,B+,3.33,B-,B+,A,B+,B,B+,3.28,B-,B-,B,B-,B,2.8,B,B,B+,B+,B,3.13,3.14,Yellow,Completed,KB,Paid,M40,Female,Married,Moderate,Graduate
+SD24286,C,C-,C+,C,C+,2.07,C+,C+,C+,C,C-,C+,2.17,C,B-,C+,B,C-,2.33,C,C+,C+,C,C+,2.2,2.19,Yellow,Completed,KB,Paid,M40,Female,Married,Poor,Graduate
+SD24287,A,A-,A,A,A,3.93,A-,A,B+,B+,A-,A,3.67,A,A,A,A-,A,3.93,A,A,A,A-,A,3.93,3.86,Yellow,Completed,KC,Paid,T20,Female,Married,Good,Graduate
+SD24288,B-,B+,B-,B,B-,2.87,B+,B,B-,C+,C+,B-,2.72,B-,C,B-,C+,C,2.33,C-,C+,C,C,C-,1.93,2.48,Green,Not Completed,KB,Paid,T20,Male,Married,Poor,Dropout
+SD24289,B-,C+,B-,C+,C,2.4,B-,C+,C+,C,B-,B-,2.45,C,C+,C,B-,B-,2.33,B-,B-,B-,B,B-,2.74,2.48,Red,Not Completed,KB,Paid,T20,Female,Married,Good,Graduate
+SD24290,C+,C+,C+,C+,B-,2.4,C+,C-,B-,C+,C,C+,2.22,C-,C-,C+,C,C,1.93,C-,C+,C+,C-,C+,2.07,2.16,Green,Not Completed,KB,Paid,B40,Female,Married,Good,Graduate
+SD24291,B-,B-,C+,C+,B-,2.53,B,B,B-,B-,B-,B,2.84,B-,C+,C+,B,C,2.47,C+,B,B,B-,B-,2.73,2.65,Yellow,Completed,KB,Paid,T20,Female,Married,Moderate,Graduate
+SD24292,B,B-,A-,B+,B-,3.07,B,B,B,B-,B+,B+,3.06,B,B-,B-,B,B+,2.93,B-,B-,B-,B,B-,2.74,2.95,Green,Completed,KB,Paid,B40,Female,Married,Poor,Graduate
+SD24293,C,C-,C,C,C,1.93,C+,C+,C+,C-,C+,C,2.17,B-,C-,C,C,C,2.07,D+,C+,C+,B-,C+,2.2,2.09,Red,Not Completed,KB,Paid,M40,Female,Married,Moderate,Graduate
+SD24294,C+,C,C+,C-,C+,2.13,C-,C-,C+,B-,B-,C,2.17,C,C+,B,B-,C+,2.47,B-,B-,C+,B-,B-,2.6,2.33,Yellow,Not Completed,KB,Paid,M40,Male,Married,Poor,Graduate
+SD24295,B+,B+,A,A,B+,3.6,B+,B+,A-,B+,A-,B+,3.44,B+,B+,B+,A-,B+,3.4,B+,B+,B,B+,B-,3.13,3.4,Yellow,Not Completed,KB,Paid,M40,Male,Married,Good,Graduate
+SD24296,C+,B,B+,B,B,2.93,A-,A-,A-,B+,B+,A-,3.56,B+,A-,A-,A,B+,3.6,B,B,B,B,B+,3.07,3.3,Green,Completed,KB,Paid,B40,Male,Married,Good,Graduate
+SD24297,B+,A-,A-,A-,A-,3.6,B,B+,B+,A-,B+,B,3.28,B+,B+,B+,B-,A,3.33,B+,B+,A-,A-,B+,3.47,3.41,Green,Completed,KB,Paid,T20,Female,Married,Good,Graduate
+SD24298,A,B+,A,B+,A-,3.67,A-,A-,B,B,B,B+,3.28,C+,B,B+,A-,B-,3,C+,B-,B+,B-,B-,2.73,3.17,Red,Completed,KB,Overdue,B40,Female,Married,Poor,Dropout
+SD24299,C+,B-,B-,B,B-,2.67,B,B-,B,C+,B-,B-,2.72,C+,C+,B,B-,B,2.67,B+,B-,B,C,B,2.8,2.71,Green,Completed,KB,Paid,B40,Female,Married,Good,Graduate
+SD24300,C-,C,C,C-,C+,1.93,C-,D+,C,C-,C,D+,1.67,D+,D,C-,C-,C-,1.47,D+,D+,D+,C-,C-,1.47,1.64,Red,Not Completed,KG,Paid,M40,Male,Separated,Poor,Dropout
+SD24301,D+,D+,D,D+,D,1.2,C-,D+,D+,C-,D+,C-,1.5,D+,D,C-,C-,C-,1.47,D+,C,D+,C,C-,1.67,1.46,Yellow,Not Completed,KG,Paid,B40,Male,Widowed,Poor,Dropout
+SD24302,A-,A-,B+,A,A-,3.67,A-,A-,A-,A-,A,A,3.78,B+,A-,B+,B+,A-,3.47,B+,A,A-,B+,A-,3.6,3.64,Green,Completed,KC,Paid,M40,Female,Married,Good,Graduate
+SD24303,C-,D+,C,C-,D+,1.6,C,C+,C-,C-,C-,C,1.89,C,C,C+,C+,C-,2.07,C,C+,C+,B-,C,2.27,1.95,Green,Not Completed,KG,Overdue,B40,Female,Married,Poor,Dropout
+SD24304,C-,D,C-,D+,D+,1.4,C-,C,C,D+,C-,C,1.78,C-,C-,B-,C,C,2,C+,B-,B-,C+,B,2.6,1.94,Yellow,Not Completed,KG,Overdue,B40,Male,Married,Poor,Dropout
+SD24305,B-,B-,B,B,B,2.87,B-,B,B-,B-,B-,B,2.78,B-,B-,B,B,C+,2.73,B,B-,B+,B,B,3,2.84,Green,Completed,KB,Paid,M40,Male,Married,Poor,Graduate
+SD24306,B-,C+,C+,B-,C+,2.47,B-,C,B,B-,C,C+,2.45,B-,B-,B,C+,C+,2.6,B+,B-,B+,B,B+,3.13,2.65,Yellow,Completed,KB,Paid,T20,Male,Widowed,Moderate,Graduate
+SD24307,C,B,B-,C+,B,2.6,B-,B-,B,C+,B+,B-,2.78,B-,B-,B,B+,B-,2.87,C+,B,B-,B+,B-,2.8,2.76,Yellow,Completed,KB,Overdue,M40,Female,Married,Good,Graduate
+SD24308,B,B-,B+,B,B,3,A-,B+,B,B,B+,B,3.22,B,B+,B+,B+,B+,3.26,B,B,B+,B+,B+,3.2,3.17,Yellow,Completed,KB,Paid,T20,Female,Married,Moderate,Graduate
+SD24309,C-,D+,C,D,D+,1.47,C-,C,C,C-,D,C-,1.67,C-,C,D,C-,D+,1.53,D+,D+,D+,C-,D+,1.4,1.52,Yellow,Not Completed,KG,Paid,M40,Female,Widowed,Poor,Dropout
+SD24310,D,D,C-,D+,D,1.2,C-,C-,C,D+,D,C-,1.56,D,D+,D+,D,D,1.13,D,D,C-,D+,D+,1.27,1.3,Red,Completed,KG,Paid,T20,Female,Separated,Poor,Dropout
+SD24311,B+,B,B+,B+,B,3.2,B-,B,B,B,B-,A-,3,B-,B,B,B+,B,3,B-,B-,B+,B,B-,2.87,3.02,Green,Completed,KB,Paid,B40,Female,Married,Moderate,Graduate
+SD24312,C+,C+,B-,B-,C+,2.47,B-,B-,B-,C+,C,C+,2.45,C+,C,B-,C+,C,2.27,C+,C+,C+,C+,B-,2.4,2.4,Yellow,Not Completed,KB,Paid,B40,Female,Married,Poor,Dropout
+SD24313,A-,B,A,B+,A-,3.53,B+,B,B+,B+,B+,B-,3.17,B,B+,B+,B+,B+,3.26,B+,B-,C+,B,B-,2.8,3.19,Yellow,Completed,KB,Paid,T20,Male,Divorced,Good,Graduate
+SD24314,C+,A-,C+,B,B-,2.8,C+,B-,B,B,C+,B-,2.67,B,B-,B+,B+,B,3.07,B-,B+,B,B,C+,2.87,2.84,Green,Not Completed,KB,Overdue,B40,Female,Married,Good,Graduate
+SD24315,C,B-,C+,C+,C,2.27,B-,C+,C+,B+,C+,C+,2.55,C-,C-,C,C+,C+,2,B-,B-,B-,B-,B,2.74,2.4,Green,Completed,KB,Paid,M40,Female,Married,Moderate,Graduate
+SD24316,B-,B-,B-,B-,B-,2.67,B,B-,C+,B-,C+,C+,2.56,C,C,C,C+,C,2.07,C-,C+,C-,C-,C,1.87,2.3,Yellow,Not Completed,KB,Paid,M40,Female,Married,Poor,Dropout
+SD24317,B+,B+,B,B+,A-,3.33,B,B+,C+,B+,B,B,3,B,C,B,B+,B-,2.8,C+,C+,C+,C-,B-,2.27,2.86,Green,Not Completed,KB,Paid,B40,Female,Married,Poor,Dropout
+SD24318,D,F,D,D,F,0.6,D,D,D,D,D,D,1,D,D,C-,D,D,1.13,F,D+,D,D+,D,0.93,0.92,Red,Not Completed,KG,Overdue,B40,Male,Married,Poor,Dropout
+SD24319,B,A-,B,B+,B,3.2,A-,B,A,B,B,A-,3.39,B+,B+,B-,B+,B+,3.2,B+,B,A-,B+,B+,3.33,3.29,Green,Not Completed,KB,Overdue,B40,Female,Separated,Good,Graduate
+SD24320,A,A-,B,A-,B-,3.4,B,B,B-,B,B-,C+,2.78,C+,C+,B-,B-,C+,2.47,C,B-,C+,C,C+,2.27,2.73,Yellow,Not Completed,KB,Paid,B40,Male,Married,Poor,Dropout
+SD24321,C+,C+,B-,C+,C,2.33,B-,B,B-,C+,C+,B,2.67,C-,C+,C+,C+,C+,2.2,C,C+,B-,C+,C+,2.33,2.4,Yellow,Not Completed,KB,Paid,M40,Male,Married,Good,Graduate
+SD24322,C,B-,B-,B-,B-,2.54,B,C+,A-,B-,C+,B-,2.78,C+,C+,B-,B-,B+,2.67,C,B-,B-,C+,B-,2.47,2.62,Yellow,Not Completed,KB,Paid,M40,Male,Married,Good,Graduate
+SD24323,B+,A-,A,A,A-,3.73,A,A,A-,B+,A-,A-,3.72,B,A-,A,A-,A,3.67,A,A-,A,A,A-,3.87,3.75,Green,Completed,KC,Paid,B40,Female,Married,Poor,Graduate
+SD24324,A-,A,A,A,A,3.93,A,A,A,B+,A,A,3.89,A-,A,B+,B+,A,3.67,A,A-,A-,A,A,3.87,3.84,Green,Completed,KC,Paid,T20,Female,Married,Moderate,Graduate
+SD24325,B-,B,B+,B,B+,3.07,A-,A-,A-,B+,A-,B+,3.56,B,B,A-,A-,B+,3.33,B+,B+,B+,B,A-,3.33,3.33,Green,Completed,KB,Overdue,B40,Male,Married,Good,Graduate
+SD24326,C+,C+,B-,C+,C+,2.4,C,C,C+,C+,C,B-,2.22,B-,C+,B-,C+,C+,2.47,C,B-,B-,C+,C+,2.4,2.36,Red,Not Completed,KB,Paid,B40,Male,Married,Poor,Dropout
+SD24327,C,C,C,C+,C,2.07,C,C+,C+,C,C,C,2.11,C+,B-,B-,B-,B-,2.6,C,C+,C,C+,C,2.13,2.22,Red,Not Completed,KB,Paid,M40,Male,Married,Moderate,Graduate
+SD24328,B,B+,B+,B+,A-,3.33,B+,B+,A,B-,B,A-,3.33,B-,B,B-,B,B-,2.8,B,A-,B,B,B,3.13,3.16,Yellow,Not Completed,KB,Paid,M40,Male,Married,Poor,Graduate
+SD24329,C+,C-,C-,C-,D+,1.73,C,B-,C+,C+,C,C+,2.28,B-,B,C+,C+,C,2.47,B,C,B-,B-,B-,2.6,2.27,Yellow,Not Completed,KB,Paid,T20,Male,Widowed,Moderate,Graduate
+SD24330,B+,A-,A-,A-,A-,3.6,A-,A-,A,A,A-,A,3.84,B+,A-,A,A-,A,3.73,A,A,A,A-,A-,3.87,3.76,Green,Completed,KC,Paid,T20,Male,Married,Good,Graduate
+SD24331,C+,A-,B,B,B,3,B+,B,B+,B,B+,B+,3.22,B-,B,B+,B-,B,2.93,B+,B+,A-,B+,B+,3.4,3.14,Yellow,Not Completed,KB,Paid,T20,Female,Widowed,Good,Graduate
+SD24332,B,B,A-,B-,B+,3.13,B+,A-,B+,A-,A-,B+,3.5,B,B+,B-,B+,B,3.07,B,B,B+,B,B,3.07,3.21,Yellow,Completed,KB,Paid,B40,Female,Married,Good,Graduate
+SD24333,B,C+,B,B,B-,2.8,B+,C+,B,C+,B,B-,2.78,B-,C-,C+,C,C-,2.07,B-,C,C,C+,C+,2.27,2.49,Red,Not Completed,KB,Paid,B40,Female,Divorced,Poor,Dropout
+SD24334,C,C,C+,C+,C+,2.2,C+,C,C,C,C,C+,2.11,C-,C+,C,C-,C-,1.87,C-,C-,C,C,C,1.87,2.02,Yellow,Not Completed,KB,Paid,B40,Male,Married,Moderate,Dropout
+SD24335,B,B+,B,B,B+,3.13,A-,B+,A-,B+,B,B,3.33,B-,B+,B+,B-,B+,3.07,B,B,B,B,A-,3.13,3.17,Green,Completed,KB,Paid,M40,Male,Married,Poor,Graduate
+SD24336,A-,A-,A-,B,B+,3.47,B+,B,B+,B-,B-,B+,3.06,B-,C+,B-,B,C,2.53,C-,C+,C,C-,C,1.93,2.76,Red,Not Completed,KB,Paid,M40,Male,Married,Moderate,Dropout
+SD24337,B,B+,A-,B,B,3.2,A-,B,B,B+,C+,C+,2.94,B-,B-,B+,B,B+,3,B,B,B,B,B-,2.93,3.02,Green,Completed,KB,Paid,T20,Male,Divorced,Good,Graduate
+SD24338,C+,C,B-,C+,C+,2.33,C+,C+,B-,C+,C,C,2.28,C+,C+,C,C,D+,2,C+,B-,C,C,C+,2.27,2.22,Yellow,Completed,KB,Paid,M40,Male,Married,Poor,Graduate
+SD24339,B-,B,B,B+,B,3,B,B-,B-,B-,C+,B,2.72,C+,B,C,B,B,2.67,C,B-,C+,C+,C+,2.33,2.68,Yellow,Not Completed,KB,Paid,T20,Male,Married,Good,Graduate
+SD24340,A-,A,A,A-,A,3.87,A-,B+,B+,A-,A-,B+,3.5,A,B+,A-,A,A,3.8,A-,A,A-,A-,B,3.6,3.68,Yellow,Completed,KC,Overdue,M40,Female,Married,Good,Graduate
+SD24341,D+,C,C+,C,C+,2,C-,C+,C,C-,C-,C,1.89,C,C+,B-,C,C,2.2,B-,C+,C,B-,C+,2.4,2.11,Green,Not Completed,KB,Paid,B40,Male,Widowed,Moderate,Graduate
+SD24342,B,C+,C+,C+,B,2.6,C+,C,C+,C+,C+,B-,2.33,C,C-,B-,C-,B-,2.14,C-,C+,C+,C-,C+,2.07,2.29,Red,Not Completed,KB,Paid,B40,Male,Married,Moderate,Dropout
+SD24343,C,C,C,C+,C,2.07,C+,C,C-,C+,C-,C-,1.95,C+,C+,B,C+,B-,2.53,C,C,D+,C,C,1.87,2.09,Green,Not Completed,KB,Overdue,M40,Female,Married,Poor,Dropout
+SD24344,B+,A-,B+,A-,A-,3.53,A-,B+,A-,A,A-,A,3.72,A,B+,A,A,A-,3.8,B+,A-,A-,B+,A-,3.53,3.65,Green,Not Completed,KC,Paid,B40,Male,Separated,Good,Graduate
+SD24345,B,B,B+,B-,B+,3.07,B,B-,B,C,C+,B-,2.61,C,B,B,B-,B,2.73,C+,B,C+,B-,B-,2.6,2.75,Yellow,Completed,KB,Paid,M40,Male,Married,Poor,Graduate
+SD24346,C,B-,C,C+,C+,2.27,B,B-,B-,C,C+,C+,2.5,B-,C-,C,B-,B,2.4,B-,B+,B,B+,B+,3.13,2.57,Yellow,Completed,KB,Paid,M40,Male,Married,Moderate,Graduate
+SD24347,C,C,C,B,C+,2.27,B-,C+,B-,B-,C+,C,2.45,C+,C,C+,C,B,2.33,B-,C+,B-,B,B-,2.67,2.43,Green,Not Completed,KB,Paid,B40,Female,Divorced,Poor,Dropout
+SD24348,A-,A,A-,A,B+,3.73,A-,A-,A-,A-,B+,A,3.67,A,A-,A-,A,B+,3.73,A-,A,A-,A,A,3.87,3.75,Green,Completed,KC,Paid,M40,Female,Married,Good,Graduate
+SD24349,B+,B,B+,B,B,3.13,B,B+,B+,B+,B,B+,3.22,B-,B+,B-,A-,B+,3.13,B+,B+,B+,C+,B,3.06,3.14,Green,Completed,KB,Paid,T20,Male,Married,Good,Graduate
+SD24350,D+,C-,C-,C-,D+,1.53,C-,D+,C-,C,D+,D,1.5,C,D+,D+,C-,C,1.67,C-,C-,C+,C-,D,1.67,1.59,Red,Not Completed,KG,Overdue,B40,Male,Married,Moderate,Dropout
+SD24351,D,C-,D+,D+,C-,1.4,D+,D,D,D+,D,C-,1.22,D+,D,D,D+,D,1.13,C-,C-,D+,C+,D,1.6,1.33,Red,Not Completed,KG,Overdue,M40,Female,Married,Moderate,Dropout
+SD24352,B+,A,A-,A-,A-,3.67,B+,A-,A-,B+,B,A,3.5,B,A-,B+,B+,B+,3.33,A,A-,A-,A-,A-,3.74,3.56,Green,Completed,KC,Paid,M40,Male,Married,Good,Graduate
+SD24353,B,B,B-,B,B-,2.87,B+,B+,B+,B-,B-,B-,3,B-,C+,C+,B-,B-,2.53,C-,B-,C,C+,C+,2.2,2.67,Red,Completed,KB,Paid,M40,Male,Separated,Poor,Dropout
+SD24354,C+,B-,B,B,C+,2.67,C,B,B-,B,B-,B-,2.67,C,C,C+,C,B-,2.2,B-,B,B,B-,B-,2.8,2.59,Yellow,Not Completed,KB,Overdue,B40,Female,Married,Good,Graduate
+SD24355,B-,B+,B,A-,B+,3.2,A-,A-,A-,A,A-,A,3.78,B+,A-,A-,A-,A-,3.6,A-,A,A,A-,A,3.87,3.62,Green,Completed,KC,Paid,B40,Female,Married,Good,Graduate
+SD24356,C+,C,C-,C,C-,1.93,C,C,C-,C+,C-,C,1.95,D+,C,C,D+,C-,1.67,D,C,C-,D+,C-,1.53,1.78,Yellow,Completed,KG,Overdue,M40,Male,Divorced,Moderate,Dropout
+SD24357,B-,B,B,B+,B-,2.93,B+,B-,B,B+,B,B+,3.11,B+,B+,B+,B,B,3.2,C+,B,B+,B,B,2.93,3.05,Red,Not Completed,KB,Paid,M40,Male,Married,Good,Graduate
+SD24358,A-,A,A,A-,A,3.87,A,A-,A,A,A-,A-,3.84,A-,A-,A,A,A,3.87,B,A-,A,A-,B+,3.53,3.78,Green,Completed,KC,Paid,B40,Female,Married,Moderate,Graduate
+SD24359,C+,C,C+,B-,B-,2.4,C,C-,C,C+,C,C+,2.06,C,C+,B-,C-,B-,2.27,C,C,C+,C+,C+,2.2,2.22,Yellow,Completed,KB,Paid,B40,Female,Divorced,Moderate,Graduate
+SD24360,C+,B-,C+,B,C+,2.53,B-,C,C-,C-,C,C+,2.06,C-,C,C,C-,C,1.87,D+,D+,D+,D,C-,1.33,1.95,Red,Not Completed,KG,Overdue,M40,Female,Married,Moderate,Dropout
+SD24361,B,B-,B-,B,B-,2.8,C,B-,B-,B,C+,B-,2.56,C+,C+,B,C+,C,2.4,B-,B,B,B,B-,2.87,2.65,Yellow,Not Completed,KB,Paid,T20,Female,Divorced,Good,Graduate
+SD24362,B,B+,B+,B-,B,3.07,B,B,B,B,B+,B-,3,C,B-,B-,B,B-,2.6,C,C+,C,B-,B-,2.33,2.76,Green,Completed,KB,Paid,M40,Male,Divorced,Poor,Graduate
+SD24363,B,B-,B,C+,B+,2.87,B,B-,B-,B-,C+,C,2.56,C+,B,B,B,B-,2.8,C+,B-,B-,B-,B-,2.6,2.7,Green,Not Completed,KB,Overdue,T20,Male,Married,Good,Graduate
+SD24364,B,B+,B,B+,B+,3.2,B+,B+,A-,B+,B,B-,3.22,B+,B-,B,B+,B,3.07,B-,B,A-,B,B+,3.13,3.16,Yellow,Completed,KB,Paid,B40,Male,Divorced,Moderate,Graduate
+SD24365,B,C+,B-,B-,C+,2.6,B-,B,B,B-,C+,C+,2.67,C+,C+,B-,B-,C+,2.47,B-,B-,B-,B,C+,2.67,2.6,Yellow,Not Completed,KB,Paid,M40,Female,Married,Poor,Graduate
+SD24366,B-,B-,B,B+,B+,3,A-,B+,A-,A-,B+,B+,3.5,B,B+,A-,B+,B+,3.33,B+,B+,B,B+,B+,3.26,3.28,Green,Completed,KB,Paid,T20,Male,Married,Moderate,Graduate
+SD24367,C+,C+,B-,B-,B-,2.53,B-,B-,B+,B-,B-,B,2.84,B-,B+,A-,B+,B-,3.13,B-,A-,B-,B+,B+,3.13,2.91,Green,Not Completed,KB,Paid,T20,Female,Married,Moderate,Graduate
+SD24368,D,C-,D,C-,C,1.47,C-,C,C,D+,C,C,1.83,C+,C,C,C+,C+,2.2,C+,C+,C+,C+,C+,2.33,1.95,Yellow,Not Completed,KG,Paid,B40,Male,Divorced,Poor,Dropout
+SD24369,B,B+,B,B+,A-,3.27,B-,B,B+,C+,B,B-,2.83,C+,B,B-,C+,B,2.67,C,C,C,C+,C+,2.13,2.73,Green,Not Completed,KB,Paid,T20,Male,Married,Moderate,Graduate
+SD24370,B-,B,B-,B-,C+,2.67,A-,B,B,B,B,B,3.11,B,C+,C+,B,B,2.73,B-,B-,B+,C+,B,2.8,2.84,Yellow,Completed,KB,Paid,M40,Male,Widowed,Good,Graduate
+SD24371,B,B+,B+,B-,B,3.07,B,B+,B,B,B-,B-,2.95,B,B,B-,B+,C+,2.87,B-,B-,B-,B-,B-,2.67,2.89,Green,Completed,KB,Overdue,M40,Male,Married,Poor,Graduate
+SD24372,B-,B+,B+,A-,B+,3.27,B,B,B+,B-,B-,B+,3,B,B+,B,B+,B+,3.2,B-,B,B,B-,B,2.87,3.08,Green,Not Completed,KB,Paid,B40,Male,Married,Poor,Graduate
+SD24373,A,B+,B+,A,A-,3.67,B,B+,B,B-,B-,B,2.95,B,B-,C+,B-,B,2.73,B-,B-,B-,C+,B-,2.6,2.98,Yellow,Completed,KB,Paid,T20,Female,Married,Poor,Graduate
+SD24374,B,A-,B+,A,B+,3.47,A-,B+,A,A-,B+,B+,3.56,B,B+,A-,A,A-,3.53,A-,A-,B+,A-,A,3.67,3.56,Green,Completed,KC,Paid,B40,Male,Married,Moderate,Graduate
+SD24375,A-,A-,A,A,A,3.87,B+,A,A-,A,A-,A-,3.72,B+,B+,A-,A-,B,3.4,A-,A,A,A,A-,3.87,3.72,Green,Completed,KC,Overdue,B40,Female,Married,Good,Graduate
+SD24376,C-,C,C+,B-,C+,2.2,C,C,C,C+,C-,C+,2.06,C+,C-,C,C+,C,2.07,C,C+,C-,C+,C+,2.13,2.11,Green,Completed,KB,Paid,M40,Male,Married,Poor,Graduate
+SD24377,C,C-,C,B-,C,2.07,B-,C,C+,C+,C+,C,2.28,C,B-,C,B-,C+,2.33,C+,C+,B-,B-,B-,2.53,2.3,Yellow,Not Completed,KB,Paid,B40,Male,Married,Moderate,Graduate
+SD24378,F,F,D,D,F,0.4,D,D,D,F,D,D,0.83,F,D,F,D,D,0.6,F,D,D,F,F,0.4,0.57,Yellow,Not Completed,KG,Paid,M40,Male,Widowed,Poor,Dropout
+SD24379,B-,B+,B,B-,B-,2.87,B,B,B,B,B+,B+,3.11,B-,B-,B,B,B-,2.8,B-,B,B+,C+,B,2.87,2.92,Yellow,Completed,KB,Paid,T20,Male,Married,Good,Graduate
+SD24380,C-,C-,C-,C-,C,1.74,D+,D+,C,D,D+,C-,1.44,D+,C-,C,C,D+,1.67,D,C-,D+,D,D+,1.27,1.52,Yellow,Not Completed,KG,Overdue,B40,Female,Married,Moderate,Dropout
+SD24381,C+,B+,A-,B+,B+,3.2,B,B,C+,B-,B,B,2.83,B,B,B+,B-,B,3,B-,A-,B+,B+,B+,3.27,3.06,Green,Completed,KB,Paid,T20,Female,Married,Good,Graduate
+SD24382,C+,B-,B,B-,B-,2.67,B+,B-,B+,B,B+,B-,3.06,B,B,B-,B-,B-,2.8,B,B+,B-,B,B+,3.07,2.91,Red,Completed,KB,Paid,T20,Male,Married,Poor,Graduate
+SD24383,A-,B+,B+,A-,A-,3.53,A,B,A-,A,B+,B+,3.56,A-,A,A,A-,A-,3.8,A-,B+,A,A,A,3.8,3.67,Yellow,Completed,KC,Paid,M40,Female,Married,Good,Graduate
+SD24384,A,A-,A,B+,A-,3.73,A-,A-,A,A-,A,A,3.84,A,A-,A,A,A-,3.87,A,A,A,A-,A,3.93,3.84,Green,Completed,KC,Overdue,B40,Male,Married,Good,Graduate
+SD24385,C-,C,B-,C-,C,2,C,C,B-,B-,C+,C,2.28,B,C+,B-,C+,B,2.67,B-,C+,B+,B-,B,2.8,2.43,Yellow,Completed,KB,Paid,B40,Male,Married,Good,Graduate
+SD24386,B-,B+,B+,B+,B,3.13,B-,B+,B+,C+,B-,B,2.89,B-,C,C+,B-,B-,2.47,B-,B,B+,B,B-,2.93,2.86,Yellow,Completed,KB,Overdue,M40,Male,Widowed,Good,Graduate
+SD24387,D+,D+,D+,D,D,1.2,C-,D+,C,D+,D+,C-,1.56,D,D,C-,D+,D,1.2,D,C-,D+,D,D+,1.27,1.32,Yellow,Completed,KG,Overdue,B40,Male,Married,Poor,Dropout
+SD24388,C,C,C+,C,C-,2,C+,C,C+,C-,C,C+,2.11,C+,C-,C+,B-,B-,2.33,C,C+,C,C+,C+,2.2,2.16,Yellow,Completed,KB,Paid,M40,Male,Married,Moderate,Graduate
+SD24389,C,B-,B-,C+,C+,2.4,B-,B-,C+,C,C,C,2.28,C-,C+,C,C+,C-,2,C,B,C+,C-,C+,2.27,2.24,Red,Completed,KB,Paid,B40,Female,Married,Moderate,Graduate
+SD24390,B,C+,B,B,B-,2.8,B,B-,B-,B-,B,B,2.84,C+,C+,C+,B-,B-,2.47,C+,B,B,B,C+,2.73,2.71,Yellow,Completed,KB,Paid,M40,Male,Married,Poor,Graduate
+SD24391,B-,C,C+,B-,C,2.33,C+,B-,B-,C+,C+,B-,2.5,B-,B+,B-,B,B+,3,B-,B+,B+,A,B+,3.33,2.78,Green,Not Completed,KB,Paid,B40,Female,Married,Good,Graduate
+SD24392,B+,B-,B,B,B,3,B,B,B+,B-,B+,B+,3.11,B,B+,B+,B,B,3.13,B,B+,B,B,B-,3,3.06,Yellow,Not Completed,KB,Paid,B40,Female,Widowed,Moderate,Graduate
+SD24393,C+,B,B-,B,B+,2.87,B-,B,B-,B-,C+,C+,2.61,C,C,C-,C+,C-,1.93,D+,C-,D+,C-,D+,1.47,2.24,Yellow,Completed,KB,Paid,M40,Female,Married,Poor,Dropout
+SD24394,B+,A,A-,A,A-,3.73,A,A-,A,A-,A-,A-,3.78,B+,B+,B+,A-,B,3.33,A,A,A,A,A,4,3.71,Green,Completed,KC,Paid,M40,Male,Married,Good,Graduate
+SD24395,B-,C+,B-,C+,C,2.4,C,B-,B-,C+,C,C+,2.33,C,C,B-,C+,B-,2.33,C-,B-,C+,C,B-,2.27,2.33,Red,Not Completed,KB,Paid,T20,Male,Married,Moderate,Graduate
+SD24396,B,A-,A-,A,A-,3.6,B+,B+,A-,A-,B+,B,3.39,B,B+,B,B,B-,3,B-,B+,A-,B+,B+,3.27,3.32,Yellow,Completed,KB,Paid,T20,Female,Married,Moderate,Graduate
+SD24397,C+,B-,C+,B,B-,2.6,B-,C+,B-,B-,B,B,2.72,C,C+,B-,B,C+,2.47,B,B-,B+,C+,B-,2.8,2.65,Red,Not Completed,KB,Paid,M40,Female,Married,Good,Graduate
+SD24398,B,B+,A-,B+,A-,3.4,B,A-,B+,B,B,B,3.17,C,C+,B+,B-,C,2.47,D+,C-,D+,C,C+,1.73,2.71,Red,Completed,KB,Paid,B40,Female,Widowed,Moderate,Dropout
+SD24399,B+,A-,A,A,A,3.8,A,A-,A,B+,A,B+,3.72,A,A-,A,A,A,3.93,A,B+,A,A,A-,3.8,3.81,Red,Not Completed,KC,Overdue,B40,Female,Married,Moderate,Dropout
+SD24400,C-,C-,C-,C+,D+,1.73,C+,C-,C,C,D+,C+,1.94,C,C+,C,C,C-,2,C-,B-,C,C+,B-,2.27,1.98,Yellow,Not Completed,KG,Overdue,M40,Male,Widowed,Good,Dropout
+SD24401,C,C-,C,C+,C-,1.93,C,C,C,C+,C+,C+,2.17,C+,C,C+,C+,C+,2.26,C,C+,C,C+,C,2.13,2.13,Red,Not Completed,KB,Paid,T20,Male,Married,Moderate,Graduate
+SD24402,D+,D+,C-,D+,C-,1.47,C-,D,D+,D,C-,D+,1.33,F,D,D+,D+,D,0.93,C-,D+,D+,C,D,1.47,1.3,Yellow,Completed,KG,Paid,B40,Male,Married,Poor,Dropout
+SD24403,B,B-,B-,B-,B-,2.74,B-,B-,B,B,C,C,2.56,C,C,C-,C+,C+,2.07,C-,C-,C,C-,C,1.8,2.3,Yellow,Completed,KB,Overdue,M40,Female,Divorced,Poor,Dropout
+SD24404,B-,B-,C+,C+,B-,2.53,B-,C+,B-,C+,C+,B-,2.5,B-,B,B,C+,B+,2.87,C,B,B-,C,C+,2.4,2.57,Yellow,Not Completed,KB,Paid,M40,Male,Married,Moderate,Graduate
+SD24405,B-,C-,C,B-,C,2.2,B,B-,B-,B,B-,B-,2.78,C+,C,C+,C+,C+,2.26,B+,B-,B+,C+,B,2.93,2.56,Green,Not Completed,KB,Paid,T20,Male,Married,Moderate,Graduate
+SD24406,C+,C+,C,C,C-,2.07,C,C,B-,C+,C,B-,2.28,B+,B-,C+,B,B,2.87,B+,A-,B,B,B+,3.27,2.6,Red,Completed,KB,Paid,B40,Male,Married,Good,Graduate
+SD24407,B+,A,A-,A-,A-,3.67,A,A-,A,A,A-,A,3.89,A,A,A,A-,A,3.93,B+,B+,A,A-,B+,3.53,3.76,Yellow,Completed,KC,Paid,T20,Male,Married,Good,Graduate
+SD24408,D+,C,B-,C,C,2,C,C,C,C+,C-,C+,2.06,C+,C+,C+,B-,B,2.53,B,B-,C,B,B,2.73,2.32,Green,Not Completed,KB,Paid,M40,Male,Married,Moderate,Graduate
+SD24409,D+,C-,D+,D,D+,1.33,D,D+,D,D,D,D,1.06,D+,D+,C-,D,D+,1.33,D,C-,C-,D+,D+,1.4,1.27,Yellow,Not Completed,KG,Overdue,M40,Female,Divorced,Poor,Dropout
+SD24410,D,D,D,D,D,1,C-,D,C-,C-,C-,C,1.61,D+,C-,D,D+,D+,1.33,D,D,D,D,D+,1.07,1.27,Yellow,Completed,KG,Overdue,B40,Female,Married,Poor,Dropout
+SD24411,A,A,A-,A,A,3.93,A,A-,A-,A,A-,A-,3.78,B+,B+,A-,A-,A-,3.53,A-,A,A-,A-,A,3.8,3.76,Green,Completed,KC,Paid,M40,Male,Married,Poor,Graduate
+SD24412,B,B+,A-,A-,A-,3.47,B,B,A-,B,B,B+,3.17,B,B+,B,B,B+,3.13,B-,B-,B+,B-,A-,3,3.19,Yellow,Completed,KB,Paid,M40,Male,Married,Moderate,Graduate
+SD24413,B+,A-,A,A,A-,3.73,A-,A,A,A,A,A,3.95,B+,A-,A,B+,A,3.67,B,B,B+,B+,A-,3.27,3.67,Green,Not Completed,KC,Paid,B40,Male,Married,Good,Graduate
+SD24414,D+,D+,D+,D+,D+,1.33,C-,B-,C,C+,C-,C+,2.11,C,C+,C,D+,C+,2,C,C,C+,C,C,2.07,1.89,Red,Completed,KG,Paid,B40,Female,Separated,Poor,Dropout
+SD24415,B,B,A-,A-,B,3.27,A-,B-,B+,B+,B+,A-,3.33,B+,B+,B+,B+,B,3.26,B-,B,B+,B+,B,3.07,3.24,Yellow,Completed,KB,Overdue,B40,Female,Married,Moderate,Graduate
+SD24416,C+,B,B-,B-,B-,2.67,B-,B-,C-,B-,C,B,2.45,C+,B-,B,C,C,2.4,D+,C-,C-,C-,C-,1.6,2.29,Yellow,Completed,KB,Overdue,T20,Male,Divorced,Poor,Dropout
+SD24417,C+,B-,C+,B-,C,2.4,B-,B-,C+,C+,C,C+,2.39,D,C-,C-,C-,C-,1.54,D+,D+,C-,D+,D,1.33,1.94,Red,Not Completed,KG,Paid,T20,Female,Married,Poor,Dropout
+SD24418,B+,B+,B+,A,B,3.4,A-,A-,B,B+,B,B+,3.33,C+,C+,C+,B-,B-,2.47,C,C+,C,C+,B-,2.27,2.89,Yellow,Completed,KB,Paid,B40,Female,Divorced,Poor,Dropout
+SD24419,A-,A,A,B+,B+,3.67,A,A,A-,A-,B+,A-,3.72,B+,A,A-,A-,A,3.73,A-,A,A-,B+,A,3.73,3.71,Yellow,Completed,KC,Paid,M40,Male,Married,Good,Graduate
+SD24420,D,C-,D+,D+,C-,1.4,D+,C-,C-,C-,D,C-,1.5,D+,C-,C,C,C,1.8,D+,C-,C,D,C-,1.53,1.56,Yellow,Not Completed,KG,Paid,B40,Female,Divorced,Poor,Dropout
+SD24421,B+,A,A-,A-,A-,3.67,A,B+,A,B+,B+,A-,3.61,A-,A-,A-,A,A,3.8,A-,A-,A,A,A,3.87,3.73,Green,Completed,KC,Overdue,B40,Male,Widowed,Good,Graduate
+SD24422,A-,A,A,A-,A-,3.8,A,B+,A-,A-,A,B+,3.67,A,A-,A-,B+,A,3.73,B+,A,A,A,A,3.87,3.76,Green,Completed,KC,Paid,B40,Male,Married,Good,Graduate
+SD24423,C+,C-,C-,C,D,1.73,C,C,C,C,C-,B-,2.06,C,C,C,C+,C,2.07,D+,B-,C-,C,C,1.93,1.95,Red,Not Completed,KG,Overdue,B40,Male,Married,Moderate,Dropout
+SD24424,B+,A-,A-,B+,A-,3.53,B+,B+,A-,A-,B+,A-,3.5,B+,A-,A,A-,A,3.73,A-,B+,A-,A,B+,3.6,3.59,Green,Not Completed,KC,Paid,M40,Male,Separated,Moderate,Graduate
+SD24425,C,C,C,C,C-,1.93,C+,C+,C-,C+,C+,C+,2.22,C,B-,B-,C,B-,2.4,C-,C+,C,C+,C+,2.13,2.17,Red,Not Completed,KB,Overdue,B40,Male,Married,Poor,Dropout
+SD24426,B-,B,B-,B,B,2.87,B,C+,B,B,B-,B,2.83,B,B-,B,B-,B-,2.8,C+,B,B,B-,B,2.8,2.83,Yellow,Completed,KB,Paid,M40,Male,Married,Good,Graduate
+SD24427,C-,D,D+,D+,D,1.27,C-,D+,D+,D,D+,D+,1.33,D,D+,D+,D+,C-,1.33,D,D,C-,C-,D+,1.33,1.32,Red,Not Completed,KG,Paid,B40,Male,Married,Poor,Dropout
+SD24428,B,A-,A,A,B+,3.6,A,A,A,A,A-,A,3.95,A-,A-,A,A,A-,3.8,A-,A,A-,A,A,3.87,3.81,Green,Completed,KC,Paid,M40,Female,Divorced,Good,Graduate
+SD24429,B-,B-,B+,C+,B-,2.73,B-,C+,B-,C+,B,B,2.67,C,C+,C+,C+,C,2.2,C,B,C+,C+,B-,2.47,2.52,Yellow,Completed,KB,Paid,M40,Male,Married,Moderate,Graduate
+SD24430,A-,A-,B,B+,A-,3.47,B+,A-,B+,A-,B+,A,3.56,B,B,A-,B+,A-,3.33,B+,B,A-,A,A-,3.53,3.48,Green,Completed,KB,Overdue,B40,Female,Married,Good,Graduate
+SD24431,D,D+,D+,C-,D,1.27,D,D,D,D+,D+,D,1.11,D,C-,D+,D+,D,1.27,D,D+,D+,D+,D+,1.26,1.22,Red,Completed,KG,Paid,B40,Male,Married,Good,Dropout
+SD24432,C,C,C+,C-,D+,1.87,B,C+,B-,C+,C+,B-,2.56,C,B,C+,B-,B,2.6,A-,B+,B,B+,B,3.27,2.57,Red,Not Completed,KB,Paid,B40,Female,Married,Moderate,Graduate
+SD24433,B,B,C+,B+,B,2.93,B-,B,B,B-,C+,B-,2.72,B,B-,B,B,C,2.73,B-,B-,B,B,C+,2.73,2.78,Yellow,Completed,KB,Paid,M40,Female,Married,Moderate,Graduate
+SD24434,D,D,D+,D+,D,1.13,D,D,D+,D,D,D,1.06,D,D+,D,D+,D+,1.2,D,D,D+,D,F,0.87,1.06,Green,Not Completed,KG,Paid,B40,Female,Widowed,Poor,Dropout
+SD24435,C+,B-,B-,B-,B-,2.6,B-,C+,C+,C+,C,C,2.28,C+,C-,C,C,C-,1.93,D+,D+,C-,C-,C-,1.53,2.1,Yellow,Not Completed,KB,Paid,B40,Male,Separated,Poor,Dropout
+SD24436,D,D,D+,D,D,1.07,C-,D+,C+,D+,C-,C-,1.67,D,D+,D,D+,C-,1.27,D,C-,D+,D,D,1.2,1.32,Red,Not Completed,KG,Paid,B40,Male,Widowed,Moderate,Dropout
+SD24437,A,A-,A-,A,A-,3.8,A-,A,A,B+,B+,A-,3.67,A-,B,A,B,A-,3.47,A,A,A,A,A-,3.93,3.72,Green,Completed,KC,Paid,M40,Male,Married,Good,Graduate
+SD24438,B+,B-,B-,B,B-,2.87,B-,B+,B+,B,C+,B,2.94,B+,C+,B,C+,B,2.8,B-,B,B-,B,B+,2.93,2.89,Green,Completed,KB,Overdue,B40,Female,Married,Moderate,Graduate
+SD24439,C+,C-,C+,C+,C,2.13,C,D+,C,C-,C+,C,1.89,C,C,C-,C+,C+,2.07,C,C+,C,C-,C,2,2.02,Red,Not Completed,KB,Overdue,T20,Female,Married,Good,Dropout
+SD24440,B+,A,A-,B,B+,3.47,B+,A-,A,B+,A-,B+,3.56,A-,B+,A,A,A,3.8,A-,B,B+,B+,B+,3.33,3.54,Green,Completed,KC,Paid,M40,Male,Married,Good,Graduate
+SD24441,C,C-,C+,C+,C-,2,B,B-,B-,C+,C+,B,2.67,C,C,C,C,C+,2.07,C,C+,C+,C-,C-,2,2.21,Yellow,Completed,KB,Paid,M40,Male,Widowed,Moderate,Graduate
+SD24442,C+,B,B,B+,B+,3,B,C+,B+,B,B,B-,2.89,C+,D+,C,C,C,1.93,C-,D+,C-,C-,C,1.67,2.4,Yellow,Not Completed,KB,Paid,B40,Male,Married,Poor,Dropout
+SD24443,B+,B+,B+,B+,C+,3.13,B+,C+,B+,B,A-,B-,3.06,B,B,B,A-,B,3.13,B,B,B,B-,B+,3,3.08,Green,Completed,KB,Paid,T20,Female,Married,Moderate,Graduate
+SD24444,C,C-,C-,C-,C-,1.74,C+,B-,C+,B-,C+,C+,2.44,C,C-,C+,B-,C+,2.2,B,C+,B-,C+,C,2.47,2.22,Green,Completed,KB,Paid,M40,Male,Married,Poor,Graduate
+SD24445,C+,C,B,B-,B-,2.53,B,B-,B,B,C,B-,2.72,B-,C,C+,B-,C+,2.4,C+,B-,C+,C+,C-,2.27,2.49,Yellow,Completed,KB,Overdue,B40,Male,Married,Poor,Dropout
+SD24446,D+,C+,C,C-,C,1.87,C,C,C,C,C+,C+,2.11,C,C-,D+,C-,C,1.73,C+,C-,C,C-,C,1.93,1.92,Red,Not Completed,KG,Paid,T20,Female,Married,Moderate,Dropout
+SD24447,B+,A-,A-,A-,A,3.67,A,A-,A,A-,B+,A-,3.72,A,A,A-,A-,A-,3.8,B+,B+,B+,B+,A-,3.4,3.65,Yellow,Completed,KC,Paid,T20,Female,Married,Good,Graduate
+SD24448,B,B,A-,B-,B,3.07,B-,B-,B,B-,B+,B,2.89,B,B,B,B-,A-,3.07,B-,B,B-,B+,B+,3,3,Yellow,Not Completed,KB,Paid,B40,Female,Married,Good,Graduate
+SD24449,B+,B+,A-,B,A-,3.4,B+,B-,A-,B,B,B+,3.17,B+,A-,B+,A-,B+,3.47,B,A-,B+,B,B,3.2,3.3,Yellow,Completed,KB,Paid,M40,Male,Married,Moderate,Graduate
+SD24450,B,B+,B+,B+,A-,3.33,B-,B+,B,B+,B,A-,3.17,B-,B+,B+,B+,B+,3.2,B+,A-,B,B,A-,3.33,3.25,Yellow,Completed,KB,Paid,B40,Female,Divorced,Good,Graduate
+SD24451,C-,D+,C-,C,D+,1.6,C,C,B-,C,C-,C,2.06,C+,C+,C,C+,C+,2.26,C,B-,B-,C+,B-,2.47,2.1,Red,Not Completed,KB,Paid,T20,Female,Divorced,Poor,Dropout
+SD24452,C-,C+,C-,C+,C,2,C,C-,B-,C-,C,C+,2.06,C+,C+,B-,B-,B-,2.53,B,B-,B-,B,C+,2.73,2.32,Green,Not Completed,KB,Paid,M40,Male,Married,Moderate,Graduate
+SD24453,B,B+,B+,A-,B,3.27,A-,B-,B,B-,B,B,3,B,B,B+,B+,B+,3.2,B-,B+,A-,B,B,3.13,3.14,Yellow,Completed,KB,Paid,T20,Male,Widowed,Good,Graduate
+SD24454,A-,A,A,A,A,3.93,A-,B,A,A-,A,A,3.72,A,A,A,A,A-,3.93,A,A-,A-,A-,A-,3.74,3.83,Green,Completed,KC,Paid,T20,Male,Married,Good,Graduate
+SD24455,B-,C+,C+,B-,B-,2.53,C+,B-,B-,C+,C-,C+,2.33,C+,C+,B-,B-,C+,2.47,B,B-,B-,C,B,2.67,2.49,Yellow,Completed,KB,Paid,B40,Female,Married,Moderate,Graduate
+SD24456,B,B+,B+,B,B,3.13,B,B+,B-,C+,B,B,2.89,B-,B-,B-,C+,B-,2.6,C,C+,B,C,C+,2.33,2.75,Yellow,Completed,KB,Paid,M40,Female,Married,Moderate,Graduate
+SD24457,D+,D,C-,D+,C-,1.4,D+,D+,D,D+,D,C-,1.28,D+,D+,C-,C-,D+,1.47,C-,C-,D+,C-,D,1.47,1.4,Red,Completed,KG,Paid,B40,Female,Divorced,Poor,Dropout
+SD24458,D,D,D,D+,D,1.07,D+,D,D+,D+,D+,D+,1.28,F,D,D+,D,D,0.87,D,D,D,D,D+,1.07,1.08,Red,Completed,KG,Paid,M40,Female,Married,Poor,Dropout
+SD24459,A-,A,A,A,A-,3.87,A,A-,A,B+,A,A,3.83,A-,B,A,B,A-,3.47,A-,B+,A,A-,A,3.73,3.73,Green,Completed,KC,Paid,M40,Male,Divorced,Good,Graduate
+SD24460,B+,B,A-,A-,B+,3.4,A-,A-,A,A,A-,A-,3.78,A,A,A,A,A-,3.93,B,A,A,B+,A-,3.6,3.68,Green,Completed,KC,Paid,T20,Female,Married,Good,Graduate
+SD24461,B+,B,B+,A-,B+,3.33,B+,B,B,B,B,B+,3.11,B,B,B+,B,B,3.07,B,B-,A-,A-,B,3.2,3.17,Green,Not Completed,KB,Paid,M40,Male,Married,Poor,Graduate
+SD24462,C-,B,B-,B,B-,2.6,C-,B-,C+,C+,C+,B-,2.33,C,C+,B-,C+,B,2.47,C+,B-,B-,C,C+,2.4,2.44,Yellow,Completed,KB,Overdue,M40,Male,Married,Poor,Dropout
+SD24463,B+,B+,B,A-,B+,3.33,B+,B,B,B+,C+,B,3,B+,B,B+,B,B,3.13,C+,B,C+,B,A-,2.87,3.08,Green,Completed,KB,Paid,T20,Female,Married,Moderate,Graduate
+SD24464,B-,B+,B+,B-,B,3,C+,B,B+,B-,B,C+,2.78,B-,B-,B,B-,B-,2.74,B-,C+,B-,C+,C+,2.47,2.75,Green,Completed,KB,Overdue,M40,Female,Married,Good,Graduate
+SD24465,C,C+,B,B,C,2.47,B,B-,B-,B-,C+,B-,2.67,B-,B-,B-,B,C+,2.67,B-,B-,C+,C+,C+,2.47,2.57,Yellow,Not Completed,KB,Paid,B40,Female,Married,Poor,Graduate
+SD24466,C-,C-,C,C-,C,1.8,C+,C,C,C-,C-,C,1.95,C,C,C,C+,C+,2.13,C+,C+,C+,B-,C+,2.4,2.06,Yellow,Completed,KB,Overdue,B40,Male,Married,Moderate,Dropout
+SD24467,C,C+,B-,C,C+,2.27,B-,B-,B,B-,B,B+,2.89,C+,C,B-,B-,C+,2.4,B-,B-,B,B-,B+,2.87,2.62,Yellow,Completed,KB,Paid,M40,Male,Divorced,Moderate,Graduate
+SD24468,C,C,C+,C,C,2.07,B-,C+,C+,B-,C+,C+,2.44,C+,C+,C,C+,C+,2.26,C-,C+,C,C,C+,2.07,2.22,Red,Completed,KB,Paid,B40,Female,Married,Poor,Dropout
+SD24469,C,C-,B-,C+,C+,2.2,B-,B-,C+,C,C+,B-,2.45,C,C+,C+,B-,C,2.27,C+,B-,B-,C+,B-,2.53,2.37,Yellow,Not Completed,KB,Paid,B40,Male,Married,Moderate,Graduate
+SD24470,B,B,B-,B+,B,3,B+,B+,B+,B,B,B,3.17,B,B,B+,A-,B+,3.27,B+,B,B,B+,B-,3.07,3.13,Green,Completed,KB,Paid,M40,Female,Married,Good,Graduate
+SD24471,A,A,A,A,A-,3.93,A,A,B+,A,B+,A,3.78,B+,B+,A-,A-,A,3.6,B+,A,A,A,A,3.87,3.79,Green,Completed,KC,Paid,M40,Female,Married,Moderate,Graduate
+SD24472,A-,A-,A,A,A-,3.8,A,A,A-,A,A,A,3.95,A-,A,A-,B,B,3.47,B+,A-,A-,A-,A-,3.6,3.72,Green,Completed,KC,Overdue,M40,Female,Married,Good,Graduate
+SD24473,A,A,A-,A,A,3.93,A-,A-,A-,A-,B,B,3.45,A,A,A-,A-,B+,3.73,B+,A,A,A,A,3.87,3.73,Green,Completed,KC,Paid,M40,Male,Married,Good,Graduate
+SD24474,C+,C,C,C,C-,2,C+,C,C+,C+,B-,C+,2.33,B,B-,B,B,B,2.93,B,C+,A-,B,A-,3.13,2.59,Yellow,Completed,KB,Paid,B40,Male,Widowed,Moderate,Graduate
+SD24475,C,D+,C-,D+,C-,1.6,C+,C-,C,C+,C-,C+,2.06,C+,C+,C,C,B-,2.27,B-,B-,C+,C+,B-,2.53,2.11,Green,Completed,KB,Overdue,T20,Female,Married,Moderate,Graduate
+SD24476,C+,B-,C+,C,C+,2.33,C+,B,B,B-,B-,C+,2.67,C+,B,B,B-,B-,2.73,A-,B-,B,B,B+,3.13,2.71,Green,Not Completed,KB,Paid,M40,Male,Married,Good,Graduate
+SD24477,A-,B,A-,B,B+,3.33,A-,A-,A-,B+,B,B+,3.45,B,B+,B+,B+,A-,3.33,B+,B,B,B+,B+,3.2,3.33,Green,Completed,KB,Paid,M40,Male,Divorced,Good,Graduate
+SD24478,C-,D+,C-,C-,C-,1.6,C+,C+,C,C,C,C-,2.06,C,B-,C-,B-,C+,2.27,B-,C,B-,C+,C+,2.4,2.08,Yellow,Completed,KB,Overdue,B40,Female,Married,Poor,Dropout
+SD24479,B+,A-,A-,A-,B+,3.53,A-,A,A-,B+,B,B+,3.5,B+,B,B+,B,B,3.13,B,A-,A-,B+,A-,3.47,3.41,Green,Completed,KB,Paid,M40,Male,Married,Good,Graduate
+SD24480,B+,B,B,B+,B,3.13,B,B,B+,A-,B+,A-,3.33,B-,B,B+,B+,B+,3.13,B,A-,B+,B,B+,3.27,3.22,Green,Completed,KB,Paid,M40,Male,Married,Moderate,Graduate
+SD24481,C,C+,C,C+,C,2.13,B,B-,B-,C+,B-,C+,2.61,C-,C+,B-,B-,C,2.27,C+,C,B-,C+,C+,2.33,2.35,Green,Completed,KB,Paid,M40,Male,Divorced,Poor,Graduate
+SD24482,B+,B,B,B+,B+,3.2,B-,B+,B+,B+,C+,B+,3.05,B-,B-,B-,B,C+,2.67,C-,B-,C+,C+,C+,2.27,2.81,Red,Not Completed,KB,Paid,M40,Female,Married,Poor,Dropout
+SD24483,A-,B,B+,A-,A-,3.47,B-,B,B+,B,B,B+,3.06,C,B+,C+,C+,B-,2.53,C,C+,C,C+,C+,2.2,2.82,Red,Completed,KB,Paid,B40,Male,Widowed,Good,Dropout
+SD24484,D+,D+,D+,D+,D,1.26,D,F,D,D,D,D,0.83,D+,D,D,D+,D,1.13,D,F,F,D,F,0.4,0.9,Yellow,Completed,KG,Overdue,M40,Female,Divorced,Good,Dropout
+SD24485,B-,B+,B+,B+,B-,3.07,B,C+,B,B-,C,B,2.67,C+,B-,C+,B-,B-,2.53,C+,B-,B-,B-,B,2.67,2.73,Green,Not Completed,KB,Paid,T20,Female,Married,Moderate,Graduate
+SD24486,B+,B+,A-,A-,B+,3.47,A,A-,A,B+,A-,B,3.61,B+,B,B+,A-,A-,3.4,A-,A,A-,B+,B+,3.6,3.52,Green,Completed,KC,Paid,M40,Male,Married,Good,Graduate
+SD24487,B+,B,B-,B-,C,2.73,B-,B,B-,C+,B,B-,2.72,B-,B-,B-,C+,C,2.47,C+,B-,B-,B,C+,2.6,2.64,Green,Completed,KB,Paid,M40,Male,Divorced,Good,Graduate
+SD24488,A,A,A,A,A-,3.93,A-,A,A-,A,A-,A,3.84,A-,A,A-,A,A,3.87,A-,A-,A,A-,A,3.8,3.86,Green,Completed,KC,Paid,M40,Male,Married,Moderate,Graduate
+SD24489,C-,D,C-,D,D+,1.33,D+,D+,C-,D,D+,D+,1.33,D,F,D,D,D,0.8,D,D,D,D+,D,1.07,1.14,Red,Not Completed,KG,Overdue,M40,Female,Married,Poor,Dropout
+SD24490,D,D+,D,D,D+,1.13,D,D+,C-,C-,D+,C-,1.45,D+,D+,D,C-,D+,1.33,C-,C-,D+,D,D+,1.4,1.33,Yellow,Not Completed,KG,Paid,B40,Female,Widowed,Good,Dropout
+SD24491,B,A,B+,A-,B+,3.47,A,A,A-,A,A-,A,3.89,A-,A-,A-,B+,A-,3.6,B+,A-,B+,B+,B,3.33,3.59,Green,Completed,KC,Paid,M40,Female,Married,Moderate,Graduate
+SD24492,D,D,D+,D,D+,1.13,F,D,D,F,F,D,0.5,D,D,D,D,D,1,D,D,D,F,D,0.8,0.84,Green,Completed,KG,Paid,M40,Male,Married,Poor,Dropout
+SD24493,C+,C,B-,B-,C+,2.4,B-,C+,C+,C,C-,B,2.33,C-,C,C+,C+,C,2.07,C-,C,C,C-,C-,1.8,2.16,Red,Completed,KB,Paid,B40,Female,Separated,Moderate,Dropout
+SD24494,C+,C,B-,B-,C+,2.4,B,B-,C+,C,B-,B-,2.56,C,B-,B-,B-,B,2.6,B+,B,B+,B-,B,3.07,2.65,Yellow,Not Completed,KB,Paid,B40,Male,Married,Poor,Graduate
+SD24495,D+,D+,D+,D,D+,1.26,D+,D+,D+,D+,D,D,1.22,D,D,D,C-,D,1.13,D+,C-,D+,C-,D,1.4,1.25,Red,Not Completed,KG,Overdue,B40,Female,Married,Moderate,Dropout
+SD24496,A-,A-,A,A,B+,3.73,A-,A,A,B+,A-,A-,3.72,A-,B+,A-,A-,B+,3.53,A,A-,A-,A-,A,3.8,3.7,Green,Completed,KC,Paid,T20,Female,Married,Good,Graduate
+SD24497,A,A,A,A,A,4,A,A,A,A,A-,A,3.95,A-,A,B+,B+,A-,3.6,B+,A-,A,A-,A-,3.67,3.81,Green,Completed,KC,Paid,M40,Female,Married,Good,Graduate
+SD24498,B,A-,A-,A,A-,3.6,A-,B+,A,B,B,A-,3.45,B,B+,B,A-,B+,3.27,B,A-,A-,A-,B+,3.47,3.45,Green,Completed,KB,Paid,M40,Male,Married,Moderate,Graduate
+SD24499,D+,D+,C-,C-,D,1.4,D,D,D,D,D+,C-,1.17,D,D,D+,C-,D,1.2,C-,C-,D+,D+,D+,1.47,1.3,Green,Not Completed,KG,Paid,B40,Female,Married,Good,Graduate
+SD24500,A-,A-,A-,A,A-,3.74,A,A,A-,A,A,A,3.95,B+,A,A-,A-,B+,3.6,A-,A-,A-,A,A-,3.74,3.76,Yellow,Completed,KC,Paid,M40,Male,Married,Good,Graduate

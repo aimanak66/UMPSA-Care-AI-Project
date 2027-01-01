@@ -1,0 +1,26 @@
+Student_ID,Y1S1_GPA,Y1S2_GPA,Y2S3_GPA,Y2S4_GPA,Latest_CGPA,Adab_Point_Status,Cocurriculum_Module,College_Fee_Status,Family_Financial_Status,Mental_Health_Status,Parents_Marital_Status
+SD24010,3.33,3.39,3.33,3.4,3.36,Green,Completed,Paid,B40,Good,Married
+SD24031,1.4,1.11,1.27,1.07,1.21,Red,Not Completed,Overdue,B40,Poor,Married
+SD24069,2.47,2.39,2.2,1.87,2.24,Green,Not Completed,Overdue,M40,Moderate,Separated
+SD24074,1.73,1.95,2.2,2.67,2.13,Yellow,Completed,Paid,T20,Poor,Married
+SD24077,3.73,3.78,3.53,3.13,3.56,Green,Completed,Overdue,T20,Moderate,Separated
+SD24085,3.87,3.83,3.53,3.53,3.7,Green,Completed,Overdue,B40,Good,Married
+SD24105,2.8,2.84,2.93,2.54,2.78,Green,Completed,Paid,B40,Moderate,Married
+SD24125,2.8,2.78,2.93,2.4,2.73,Red,Completed,Paid,B40,Moderate,Married
+SD24156,2.93,2.56,2.13,1.8,2.37,Yellow,Not Completed,Overdue,M40,Moderate,Married
+SD24195,2.87,2.67,2.67,2.74,2.73,Yellow,Not Completed,Paid,M40,Poor,Married
+SD24281,3.47,3.56,3.46,3.53,3.51,Green,Completed,Overdue,B40,Moderate,Widowed
+SD24317,3.33,3.0,2.8,2.27,2.86,Green,Not Completed,Paid,B40,Poor,Married
+SD24357,2.93,3.11,3.2,2.93,3.05,Red,Not Completed,Paid,M40,Good,Married
+SD24362,3.07,3.0,2.6,2.33,2.76,Green,Completed,Paid,M40,Poor,Divorced
+SD24372,3.27,3.0,3.2,2.87,3.08,Green,Not Completed,Paid,B40,Poor,Married
+SD24375,3.87,3.72,3.4,3.87,3.72,Green,Completed,Overdue,B40,Good,Married
+SD24378,0.4,0.83,0.6,0.4,0.57,Yellow,Not Completed,Paid,M40,Poor,Widowed
+SD24389,2.4,2.28,2.0,2.27,2.24,Red,Completed,Paid,B40,Moderate,Married
+SD24395,2.4,2.33,2.33,2.27,2.33,Red,Not Completed,Paid,T20,Moderate,Married
+SD24407,3.67,3.89,3.93,3.53,3.76,Yellow,Completed,Paid,T20,Good,Married
+SD24409,1.33,1.06,1.33,1.4,1.27,Yellow,Not Completed,Overdue,M40,Poor,Divorced
+SD24451,1.6,2.06,2.26,2.47,2.1,Red,Not Completed,Paid,T20,Poor,Divorced
+SD24491,3.47,3.89,3.6,3.33,3.59,Green,Completed,Paid,M40,Moderate,Married
+SD24492,1.13,0.5,1.0,0.8,0.84,Green,Completed,Paid,M40,Poor,Married
+SD24496,3.73,3.72,3.53,3.8,3.7,Green,Completed,Paid,T20,Good,Married
