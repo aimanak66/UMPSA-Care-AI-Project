@@ -488,20 +488,28 @@ section[data-testid="stSidebar"] [class*="st-key-nav_"] button p {
 }
 '''}
 {"" if is_mini else '''
-section[data-testid="stSidebar"] [class*="st-key-nav_"] button [data-testid="stMarkdownContainer"],
-section[data-testid="stSidebar"] [class*="st-key-sub_"] button [data-testid="stMarkdownContainer"] {
-    flex: 1 1 0% !important;
+section[data-testid="stSidebar"] [data-testid="stElementContainer"]:not(.st-key-toggle_mini_sidebar) button {
     width: 100% !important;
+    min-width: 100% !important;
+    display: flex !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+    text-align: left !important;
+    position: relative !important;
+    padding: 0 2.4rem 0 0.85rem !important;
+}
+section[data-testid="stSidebar"] [data-testid="stElementContainer"]:not(.st-key-toggle_mini_sidebar) button > div {
+    width: 100% !important;
+    display: flex !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
     text-align: left !important;
 }
-section[data-testid="stSidebar"] [class*="st-key-nav_"] button p {
-    display: flex !important;
-    width: 100% !important;
-    justify-content: space-between !important;
-    align-items: center !important;
-}
-section[data-testid="stSidebar"] [class*="st-key-nav_"] button p span {
-    margin-left: auto !important;
+section[data-testid="stSidebar"] [data-testid="stElementContainer"]:not(.st-key-toggle_mini_sidebar) button p [data-testid="stIconMaterial"] {
+    position: absolute !important;
+    right: 0.75rem !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
 }
 '''}
 
